@@ -8,69 +8,139 @@
 <style>
 :root{
   --bg:#f8fafc; --card:#ffffff; --ink:#1e293b; --muted:#64748b;
-  --accent:#0f766e; --accent-soft:#ccfbf1; --line:#e2e8f0;
-  --warn:#b45309; --radius:14px;
+  --accent:#0f766e; --accent-dark:#134e4a; --accent-soft:#ccfbf1;
+  --line:#e2e8f0; --warn:#b45309; --warn-bg:#fef3c7;
+  --info:#1e40af; --info-bg:#eff6ff; --key-bg:#ecfeff;
+  --radius:14px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   margin:0; background:var(--bg); color:var(--ink); line-height:1.65;
   font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px;
 }
+.wrap{max-width:900px;margin:0 auto}
+
+/* HERO */
 header.hero{
   background:linear-gradient(135deg,#0f766e 0%,#134e4a 100%);
-  color:#fff; padding:56px 24px 48px;
+  color:#fff; padding:40px 24px 48px;
 }
-.wrap{max-width:860px;margin:0 auto}
-.hero .eyebrow{font-size:.85rem;letter-spacing:.15em;text-transform:uppercase;opacity:.85;margin:0 0 12px}
-.hero h1{margin:0 0 12px;font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.2}
-.hero p{margin:0;opacity:.92;max-width:640px}
-.hero .meta{margin-top:20px;font-size:.9rem;opacity:.85}
+.hero .eyebrow{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;opacity:.85;margin:0 0 8px}
+.hero h1{margin:0 0 12px;font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.2}
+.hero p{margin:0;opacity:.92;max-width:620px;font-size:.98rem}
+.hero .meta{margin-top:16px;font-size:.85rem;opacity:.8}
+.hero-figure{margin-top:24px}
+.hero-figure svg{max-width:100%;height:auto;display:block}
+
+/* NAV */
 nav.toc{
   background:var(--card); border-bottom:1px solid var(--line);
-  padding:14px 24px; position:sticky; top:0; z-index:10;
+  padding:12px 20px; position:sticky; top:0; z-index:10;
+  box-shadow:0 1px 2px rgba(0,0,0,.03);
 }
-nav.toc .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.9rem}
-nav.toc a{color:var(--accent);text-decoration:none;font-weight:500}
+nav.toc .wrap{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.85rem}
+nav.toc a{color:var(--accent);text-decoration:none;font-weight:500;padding:4px 0}
 nav.toc a:hover{text-decoration:underline}
-main{padding:32px 24px 80px}
+
+/* MAIN */
+main{padding:28px 20px 60px}
 section{
   background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
-  padding:28px; margin:0 0 24px; scroll-margin-top:60px;
+  padding:24px 26px; margin:0 0 20px; scroll-margin-top:64px;
 }
 section h2{
-  margin:0 0 16px; font-size:1.25rem; color:var(--accent);
-  border-bottom:2px solid var(--accent-soft); padding-bottom:8px;
+  margin:0 0 14px; font-size:1.15rem; color:var(--accent-dark);
+  display:flex;align-items:center;gap:10px;
 }
-section h3{margin:20px 0 8px;font-size:1.05rem}
+.sec-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;background:var(--accent);
+  color:#fff;font-weight:700;font-size:.85rem;flex-shrink:0;
+}
+section h3{margin:20px 0 8px;font-size:1rem;color:var(--accent-dark)}
 p{margin:0 0 12px}
 ul,ol{margin:0 0 12px;padding-left:22px}
 li{margin:6px 0}
-.entry{margin:0 0 14px}
-.entry b{color:#134e4a}
-.note{
-  background:#fef3c7;border-left:4px solid var(--warn);
-  padding:10px 14px;border-radius:6px;font-size:.92rem;margin:14px 0;
+b,strong{color:var(--accent-dark)}
+
+/* ENTRY — untuk data tanpa tabel */
+.entry{margin:0 0 12px;padding:12px 14px;background:#fbfdfd;border-left:3px solid var(--accent-soft);border-radius:6px}
+.entry b{display:block;margin-bottom:2px}
+
+/* CALLOUT (signaling) */
+.callout{padding:12px 16px;border-radius:10px;margin:14px 0;font-size:.94rem}
+.callout.tip{background:var(--warn-bg);border-left:4px solid var(--warn);color:#78350f}
+.callout.info{background:var(--info-bg);border-left:4px solid var(--info);color:#1e3a8a}
+.callout.key{background:var(--key-bg);border-left:4px solid var(--accent);color:var(--accent-dark)}
+.callout b{display:inline-block;margin-bottom:2px}
+
+/* FIGURE (spatial contiguity) */
+figure{margin:16px 0;text-align:center}
+figure svg{max-width:100%;height:auto;display:block;margin:0 auto}
+figcaption{font-size:.82rem;color:var(--muted);margin-top:6px;font-style:italic}
+
+/* STEPS (temporal contiguity) */
+ol.steps{counter-reset:step;list-style:none;padding:0;margin:12px 0}
+ol.steps li{
+  counter-increment:step;position:relative;padding:10px 14px 10px 46px;
+  background:#f8fafc;border-radius:8px;margin-bottom:8px;
+  border-left:3px solid var(--accent);
 }
+ol.steps li::before{
+  content:counter(step);position:absolute;left:12px;top:10px;
+  width:24px;height:24px;background:var(--accent);color:#fff;
+  border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:.8rem;
+}
+
+/* DETAILS (segmentation) */
+details{
+  border:1px solid var(--line);border-radius:10px;padding:12px 16px;
+  margin:10px 0;background:#fbfdfd;
+}
+details summary{cursor:pointer;font-weight:600;color:var(--accent-dark);list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"▸ ";color:var(--accent);margin-right:4px}
+details[open] summary::before{content:"▾ "}
+details[open] summary{margin-bottom:10px}
+
+/* CODE */
 pre{
-  background:#0f172a;color:#e2e8f0;padding:14px 16px;border-radius:10px;
-  overflow-x:auto;font-size:.88rem;line-height:1.55;white-space:pre-wrap;
+  background:#0f172a;color:#e2e8f0;padding:12px 16px;border-radius:10px;
+  overflow-x:auto;font-size:.85rem;line-height:1.55;white-space:pre-wrap;
 }
 code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+
+/* GLOSSARY grid */
+.glossary{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0}
+.glossary div{background:#f8fafc;padding:10px 12px;border-radius:8px;font-size:.9rem}
+.glossary b{color:var(--accent-dark);display:block;font-size:.9rem}
+
+/* CHECKLIST */
 .checklist{list-style:none;padding-left:0}
-.checklist li{padding-left:28px;position:relative}
+.checklist li{padding-left:26px;position:relative;margin:6px 0}
 .checklist li::before{
-  content:"✔";position:absolute;left:0;color:var(--accent);font-weight:700;
+  content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700;
 }
-footer{text-align:center;padding:24px;color:var(--muted);font-size:.85rem}
+
+/* FOOTER */
+footer{text-align:center;padding:24px;color:var(--muted);font-size:.82rem}
+
+/* PRINT */
 @media print{
   nav.toc{display:none}
-  section{break-inside:avoid;border:none;padding:12px 0}
+  section{break-inside:avoid;border:none;padding:10px 0}
   body{background:#fff}
   header.hero{background:#0f766e !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  details{border:none}
+  details[open] summary{margin-bottom:0}
 }
 @media(max-width:520px){
   section{padding:20px 16px}
+  nav.toc{padding:10px 14px}
+  nav.toc .wrap{font-size:.8rem;gap:4px 10px}
 }
 </style>
 </head>
@@ -80,70 +150,193 @@ footer{text-align:center;padding:24px;color:var(--muted);font-size:.85rem}
   <div class="wrap">
     <p class="eyebrow">Modul Promosi Digital UMKM</p>
     <h1>Panduan Promosi Jasa Live Streaming<br>Zigzag Production</h1>
-    <p>Modul ini membantu pengelola promosi menyusun kanal, konten, dan alur pemesanan yang jelas — agar acara Anda dikenal lebih luas dari sekadar mulut ke mulut.</p>
+    <p>Modul ini memandu Anda menyusun kanal, konten, dan alur pemesanan yang jelas — agar acara Anda dikenal lebih luas dari sekadar mulut ke mulut.</p>
     <p class="meta">Cakupan: Malang &amp; kota sekitar · Disusun oleh Kelompok 8 · November 2026</p>
+    <div class="hero-figure">
+      <svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi kamera live streaming menyiarkan acara">
+        <circle cx="300" cy="120" r="110" fill="#ffffff" opacity="0.08"/>
+        <g stroke="#ccfbf1" stroke-width="3" stroke-linecap="round">
+          <line x1="300" y1="160" x2="265" y2="215"/>
+          <line x1="300" y1="160" x2="335" y2="215"/>
+          <line x1="300" y1="160" x2="300" y2="220"/>
+        </g>
+        <g transform="translate(300 135)">
+          <rect x="-55" y="-25" width="110" height="60" rx="10" fill="#ffffff"/>
+          <rect x="-35" y="-38" width="35" height="13" rx="3" fill="#ffffff"/>
+          <circle cx="0" cy="5" r="22" fill="#0f766e"/>
+          <circle cx="0" cy="5" r="13" fill="#ccfbf1"/>
+          <circle cx="0" cy="5" r="5" fill="#134e4a"/>
+          <circle cx="42" cy="-12" r="4" fill="#ef4444"/>
+          <rect x="48" y="-5" width="15" height="25" rx="3" fill="#e2e8f0"/>
+        </g>
+        <g stroke="#fbbf24" stroke-width="3" fill="none" stroke-linecap="round">
+          <path d="M 385 115 Q 405 135 385 155"/>
+          <path d="M 400 100 Q 430 135 400 170" opacity="0.6"/>
+          <path d="M 415 85 Q 455 135 415 185" opacity="0.35"/>
+        </g>
+        <g transform="translate(140 165)" opacity="0.85">
+          <polygon points="-35,25 0,-25 35,25" fill="#fde68a"/>
+          <rect x="-6" y="0" width="12" height="25" fill="#134e4a"/>
+        </g>
+        <g fill="#ccfbf1" opacity="0.8">
+          <circle cx="95" cy="200" r="7"/>
+          <circle cx="120" cy="205" r="5"/>
+          <circle cx="152" cy="203" r="6"/>
+        </g>
+        <g transform="translate(480 75)">
+          <rect x="-32" y="-16" width="64" height="32" rx="16" fill="#ef4444"/>
+          <circle cx="-18" cy="0" r="4" fill="#ffffff"/>
+          <text x="4" y="5" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="700">LIVE</text>
+        </g>
+      </svg>
+    </div>
   </div>
 </header>
 
 <nav class="toc">
   <div class="wrap">
+    <a href="#glosarium">Glosarium</a>
     <a href="#profil">Profil</a>
-    <a href="#paket">Paket &amp; Harga</a>
+    <a href="#paket">Paket</a>
     <a href="#portofolio">Portofolio</a>
     <a href="#target">Target Pasar</a>
-    <a href="#kanal">Kanal Promosi</a>
-    <a href="#kalender">Kalender Konten</a>
+    <a href="#kanal">Kanal</a>
+    <a href="#buatkonten">Buat Konten</a>
+    <a href="#kalender">Kalender</a>
     <a href="#template">Template</a>
-    <a href="#alur">Alur Pemesanan</a>
+    <a href="#alur">Alur</a>
     <a href="#evaluasi">Evaluasi</a>
-    <a href="#lanjut">Keberlanjutan</a>
+    <a href="#lanjut">Lanjut</a>
   </div>
 </nav>
 
 <main class="wrap">
 
+<!-- ============================================================ -->
+<!-- 0. GLOSARIUM (Pre-training principle) -->
+<!-- ============================================================ -->
+<section id="glosarium">
+  <h2><span class="sec-num">0</span>Glosarium Singkat</h2>
+  <p>Sebelum mulai, kenali dulu istilah yang akan sering muncul di modul ini.</p>
+  <div class="glossary">
+    <div><b>Inkuiri</b>Pesan atau pertanyaan dari calon konsumen, baik via WhatsApp maupun DM Instagram.</div>
+    <div><b>Bio</b>Bagian profil Instagram yang memuat nama, deskripsi singkat, dan tautan kontak.</div>
+    <div><b>Highlight</b>Kumpulan Story yang disimpan permanen di profil Instagram, ditandai ikon lingkaran.</div>
+    <div><b>Reel</b>Video pendek vertikal (15–60 detik) di Instagram, format paling banyak dijangkau pengguna baru.</div>
+    <div><b>Katalog WA</b>Fitur WhatsApp Business untuk menampilkan daftar paket layanan beserta harga.</div>
+    <div><b>CTA</b><i>Call to Action</i> — ajakan bertindak, mis. "Chat WhatsApp sekarang".</div>
+    <div><b>Baseline</b>Kondisi awal sebelum promosi dijalankan, dipakai sebagai pembanding hasil.</div>
+    <div><b>Konversi</b>Perubahan dari sekadar bertanya menjadi pemesanan sungguhan.</div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 1. PROFIL -->
+<!-- ============================================================ -->
 <section id="profil">
-  <h2>1. Profil Usaha &amp; Nilai Jual</h2>
+  <h2><span class="sec-num">1</span>Profil Usaha &amp; Nilai Jual</h2>
   <p><strong>Zigzag Production</strong> adalah jasa penyiaran live untuk acara seperti pengajian, kondangan, konser, dan seminar. Beroperasi sejak <strong>[tahun]</strong> di Malang, dengan cakupan layanan hingga kota sekitarnya.</p>
   <h3>Kenapa memilih Zigzag Production?</h3>
   <ul>
     <li>Pengalaman lebih dari <strong>[X] tahun</strong> menangani berbagai acara.</li>
     <li>Peralatan produksi yang memadai untuk kualitas siaran yang jernih.</li>
-    <li>Dapat melayani acara di Malang dan kota sekitarnya.</li>
+    <li>Melayani acara di Malang dan kota sekitarnya.</li>
     <li>Komunikasi langsung dengan pemilik — cepat dan tidak berbelit.</li>
   </ul>
-  <div class="note">Isi bagian ini dengan kalimat yang bisa diucapkan dalam 20 detik. Inilah "elevator pitch" yang dipakai saat ditanya calon konsumen.</div>
+  <div class="callout key">
+    <b>POIN KUNCI.</b> Hafalkan satu kalimat ini dan ucapkan dalam 20 detik saat ada yang bertanya: <i>"Zigzag Production melayani live streaming acara di Malang dan sekitarnya, dengan peralatan memadai dan komunikasi langsung ke pemilik."</i>
+  </div>
 </section>
 
+<!-- ============================================================ -->
+<!-- 2. PAKET -->
+<!-- ============================================================ -->
 <section id="paket">
-  <h2>2. Paket Layanan &amp; Harga</h2>
+  <h2><span class="sec-num">2</span>Paket Layanan &amp; Harga</h2>
   <p>Sajikan paket secara transparan di bio dan katalog WhatsApp Business. Harga detail tetap diarahkan ke chat pribadi.</p>
-  <p class="entry"><b>Paket Pengajian.</b> Satu kamera, satu operator, durasi <strong>[X] jam</strong>. Harga mulai <strong>Rp [ ... ]</strong>.</p>
-  <p class="entry"><b>Paket Kondangan.</b> Satu kamera, satu operator, durasi <strong>[X] jam</strong>. Harga mulai <strong>Rp [ ... ]</strong>.</p>
-  <p class="entry"><b>Paket Acara Besar.</b> Dua kamera dengan dukungan audio, durasi <strong>[X] jam</strong>. Harga mulai <strong>Rp [ ... ]</strong>.</p>
-  <p><strong>Kapasitas layanan:</strong> maksimal <strong>2–4 event per bulan</strong>. Sebutkan angka ini agar calon konsumen tidak keliru soal ketersediaan jadwal.</p>
+  <p class="entry"><b>Paket Pengajian</b>Satu kamera, satu operator, durasi <strong>[X] jam</strong>. Harga mulai <strong>Rp [ ... ]</strong>.</p>
+  <p class="entry"><b>Paket Kondangan</b>Satu kamera, satu operator, durasi <strong>[X] jam</strong>. Harga mulai <strong>Rp [ ... ]</strong>.</p>
+  <p class="entry"><b>Paket Acara Besar</b>Dua kamera dengan dukungan audio, durasi <strong>[X] jam</strong>. Harga mulai <strong>Rp [ ... ]</strong>.</p>
+  <div class="callout info">
+    <b>KAPASITAS.</b> Maksimal <strong>2–4 event per bulan</strong>. Sebutkan angka ini di bio supaya calon konsumen tidak keliru soal ketersediaan jadwal.
+  </div>
 </section>
 
+<!-- ============================================================ -->
+<!-- 3. PORTOFOLIO -->
+<!-- ============================================================ -->
 <section id="portofolio">
-  <h2>3. Portofolio &amp; Testimoni</h2>
+  <h2><span class="sec-num">3</span>Portofolio &amp; Testimoni</h2>
   <ul>
     <li>Kumpulkan foto dan video dari acara yang pernah ditangani Zigzag Production.</li>
-    <li>Pilih lima sampai delapan cuplikan terbaik, lalu susun menjadi highlight Instagram atau album khusus.</li>
+    <li>Pilih lima sampai delapan cuplikan terbaik, susun menjadi highlight Instagram atau album khusus.</li>
     <li>Minta izin konsumen sebelum dokumentasi acaranya dipakai untuk promosi.</li>
-    <li>Testimoni singkat satu sampai dua kalimat lebih meyakinkan daripada pujian yang panjang.</li>
+    <li>Testimoni singkat satu sampai dua kalimat lebih meyakinkan daripada pujian panjang.</li>
   </ul>
+  <div class="callout tip">
+    <b>TIP.</b> Kalau dokumentasi lama sedikit, mulai kumpulkan dari sekarang. Setiap acara yang sedang berjalan, ambil minimal 3 foto dan 1 video pendek 15 detik — stok untuk konten sebulan.
+  </div>
 </section>
 
+<!-- ============================================================ -->
+<!-- 4. TARGET PASAR -->
+<!-- ============================================================ -->
 <section id="target">
-  <h2>4. Target Pasar &amp; Pesan Kunci</h2>
-  <p class="entry"><b>Panitia dan keluarga hajatan.</b> "Acara keluarga tetap bisa disaksikan saudara yang tidak hadir."</p>
-  <p class="entry"><b>Majelis dan panitia pengajian.</b> "Siaran jernih, tanpa repot mengurus alat sendiri."</p>
-  <p class="entry"><b>Sekolah dan kampus.</b> "Dokumentasi acara sekaligus siaran langsung untuk orang tua."</p>
-  <p class="entry"><b>Komunitas kecil.</b> "Harga bersahabat, pelayanan langsung dari pemilik."</p>
+  <h2><span class="sec-num">4</span>Target Pasar &amp; Pesan Kunci</h2>
+  <p class="entry"><b>Panitia &amp; keluarga hajatan</b>"Acara keluarga tetap bisa disaksikan saudara yang tidak hadir."</p>
+  <p class="entry"><b>Majelis &amp; panitia pengajian</b>"Siaran jernih, tanpa repot mengurus alat sendiri."</p>
+  <p class="entry"><b>Sekolah &amp; kampus</b>"Dokumentasi acara sekaligus siaran langsung untuk orang tua."</p>
+  <p class="entry"><b>Komunitas kecil</b>"Harga bersahabat, pelayanan langsung dari pemilik."</p>
 </section>
 
+<!-- ============================================================ -->
+<!-- 5. KANAL PROMOSI (dengan mockup HP) -->
+<!-- ============================================================ -->
 <section id="kanal">
-  <h2>5. Kanal Promosi</h2>
+  <h2><span class="sec-num">5</span>Kanal Promosi</h2>
+  <p>Ada dua kanal utama yang perlu Anda optimalkan. Berikut target tampilannya.</p>
+
+  <figure>
+    <svg viewBox="0 0 220 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contoh tampilan bio Instagram yang sudah dioptimalkan">
+      <rect x="10" y="10" width="200" height="380" rx="28" fill="#1e293b"/>
+      <rect x="18" y="18" width="184" height="364" rx="22" fill="#ffffff"/>
+      <rect x="18" y="18" width="184" height="20" rx="22" fill="#f1f5f9"/>
+      <rect x="90" y="22" width="40" height="10" rx="5" fill="#1e293b"/>
+      <circle cx="60" cy="86" r="26" fill="#0f766e"/>
+      <text x="60" y="92" text-anchor="middle" fill="#ffffff" font-family="system-ui" font-size="13" font-weight="700">ZP</text>
+      <g font-family="system-ui" font-size="10" fill="#1e293b" text-anchor="middle">
+        <text x="135" y="76" font-weight="700">124</text>
+        <text x="135" y="88" font-size="8" fill="#64748b">postingan</text>
+        <text x="172" y="76" font-weight="700">856</text>
+        <text x="172" y="88" font-size="8" fill="#64748b">pengikut</text>
+      </g>
+      <text x="30" y="138" font-family="system-ui" font-size="11" font-weight="700" fill="#1e293b">Zigzag Production</text>
+      <text x="30" y="153" font-family="system-ui" font-size="9" fill="#0f766e">Jasa Live Streaming · Malang</text>
+      <text x="30" y="167" font-family="system-ui" font-size="8" fill="#64748b">Pengajian · Kondangan · Event</text>
+      <text x="30" y="180" font-family="system-ui" font-size="8" fill="#64748b">Malang &amp; sekitarnya</text>
+      <text x="30" y="193" font-family="system-ui" font-size="8" fill="#0f766e" font-weight="600">wa.me/628xxxx</text>
+      <rect x="30" y="204" width="160" height="22" rx="6" fill="#0f766e"/>
+      <text x="110" y="219" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="600" fill="#ffffff">Chat WhatsApp</text>
+      <g transform="translate(30 240)">
+        <circle cx="18" cy="18" r="17" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+        <circle cx="18" cy="18" r="14" fill="#ccfbf1"/>
+        <text x="18" y="22" text-anchor="middle" font-family="system-ui" font-size="7" font-weight="600" fill="#134e4a">Paket</text>
+        <circle cx="66" cy="18" r="17" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+        <circle cx="66" cy="18" r="14" fill="#fde68a"/>
+        <text x="66" y="22" text-anchor="middle" font-family="system-ui" font-size="6" font-weight="600" fill="#92400e">Portofolio</text>
+        <circle cx="114" cy="18" r="17" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+        <circle cx="114" cy="18" r="14" fill="#fbcfe8"/>
+        <text x="114" y="22" text-anchor="middle" font-family="system-ui" font-size="7" font-weight="600" fill="#9d174d">Testi</text>
+      </g>
+      <g transform="translate(30 290)" fill="#f1f5f9">
+        <rect x="0" y="0" width="44" height="44" rx="3"/>
+        <rect x="50" y="0" width="44" height="44" rx="3"/>
+        <rect x="100" y="0" width="44" height="44" rx="3"/>
+      </g>
+    </svg>
+    <figcaption>Target tampilan bio Instagram Zigzag Production setelah optimasi. Elemen yang wajib ada: nama, jenis layanan, cakupan area, tautan kontak, dan highlight.</figcaption>
+  </figure>
+
   <h3>WhatsApp Business</h3>
   <ul>
     <li>Nama akun: <strong>Zigzag Production — Jasa Live Streaming</strong>.</li>
@@ -164,17 +357,117 @@ footer{text-align:center;padding:24px;color:var(--muted);font-size:.85rem}
   </ul>
 </section>
 
-<section id="kalender">
-  <h2>6. Kalender Konten 4 Minggu</h2>
-  <p><b>Minggu 1 — Perkenalan.</b> Reel singkat "Apa itu jasa live streaming Zigzag Production?"</p>
-  <p><b>Minggu 2 — Portofolio.</b> Carousel berisi cuplikan acara terbaik.</p>
-  <p><b>Minggu 3 — Edukasi.</b> "Tiga hal yang perlu disiapkan sebelum acara di-live."</p>
-  <p><b>Minggu 4 — Testimoni atau Promo.</b> Kutipan konsumen disertai informasi paket.</p>
-  <p>Jam posting disarankan pukul <strong>19.00–21.00</strong>, saat calon konsumen aktif membuka ponsel.</p>
-</section>
+<!-- ============================================================ -->
+<!-- 6. CARA MEMBUAT KONTEN IG — bab baru -->
+<!-- ============================================================ -->
+<section id="buatkonten">
+  <h2><span class="sec-num">6</span>Cara Membuat Konten Instagram</h2>
+  <p>Bab ini memandu Anda membuat konten tanpa perlu keahlian desain. Alat yang dipakai: <strong>HP</strong> dan aplikasi <strong>CapCut</strong> (gratis). Tidak perlu laptop.</p>
 
-<section id="template">
-  <h2>7. Template Caption &amp; Balasan Chat</h2>
+  <div class="callout key">
+    <b>PRINSIP DASAR.</b> Konten promosi tidak harus sempurna. Yang penting <strong>rutin</strong>, <strong>jelas</strong> apa yang dijual, dan <strong>ada ajakan bertindak</strong> (CTA).
+  </div>
+
+  <h3>Cara Memilih Jenis Konten</h3>
+  <p>Jenis konten yang tepat bergantung pada tahap akun Anda. Gunakan panduan ini.</p>
+  <p class="entry"><b>Akun masih baru (di bawah 10 konten)</b>Mulai dengan <strong>Reel perkenalan</strong>. Tujuannya memperkenalkan usaha kepada orang yang belum pernah dengar.</p>
+  <p class="entry"><b>Sudah 10 konten, belum ada DM masuk</b>Ganti fokus ke <strong>portofolio</strong> dan <strong>CTA jelas</strong>. Konten harus menunjukkan bukti kerja, bukan sekadar kata-kata.</p>
+  <p class="entry"><b>DM masuk tapi tidak jadi pesanan</b>Tambahkan <strong>paket</strong> dan <strong>testimoni</strong>. Calon konsumen butuh kepastian harga dan bukti kualitas.</p>
+  <p class="entry"><b>Sudah stabil</b>Perluas ke <strong>edukasi</strong> (tips sebelum acara) dan <strong>behind the scenes</strong> untuk membangun kedekatan.</p>
+
+  <h3>Membuat Reel dengan CapCut — 7 Langkah</h3>
+  <p>Berikut alur membuat satu Reel dari rekaman HP sampai siap tayang. Ilustrasi di bawah menunjukkan posisi klip, teks, dan musik di layar CapCut.</p>
+
+  <figure>
+    <svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tampilan timeline CapCut dengan tiga klip video, satu teks, dan musik latar">
+      <rect x="10" y="10" width="200" height="150" rx="8" fill="#1e293b"/>
+      <rect x="10" y="10" width="200" height="110" rx="8" fill="#334155"/>
+      <text x="110" y="70" text-anchor="middle" font-family="system-ui" font-size="11" fill="#94a3b8">PREVIEW VIDEO</text>
+      <rect x="30" y="130" width="160" height="8" rx="4" fill="#475569"/>
+      <rect x="220" y="10" width="470" height="150" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+      <g font-family="system-ui" font-size="9" fill="#64748b">
+        <text x="230" y="25">0s</text>
+        <text x="290" y="25">5s</text>
+        <text x="350" y="25">10s</text>
+        <text x="410" y="25">15s</text>
+        <text x="470" y="25">20s</text>
+        <text x="530" y="25">25s</text>
+        <text x="590" y="25">30s</text>
+        <text x="650" y="25">35s</text>
+      </g>
+      <line x1="380" y1="20" x2="380" y2="150" stroke="#ef4444" stroke-width="2"/>
+      <polygon points="374,20 386,20 380,28" fill="#ef4444"/>
+      <rect x="230" y="40" width="120" height="30" rx="4" fill="#0f766e" opacity="0.85"/>
+      <text x="290" y="59" text-anchor="middle" font-family="system-ui" font-size="10" fill="#ffffff" font-weight="600">Klip 1 · pembuka</text>
+      <rect x="350" y="40" width="100" height="30" rx="4" fill="#0f766e" opacity="0.7"/>
+      <text x="400" y="59" text-anchor="middle" font-family="system-ui" font-size="10" fill="#ffffff" font-weight="600">Klip 2 · acara</text>
+      <rect x="450" y="40" width="80" height="30" rx="4" fill="#0f766e" opacity="0.55"/>
+      <text x="490" y="59" text-anchor="middle" font-family="system-ui" font-size="10" fill="#ffffff" font-weight="600">Klip 3 · penutup</text>
+      <rect x="350" y="78" width="150" height="22" rx="4" fill="#fbbf24"/>
+      <text x="425" y="93" text-anchor="middle" font-family="system-ui" font-size="9" fill="#78350f" font-weight="600">"Live acara Anda"</text>
+      <rect x="230" y="108" width="380" height="18" rx="4" fill="#fbcfe8"/>
+      <g stroke="#9d174d" stroke-width="1" opacity="0.6">
+        <line x1="245" y1="112" x2="245" y2="122"/>
+        <line x1="255" y1="110" x2="255" y2="124"/>
+        <line x1="265" y1="114" x2="265" y2="120"/>
+        <line x1="275" y1="110" x2="275" y2="124"/>
+        <line x1="285" y1="112" x2="285" y2="122"/>
+        <line x1="295" y1="109" x2="295" y2="125"/>
+        <line x1="305" y1="113" x2="305" y2="121"/>
+        <line x1="315" y1="111" x2="315" y2="123"/>
+        <line x1="325" y1="110" x2="325" y2="124"/>
+      </g>
+      <text x="420" y="122" text-anchor="middle" font-family="system-ui" font-size="9" fill="#9d174d" font-weight="600">Musik latar bebas royalti</text>
+      <text x="230" y="152" font-family="system-ui" font-size="9" fill="#64748b">Tiga lapisan: video, teks, audio</text>
+    </svg>
+    <figcaption>Tampilan timeline CapCut. Klip video ada di lapisan atas, teks di tengah, musik di bawah. Panah merah menunjukkan posisi pemutaran saat ini.</figcaption>
+  </figure>
+
+  <ol class="steps">
+    <li><b>Rekam klip pendek di HP.</b> Ambil 3–5 klip berdurasi 5–8 detik: suasana acara, kamera dari samping, dan satu momen puncak (mis. pengantin atau pembicara). Rekam dengan <strong>posisi HP mendatar diputar 90° ke kanan</strong> agar hasil vertikal.</li>
+    <li><b>Buka CapCut, ketuk "New Project".</b> Pilih semua klip yang sudah direkam. Ketuk "Add".</li>
+    <li><b>Potong bagian tidak perlu.</b> Ketuk satu klip di timeline, lalu seret ujung kiri atau kanan untuk memangkas bagian pembuka/penutup yang berantakan.</li>
+    <li><b>Tambahkan teks judul.</b> Ketuk menu <strong>Text</strong> → <strong>Add text</strong> → ketik, mis. <i>"Kami siap menyiarkan acara Anda"</i>. Atur posisi di tengah atas. Beri latar semi-transparan agar mudah dibaca.</li>
+    <li><b>Tambahkan musik latar.</b> Ketuk menu <strong>Audio</strong> → <strong>Sounds</strong> → pilih musik kategori <i>acoustic</i> atau <i>ambient</i> yang bebas royalti. Pastikan volumenya tidak menutupi suara asli acara (atur ke 20–30%).</li>
+    <li><b>Ekspor video.</b> Ketuk tombol ekspor di pojok kanan atas → pilih <strong>1080p / 30fps</strong> → tunggu proses selesai. Video tersimpan di galeri HP.</li>
+    <li><b>Unggah ke Instagram sebagai Reels.</b> Buka Instagram → + → pilih video → pilih tab <strong>Reels</strong> → tambahkan caption dan 3–5 hashtag (mis. #jasalivestreaming #malang #weddingmalang) → posting.</li>
+  </ol>
+
+  <div class="callout tip">
+    <b>TIP HEMAT WAKTU.</b> Rekam sekali, jadikan stok. Dalam satu acara, ambil 10–15 klip pendek. Stok ini cukup untuk 3–4 Reel berbeda tanpa perlu syuting ulang.
+  </div>
+
+  <h3>Contoh untuk 4 Jenis Konten</h3>
+
+  <details>
+    <summary>Reel Perkenalan (10–15 detik) — untuk akun baru</summary>
+    <p><strong>Isi:</strong> 3 klip suasana acara + teks di layar.</p>
+    <p><strong>Alur teks:</strong> detik 0–4: "Acara keluarga, tetap bisa disaksikan bersama" → detik 5–9: "Live streaming profesional di Malang" → detik 10–15: "Chat WA [nomor]".</p>
+    <p><strong>Caption:</strong> <i>"Acara Anda tetap bisa disaksikan saudara yang tidak hadir. Zigzag Production melayani live streaming pengajian, kondangan, dan event di Malang &amp; sekitarnya. Info paket: chat WA [nomor]."</i></p>
+  </details>
+
+  <details>
+    <summary>Reel Portofolio (15–25 detik) — untuk membangun bukti</summary>
+    <p><strong>Isi:</strong> montase 4–5 klip acara terbaik dari berbagai event, tanpa teks panjang.</p>
+    <p><strong>Alur teks:</strong> hanya nama acara per klip (mis. "Pengajian · Malang, Okt 2026"). Di akhir: "Portofolio lengkap di highlight".</p>
+    <p><strong>Caption:</strong> <i>"Beberapa acara yang sudah kami siarkan. Setiap acara ditangani langsung oleh tim kami, dengan peralatan profesional. Mau acara Anda berikutnya? Chat WA [nomor]."</i></p>
+  </details>
+
+  <details>
+    <summary>Carousel Portofolio (5–7 slide) — untuk menampilkan detail</summary>
+    <p>Carousel = satu postingan berisi beberapa slide foto, bukan video. Cocok untuk menampilkan portofolio dengan penjelasan.</p>
+    <p><strong>Slide 1:</strong> cover dengan judul "Portofolio Zigzag Production". <strong>Slide 2–6:</strong> satu foto per slide, masing-masing dengan keterangan acara. <strong>Slide 7:</strong> ajakan "Chat WA untuk konsultasi".</p>
+    <p><strong>Alat:</strong> buat slide di Canva (template gratis, ukuran "Instagram Post 1080x1080"), unduh semua, lalu unggah sekaligus di Instagram.</p>
+  </details>
+
+  <details>
+    <summary>Story Behind the Scenes — untuk membangun kedekatan</summary>
+    <p><strong>Isi:</strong> foto tim sedang setting kamera, atau foto peralatan sebelum acara dimulai.</p>
+    <p><strong>Teks di Story:</strong> <i>"Persiapan live pengajian sore ini. Doakan lancar!"</i> + stiker "Tanya Jawab" untuk memancing interaksi.</p>
+    <p>Story tidak perlu diedit dengan CapCut. Cukup tambahkan teks di aplikasi Instagram langsung.</p>
+  </details>
+
+  <h3>Template Caption Siap Pakai</h3>
   <h3>Caption perkenalan</h3>
   <pre>Acara keluarga tetap bisa disaksikan bersama, meski tidak semua bisa hadir. 🎥
 Zigzag Production melayani live streaming pengajian, kondangan, dan acara lainnya di Malang &amp; sekitarnya.
@@ -188,30 +481,161 @@ Dari situ saya bantu rekomendasikan paket yang paling sesuai.</pre>
 Saya kirimkan ringkasan paketnya ya. Kalau cocok, bisa langsung kami kunci jadwalnya.</pre>
 </section>
 
-<section id="alur">
-  <h2>8. Alur Pemesanan</h2>
-  <ol>
-    <li>Calon konsumen menghubungi melalui WhatsApp atau Instagram.</li>
-    <li>Catat nama, jenis acara, tanggal, lokasi, dan durasi.</li>
-    <li>Rekomendasikan paket, lalu kirim ringkasan penawaran.</li>
-    <li>Konfirmasi jadwal dan uang muka.</li>
-    <li>Catat di spreadsheet sederhana berisi tanggal, nama, dan status.</li>
-  </ol>
-  <p>Pencatatan inilah yang nantinya menjadi data evaluasi — tanpa catatan, promosi tidak bisa diukur.</p>
+<!-- ============================================================ -->
+<!-- 7. KALENDER KONTEN (dengan SVG grid) -->
+<!-- ============================================================ -->
+<section id="kalender">
+  <h2><span class="sec-num">7</span>Kalender Konten 4 Minggu</h2>
+  <p>Posting minimal sekali per minggu. Berikut pola yang bisa Anda ikuti. Ilustrasi di bawah menunjukkan ritme posting yang disarankan.</p>
+
+  <figure>
+    <svg viewBox="0 0 560 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kalender konten empat minggu dengan satu kali posting per minggu">
+      <g font-family="system-ui" fill="#1e293b">
+        <text x="10" y="30" font-size="10" font-weight="700">Minggu 1</text>
+        <text x="10" y="75" font-size="10" font-weight="700">Minggu 2</text>
+        <text x="10" y="120" font-size="10" font-weight="700">Minggu 3</text>
+        <text x="10" y="165" font-size="10" font-weight="700">Minggu 4</text>
+        <g font-size="8" fill="#64748b" text-anchor="middle">
+          <text x="120" y="15">Sen</text>
+          <text x="180" y="15">Sel</text>
+          <text x="240" y="15">Rab</text>
+          <text x="300" y="15">Kam</text>
+          <text x="360" y="15">Jum</text>
+          <text x="420" y="15">Sab</text>
+          <text x="480" y="15">Min</text>
+        </g>
+        <g fill="#e2e8f0">
+          <rect x="95" y="30" width="50" height="28" rx="4"/>
+          <rect x="155" y="30" width="50" height="28" rx="4"/>
+          <rect x="215" y="30" width="50" height="28" rx="4"/>
+          <rect x="275" y="30" width="50" height="28" rx="4"/>
+          <rect x="335" y="30" width="50" height="28" rx="4"/>
+          <rect x="395" y="30" width="50" height="28" rx="4"/>
+          <rect x="455" y="30" width="50" height="28" rx="4"/>
+        </g>
+        <rect x="275" y="30" width="50" height="28" rx="4" fill="#0f766e"/>
+        <text x="300" y="48" text-anchor="middle" font-size="8" fill="#ffffff" font-weight="600">Post</text>
+        <g fill="#e2e8f0">
+          <rect x="95" y="75" width="50" height="28" rx="4"/>
+          <rect x="155" y="75" width="50" height="28" rx="4"/>
+          <rect x="215" y="75" width="50" height="28" rx="4"/>
+          <rect x="275" y="75" width="50" height="28" rx="4"/>
+          <rect x="335" y="75" width="50" height="28" rx="4"/>
+          <rect x="395" y="75" width="50" height="28" rx="4"/>
+          <rect x="455" y="75" width="50" height="28" rx="4"/>
+        </g>
+        <rect x="335" y="75" width="50" height="28" rx="4" fill="#0f766e"/>
+        <text x="360" y="93" text-anchor="middle" font-size="8" fill="#ffffff" font-weight="600">Post</text>
+        <g fill="#e2e8f0">
+          <rect x="95" y="120" width="50" height="28" rx="4"/>
+          <rect x="155" y="120" width="50" height="28" rx="4"/>
+          <rect x="215" y="120" width="50" height="28" rx="4"/>
+          <rect x="275" y="120" width="50" height="28" rx="4"/>
+          <rect x="335" y="120" width="50" height="28" rx="4"/>
+          <rect x="395" y="120" width="50" height="28" rx="4"/>
+          <rect x="455" y="120" width="50" height="28" rx="4"/>
+        </g>
+        <rect x="215" y="120" width="50" height="28" rx="4" fill="#0f766e"/>
+        <text x="240" y="138" text-anchor="middle" font-size="8" fill="#ffffff" font-weight="600">Post</text>
+        <g fill="#e2e8f0">
+          <rect x="95" y="165" width="50" height="28" rx="4"/>
+          <rect x="155" y="165" width="50" height="28" rx="4"/>
+          <rect x="215" y="165" width="50" height="28" rx="4"/>
+          <rect x="275" y="165" width="50" height="28" rx="4"/>
+          <rect x="335" y="165" width="50" height="28" rx="4"/>
+          <rect x="395" y="165" width="50" height="28" rx="4"/>
+          <rect x="455" y="165" width="50" height="28" rx="4"/>
+        </g>
+        <rect x="395" y="165" width="50" height="28" rx="4" fill="#0f766e"/>
+        <text x="420" y="183" text-anchor="middle" font-size="8" fill="#ffffff" font-weight="600">Post</text>
+      </g>
+    </svg>
+    <figcaption>Satu posting per minggu, di hari berbeda, agar ritme terlihat alami dan tidak menumpuk di satu waktu.</figcaption>
+  </figure>
+
+  <p class="entry"><b>Minggu 1 — Perkenalan</b>Reel singkat "Apa itu jasa live streaming Zigzag Production?".</p>
+  <p class="entry"><b>Minggu 2 — Portofolio</b>Carousel atau Reel berisi cuplikan acara terbaik.</p>
+  <p class="entry"><b>Minggu 3 — Edukasi</b>"Tiga hal yang perlu disiapkan sebelum acara di-live."</p>
+  <p class="entry"><b>Minggu 4 — Testimoni atau Promo</b>Kutipan konsumen disertai informasi paket.</p>
+  <p>Jam posting disarankan pukul <strong>19.00–21.00</strong>, saat calon konsumen aktif membuka ponsel.</p>
 </section>
 
+<!-- ============================================================ -->
+<!-- 8. ALUR PEMESANAN (dengan workflow SVG) -->
+<!-- ============================================================ -->
+<section id="alur">
+  <h2><span class="sec-num">8</span>Alur Pemesanan</h2>
+  <p>Setiap inkuiri harus melewati lima langkah berikut agar tidak ada yang tercecer. Ilustrasi di bawah menunjukkan alurnya.</p>
+
+  <figure>
+    <svg viewBox="0 0 700 130" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram lima langkah alur pemesanan dari chat masuk hingga pencatatan data">
+      <defs>
+        <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+          <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/>
+        </marker>
+      </defs>
+      <g font-family="system-ui" font-size="10" fill="#1e293b" text-anchor="middle">
+        <circle cx="70" cy="50" r="26" fill="#0f766e"/>
+        <text x="70" y="55" fill="#ffffff" font-size="15" font-weight="700">1</text>
+        <text x="70" y="100">Chat masuk</text>
+        <line x1="100" y1="50" x2="140" y2="50" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+        <circle cx="170" cy="50" r="26" fill="#0f766e"/>
+        <text x="170" y="55" fill="#ffffff" font-size="15" font-weight="700">2</text>
+        <text x="170" y="100">Catat detail</text>
+        <line x1="200" y1="50" x2="240" y2="50" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+        <circle cx="270" cy="50" r="26" fill="#0f766e"/>
+        <text x="270" y="55" fill="#ffffff" font-size="15" font-weight="700">3</text>
+        <text x="270" y="100">Rekomendasi</text>
+        <line x1="300" y1="50" x2="340" y2="50" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+        <circle cx="370" cy="50" r="26" fill="#0f766e"/>
+        <text x="370" y="55" fill="#ffffff" font-size="15" font-weight="700">4</text>
+        <text x="370" y="100">Konfirmasi</text>
+        <line x1="400" y1="50" x2="440" y2="50" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+        <circle cx="470" cy="50" r="26" fill="#0f766e"/>
+        <text x="470" y="55" fill="#ffffff" font-size="15" font-weight="700">5</text>
+        <text x="470" y="100">Catat status</text>
+        <line x1="500" y1="50" x2="540" y2="50" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+        <circle cx="590" cy="50" r="30" fill="#fbbf24"/>
+        <text x="590" y="48" font-size="11" font-weight="700" fill="#78350f">DATA</text>
+        <text x="590" y="62" font-size="9" fill="#78350f">evaluasi</text>
+      </g>
+    </svg>
+    <figcaption>Lima langkah wajib. Langkah kelima (pencatatan) adalah yang paling sering dilupakan, padahal inilah sumber data evaluasi.</figcaption>
+  </figure>
+
+  <ol class="steps">
+    <li><b>Chat masuk.</b> Calon konsumen menghubungi via WhatsApp atau DM Instagram.</li>
+    <li><b>Catat detail.</b> Nama, jenis acara, tanggal, lokasi, dan durasi. Tanpa ini, Anda tidak bisa membuat penawaran.</li>
+    <li><b>Rekomendasi paket.</b> Kirim ringkasan penawaran sesuai kebutuhan.</li>
+    <li><b>Konfirmasi.</b> Sepakati jadwal dan uang muka.</li>
+    <li><b>Catat status.</b> Tulis di spreadsheet sederhana: tanggal, nama, sumber chat, status (deal / prospek / batal).</li>
+  </ol>
+  <div class="callout info">
+    <b>CATATAN.</b> Pencatatan inilah yang menjadi sumber data evaluasi. Tanpa catatan, Anda tidak bisa tahu apakah promosi bekerja atau tidak.
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 9. EVALUASI -->
+<!-- ============================================================ -->
 <section id="evaluasi">
-  <h2>9. Evaluasi Sederhana</h2>
+  <h2><span class="sec-num">9</span>Evaluasi Sederhana</h2>
   <ul class="checklist">
     <li>Hitung jumlah chat dan DM masuk setiap minggu.</li>
     <li>Hitung berapa yang berlanjut menjadi pemesanan.</li>
     <li>Catat jenis acara yang paling sering ditanyakan.</li>
     <li>Evaluasi setiap akhir bulan: konten mana yang paling banyak dilihat?</li>
   </ul>
+  <div class="callout tip">
+    <b>UKURAN KECIL LEBIH BAIK.</b> Tidak perlu sistem rumit. Cukup satu spreadsheet berisi tanggal, nama, sumber chat, dan status. Isi setiap hari, lihat setiap akhir minggu.
+  </div>
 </section>
 
+<!-- ============================================================ -->
+<!-- 10. KEBERLANJUTAN -->
+<!-- ============================================================ -->
 <section id="lanjut">
-  <h2>10. Rencana Keberlanjutan</h2>
+  <h2><span class="sec-num">10</span>Rencana Keberlanjutan</h2>
   <ul>
     <li><strong>Pengelola:</strong> [nama pengelola] memegang akun dan menjalankan kalender konten.</li>
     <li><strong>Rutinitas:</strong> posting minimal satu kali per minggu dan memeriksa chat dua kali sehari.</li>
