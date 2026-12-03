@@ -77,7 +77,6 @@ header.hero{
   padding:5px 12px;border-radius:999px;
 }
 .pill.guide{background:rgba(37,99,235,.22);color:#93c5fd;border:1px solid rgba(59,130,246,.4)}
-.pill.mayer{background:rgba(255,255,255,.08);color:#e2e8f0;border:1px solid rgba(255,255,255,.15)}
 .credit-chip{
   font-size:.78rem;color:#cbd5e1;background:rgba(255,255,255,.06);
   border:1px solid rgba(255,255,255,.12);padding:5px 12px;border-radius:999px;
@@ -127,7 +126,6 @@ header.hero{
   padding:14px;
   position:relative;
 }
-/* Rule of thirds lines */
 .hud-screen::before{
   content:"";position:absolute;inset:0;
   background-image:
@@ -237,11 +235,6 @@ section.card h2{
   background:var(--studio-dark);color:#ffffff;
   font-weight:800;font-size:.86rem;flex-shrink:0;
 }
-.principle-badge{
-  font-size:.72rem;font-weight:700;color:var(--primary-dark);
-  background:var(--primary-tint);border:1px solid var(--primary-border);
-  padding:4px 10px;border-radius:999px;
-}
 section.card h3{
   margin:22px 0 10px;font-size:1.03rem;font-weight:700;color:var(--ink);
 }
@@ -279,7 +272,7 @@ strong{color:var(--ink)}
   width:8px;height:8px;border-radius:50%;background:var(--primary);flex-shrink:0;
 }
 
-/* CALLOUTS (SIGNALING) */
+/* CALLOUTS */
 .callout{
   padding:14px 18px;border-radius:12px;margin:16px 0;font-size:.93rem;
   display:flex;gap:12px;align-items:flex-start;
@@ -312,7 +305,7 @@ ol.steps li::before{
 }
 
 /* ============================================================
-   REALISTIC UI MOCKUPS (NO CARTOON SVGs)
+   REALISTIC UI MOCKUPS & VISUAL DIAGRAMS
    ============================================================ */
 .ui-showcase{
   background:var(--surface-subtle);
@@ -325,6 +318,83 @@ ol.steps li::before{
   margin-top:12px;font-size:.84rem;color:var(--muted);text-align:center;line-height:1.5;
 }
 .ui-caption strong{color:var(--ink)}
+
+/* PAGE 1 VISUAL 1: USP FORMULA BUILDER */
+.usp-builder{
+  display:flex;flex-direction:column;gap:14px;
+}
+.usp-inputs{
+  display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:center;
+}
+.usp-pill-card{
+  background:#ffffff;border:1.5px solid #cbd5e1;border-radius:10px;padding:12px;
+}
+.usp-pill-card .lbl{
+  font-size:.68rem;font-weight:800;text-transform:uppercase;color:var(--primary);letter-spacing:.04em;
+}
+.usp-pill-card .val{
+  font-size:.84rem;font-weight:700;color:var(--ink);margin-top:3px;
+}
+.usp-plus{
+  font-weight:800;font-size:1.1rem;color:var(--primary);text-align:center;
+}
+.usp-output{
+  background:var(--studio-dark);color:#f8fafc;border-radius:12px;padding:14px 16px;
+  border-left:4px solid var(--primary);
+}
+.usp-output .out-head{
+  font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;
+  color:#93c5fd;margin-bottom:4px;display:flex;justify-content:space-between;
+}
+.usp-output p{margin:0;color:#ffffff;font-size:.9rem;line-height:1.55}
+
+/* PAGE 1 VISUAL 2: PACKAGE TIER MATRIX & SLOT METER */
+.tier-matrix{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px;
+}
+.tier-col{
+  background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:12px;
+}
+.tier-col.highlight{
+  border:2px solid var(--primary);background:#ffffff;
+}
+.tier-top{
+  display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;
+}
+.tier-name{font-size:.86rem;font-weight:800;color:var(--ink)}
+.tier-tag{
+  font-size:.64rem;font-weight:800;padding:2px 6px;border-radius:4px;
+  background:var(--primary-tint);color:var(--primary);text-transform:uppercase;
+}
+.tier-specs{list-style:none;padding:0;margin:0;font-size:.78rem}
+.tier-specs li{
+  margin:4px 0;padding-left:14px;position:relative;color:var(--ink-body);
+}
+.tier-specs li::before{
+  content:"▪";position:absolute;left:0;color:var(--primary);font-weight:800;
+}
+.slot-bar-box{
+  background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:10px 14px;
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;
+}
+.slot-blocks{display:flex;gap:6px}
+.slot-unit{
+  padding:4px 10px;border-radius:6px;font-size:.72rem;font-weight:700;
+}
+.slot-unit.booked{background:var(--studio-dark);color:#fff}
+.slot-unit.open{background:var(--emerald-tint);color:var(--emerald);border:1px dashed var(--emerald)}
+
+/* PAGE 1 VISUAL 3: AUDIENCE TO ANGLE MAPPING */
+.map-rows{display:flex;flex-direction:column;gap:8px}
+.map-row{
+  display:grid;grid-template-columns:1.1fr auto 1.2fr auto 1.4fr;gap:8px;align-items:center;
+  background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:10px 12px;
+  font-size:.8rem;
+}
+.map-seg{font-weight:800;color:var(--ink)}
+.map-pain{color:var(--live-red);font-weight:600}
+.map-angle{color:var(--primary-dark);font-weight:700;background:var(--primary-tint);padding:4px 8px;border-radius:6px}
+.map-arrow{color:var(--muted);font-weight:800;text-align:center}
 
 /* Annotated Pin Badge */
 .pin{
@@ -459,7 +529,7 @@ ol.steps li::before{
 .track-clip.txt{background:#b45309;color:#fef3c7;border:1px solid #fbbf24;max-width:75%}
 .track-clip.aud{background:#065f46;color:#d1fae5;border:1px solid #34d399}
 
-/* TEMPLATE WIREFRAME CARDS (PAGE 3) */
+/* TEMPLATE WIREFRAME CARDS */
 .tpl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px;margin:14px 0}
 .tpl-box{
   background:#ffffff;border:1px solid var(--border);border-radius:14px;
@@ -481,7 +551,7 @@ ol.steps li::before{
 .tpl-info h4{margin:4px 0 6px;font-size:.95rem;color:var(--ink)}
 .tpl-info p{margin:0;font-size:.84rem;line-height:1.5}
 
-/* REALISTIC GOOGLE SHEETS TRACKER MOCKUP (PAGE 4) */
+/* REALISTIC GOOGLE SHEETS TRACKER MOCKUP */
 .sheet-ui{
   background:#ffffff;border:1px solid #cbd5e1;border-radius:12px;overflow:hidden;
   box-shadow:var(--shadow-sm);
@@ -611,6 +681,11 @@ footer strong{color:#ffffff}
 @media(max-width:780px){
   .hero-grid{grid-template-columns:1fr}
   .page-tabs{grid-template-columns:repeat(2,1fr)}
+  .usp-inputs{grid-template-columns:1fr}
+  .usp-plus{transform:rotate(90deg)}
+  .tier-matrix{grid-template-columns:1fr}
+  .map-row{grid-template-columns:1fr;gap:4px}
+  .map-arrow{display:none}
   .dual-phone-layout{grid-template-columns:1fr}
   .capcut-workspace{grid-template-columns:1fr}
   .capcut-preview{max-width:180px;margin:0 auto}
@@ -715,7 +790,6 @@ footer strong{color:#ffffff}
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">0</span>Glosarium Istilah Promosi Digital</h2>
-      <span class="principle-badge">Prinsip Pre-training</span>
     </div>
     <p>Sebelum menyusun materi promosi, pahami terlebih dahulu 8 istilah dasar yang akan digunakan di sepanjang panduan ini:</p>
     <div class="glossary">
@@ -734,32 +808,56 @@ footer strong{color:#ffffff}
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">1</span>Cara Merumuskan Nilai Jual Usaha (USP)</h2>
-      <span class="principle-badge">Prinsip Signaling &amp; Coherence</span>
     </div>
-    <p>Kesalahan umum UMKM saat mulai berpromosi adalah hanya menulis <i>"Menerima jasa live streaming"</i> tanpa menjelaskan alasan mengapa konsumen harus memilih mereka. Gunakan rumus 3 unsur berikut untuk menyusun kalimat nilai jual:</p>
+    <p>Kesalahan umum UMKM saat mulai berpromosi adalah hanya menulis <i>"Menerima jasa live streaming"</i> tanpa menjelaskan alasan mengapa konsumen harus memilih mereka. Gabungkan 3 unsur berikut menjadi satu kalimat perkenalan utama:</p>
+
+    <!-- VISUAL 1: FORMULA BUILDER NILAI JUAL -->
+    <div class="ui-showcase" role="img" aria-label="Bagan penggabungan tiga unsur nilai jual menjadi kalimat perkenalan 20 detik">
+      <div class="usp-builder">
+        <div class="usp-inputs">
+          <div class="usp-pill-card">
+            <div class="lbl">1. Spesialisasi Acara</div>
+            <div class="val">Pengajian, Kondangan &amp; Seminar</div>
+          </div>
+          <div class="usp-plus">+</div>
+          <div class="usp-pill-card">
+            <div class="lbl">2. Cakupan Wilayah</div>
+            <div class="val">Malang Raya &amp; Kota Sekitar</div>
+          </div>
+          <div class="usp-plus">+</div>
+          <div class="usp-pill-card">
+            <div class="lbl">3. Keunggulan Utama</div>
+            <div class="val">Siaran Jernih &amp; Langsung ke Pemilik</div>
+          </div>
+        </div>
+
+        <div class="usp-output">
+          <div class="out-head">
+            <span>Hasil Kalimat Perkenalan (20 Detik)</span>
+            <span class="mono">SIAP PAKAI DI BIO &amp; CHAT</span>
+          </div>
+          <p>"<strong>Zigzag Production</strong> melayani live streaming pengajian, kondangan, dan seminar di Malang &amp; sekitarnya, dengan peralatan memadai serta konsultasi langsung ke pemilik."</p>
+        </div>
+      </div>
+      <p class="ui-caption"><strong>Rumus Menyusun Kalimat Utama:</strong> Pastikan calon konsumen langsung menangkap <em>apa layanannya</em>, <em>di mana lokasinya</em>, dan <em>apa kelebihannya</em> dalam sekali baca.</p>
+    </div>
 
     <div class="grid-3">
       <div class="guide-box">
-        <span class="gb-tag">Unsur 1 · Spesialisasi</span>
-        <h4>Jenis Acara yang Dikuasai</h4>
-        <p>Sebutkan secara spesifik acara yang sering ditangani: pengajian, akad/resepsi pernikahan, wisuda, atau seminar.</p>
+        <span class="gb-tag">Langkah 1</span>
+        <h4>Sebutkan Jenis Acara</h4>
+        <p>Hindari istilah terlalu luas. Tulis spesifik acara yang sering ditangani agar panitia merasa relevan.</p>
       </div>
       <div class="guide-box">
-        <span class="gb-tag">Unsur 2 · Cakupan Area</span>
-        <h4>Batas Wilayah Layanan</h4>
-        <p>Tuliskan lokasi basis usaha dengan jelas (contoh: <strong>Malang Raya &amp; kota sekitar</strong>) agar tidak membuang waktu tanya-jawab luar jangkauan.</p>
+        <span class="gb-tag">Langkah 2</span>
+        <h4>Tegaskan Batas Area</h4>
+        <p>Mencantumkan <strong>Malang &amp; sekitarnya</strong> menyaring calon klien yang sesuai jangkauan transportasi tim.</p>
       </div>
       <div class="guide-box">
-        <span class="gb-tag">Unsur 3 · Keunggulan Layanan</span>
-        <h4>Pembeda dari Kompetitor</h4>
-        <p>Tekankan kesiapan perangkat produksi yang stabil serta komunikasi konsultasi langsung dengan pemilik usaha.</p>
+        <span class="gb-tag">Langkah 3</span>
+        <h4>Tonjolkan Kemudahan</h4>
+        <p>Komunikasi langsung dengan pemilik mempercepat keputusan tanpa melalui perantara yang berbelit.</p>
       </div>
-    </div>
-
-    <div class="callout key">
-      <span class="callout-label">Contoh Penerapan</span>
-      <div><strong>Kalimat Nilai Jual (Zigzag Production):</strong><br>
-      <i>"Zigzag Production membantu panitia dan keluarga menyiarkan acara pengajian, kondangan, maupun seminar di Malang &amp; sekitarnya dengan kualitas gambar jernih dan komunikasi langsung ke pemilik."</i></div>
     </div>
   </section>
 
@@ -767,31 +865,67 @@ footer strong{color:#ffffff}
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">2</span>Cara Menyusun Struktur Paket Layanan</h2>
-      <span class="principle-badge">Prinsip Segmenting</span>
     </div>
-    <p>Calon konsumen sering ragu menghubungi penyedia jasa jika tidak ada gambaran pembagian layanan. Agar mudah dipahami, bagi penawaran menjadi <strong>3 tingkatan paket</strong> berdasarkan skala acara—bukan berdasarkan istilah teknis kamera yang membingungkan orang awam.</p>
+    <p>Calon konsumen sering ragu menghubungi penyedia jasa jika tidak ada gambaran pembagian layanan. Bagi penawaran menjadi <strong>3 tingkatan paket</strong> berdasarkan skala acara—bukan istilah teknis kamera yang membingungkan orang awam:</p>
 
-    <div class="grid-3">
-      <div class="guide-box">
-        <span class="gb-tag">Tingkat 1 · Skala Intim</span>
-        <h4>Paket Acara Keagamaan / Rutin</h4>
-        <p><strong>Komponen yang perlu ditulis:</strong> 1 kamera, 1 operator, durasi siaran (misal [X] jam), tautan siaran YouTube/Zoom, serta keterangan <i>"Mulai Rp [...]"</i>.</p>
+    <!-- VISUAL 2: MATRIKS PAKET & KAPASITAS SLOT -->
+    <div class="ui-showcase" role="img" aria-label="Bagan perbandingan struktur 3 paket layanan dan indikator batas kapasitas bulanan">
+      <div class="tier-matrix">
+        <div class="tier-col">
+          <div class="tier-top">
+            <span class="tier-name">Paket Pengajian</span>
+            <span class="tier-tag">Skala Intim</span>
+          </div>
+          <ul class="tier-specs">
+            <li>1 Kamera + 1 Operator</li>
+            <li>Durasi [X] Jam Siaran</li>
+            <li>Link YouTube / Zoom</li>
+            <li>Label: <strong>Mulai Rp [...]</strong></li>
+          </ul>
+        </div>
+
+        <div class="tier-col highlight">
+          <div class="tier-top">
+            <span class="tier-name">Paket Kondangan</span>
+            <span class="tier-tag">Paling Diminati</span>
+          </div>
+          <ul class="tier-specs">
+            <li>1 Kamera + 1 Operator</li>
+            <li>Durasi Akad &amp; Resepsi</li>
+            <li>Grafis Nama Mempelai</li>
+            <li>Label: <strong>Mulai Rp [...]</strong></li>
+          </ul>
+        </div>
+
+        <div class="tier-col">
+          <div class="tier-top">
+            <span class="tier-name">Paket Acara Besar</span>
+            <span class="tier-tag">Multi-Sudut</span>
+          </div>
+          <ul class="tier-specs">
+            <li>2 Kamera (Wide &amp; Close)</li>
+            <li>Integrasi Audio Mixer</li>
+            <li>Konser / Wisuda / Seminar</li>
+            <li>Label: <strong>Mulai Rp [...]</strong></li>
+          </ul>
+        </div>
       </div>
-      <div class="guide-box">
-        <span class="gb-tag">Tingkat 2 · Skala Keluarga</span>
-        <h4>Paket Hajatan / Pernikahan</h4>
-        <p><strong>Komponen yang perlu ditulis:</strong> 1 kamera statis/dinamis, 1 operator, durasi akad/resepsi, dan tampilan grafis nama mempelai.</p>
+
+      <div class="slot-bar-box">
+        <div style="font-size:.8rem;font-weight:700;color:var(--ink)">Indikator Kapasitas Produksi (Cantumkan di Bio):</div>
+        <div class="slot-blocks mono">
+          <span class="slot-unit booked">Slot 1 · Terisi</span>
+          <span class="slot-unit booked">Slot 2 · Terisi</span>
+          <span class="slot-unit open">Slot 3 · Kosong</span>
+          <span class="slot-unit open">Slot 4 · Kosong</span>
+        </div>
       </div>
-      <div class="guide-box">
-        <span class="gb-tag">Tingkat 3 · Skala Panggung</span>
-        <h4>Paket Acara Besar / Multi-Sudut</h4>
-        <p><strong>Komponen yang perlu ditulis:</strong> 2 kamera (<i>wide</i> &amp; <i>close-up</i>), integrasi audio mixer panggung, dan kru teknis penuh.</p>
-      </div>
+      <p class="ui-caption"><strong>Tips Penyusunan Harga:</strong> Gunakan kata awalan <em>"Mulai Rp [...]"</em> pada katalog publik, lalu kirimkan rincian harga final setelah mengetahui lokasi dan durasi acara via chat pribadi.</p>
     </div>
 
     <div class="callout tip">
-      <span class="callout-label">Tips Strategi</span>
-      <div><strong>Cantumkan Batas Kapasitas Bulanan:</strong> Jika kapasitas tim maksimal menangani <strong>2–4 acara per bulan</strong>, tuliskan informasi tersebut di profil. Informasi keterbatasan slot membantu calon klien segera mengunci tanggal lebih awal.</div>
+      <span class="callout-label">Penting</span>
+      <div><strong>Manfaat Mencantumkan Batas Kuota (2–4 Event/Bulan):</strong> Selain menjaga kualitas kru agar tidak kelelahan, informasi kuota terbatas mendorong panitia acara segera mengunci tanggal lebih awal.</div>
     </div>
   </section>
 
@@ -799,31 +933,42 @@ footer strong{color:#ffffff}
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">3</span>Menyesuaikan Pesan dengan Target Audiens</h2>
-      <span class="principle-badge">Prinsip Personalization</span>
     </div>
-    <p>Setiap kelompok calon konsumen memiliki kekhawatiran yang berbeda. Saat menulis teks promosi (<i>copywriting</i>), arahkan kalimat pada masalah utama masing-masing segmen berikut:</p>
+    <p>Setiap kelompok calon konsumen memiliki kekhawatiran yang berbeda. Gunakan peta pemetaan di bawah ini untuk menentukan sudut kalimat promosi (<em>copywriting</em>) yang paling tepat sasaran:</p>
 
-    <div class="grid-2">
-      <div class="guide-box">
-        <span class="gb-tag">Segmen A · Keluarga &amp; Panitia Hajatan</span>
-        <h4>Fokus Pesan: Kedekatan Emosional</h4>
-        <p>Tekankan bahwa saudara atau kerabat di luar kota tetap bisa menyaksikan momen sakral secara langsung tanpa terkendala jarak.</p>
+    <!-- VISUAL 3: PETA AUDIENS KE SUDUT PESAN -->
+    <div class="ui-showcase" role="img" aria-label="Peta hubungan antara segmen target pasar, masalah utama, dan fokus pesan promosi">
+      <div class="map-rows">
+        <div class="map-row">
+          <div class="map-seg">1. Panitia &amp; Keluarga Hajatan</div>
+          <div class="map-arrow">→</div>
+          <div class="map-pain">Kerabat luar kota tak bisa hadir</div>
+          <div class="map-arrow">→</div>
+          <div class="map-angle">"Saudara jauh tetap bisa menyaksikan momen sakral secara langsung."</div>
+        </div>
+        <div class="map-row">
+          <div class="map-seg">2. Takmir &amp; Panitia Pengajian</div>
+          <div class="map-arrow">→</div>
+          <div class="map-pain">Panitia repot urus alat &amp; sinyal</div>
+          <div class="map-arrow">→</div>
+          <div class="map-angle">"Siaran jernih &amp; suara jelas, panitia terima beres tanpa ribet."</div>
+        </div>
+        <div class="map-row">
+          <div class="map-seg">3. Sekolah, Kampus &amp; Komunitas</div>
+          <div class="map-arrow">→</div>
+          <div class="map-pain">Butuh arsip &amp; akses orang tua</div>
+          <div class="map-arrow">→</div>
+          <div class="map-angle">"Dokumentasi acara sekaligus siaran langsung yang mudah dibagikan."</div>
+        </div>
+        <div class="map-row">
+          <div class="map-seg">4. Event Organizer (EO) Lokal</div>
+          <div class="map-arrow">→</div>
+          <div class="map-pain">Butuh vendor cepat koordinasi</div>
+          <div class="map-arrow">→</div>
+          <div class="map-angle">"Paket fleksibel dan diskusi teknis langsung dengan pemilik."</div>
+        </div>
       </div>
-      <div class="guide-box">
-        <span class="gb-tag">Segmen B · Takmir &amp; Panitia Pengajian</span>
-        <h4>Fokus Pesan: Kemudahan &amp; Kejelasan Suara</h4>
-        <p>Tekankan bahwa panitia tidak perlu repot mengurus kabel maupun sinyal—jamaah di rumah tetap dapat menyimak ceramah dengan jelas.</p>
-      </div>
-      <div class="guide-box">
-        <span class="gb-tag">Segmen C · Sekolah, Kampus &amp; Komunitas</span>
-        <h4>Fokus Pesan: Arsip Digital &amp; Jangkauan</h4>
-        <p>Tekankan bahwa siaran langsung sekaligus berfungsi sebagai dokumentasi acara yang tautannya bisa dibagikan ke orang tua maupun anggota.</p>
-      </div>
-      <div class="guide-box">
-        <span class="gb-tag">Segmen D · Event Organizer (EO) Lokal</span>
-        <h4>Fokus Pesan: Kecepatan Koordinasi</h4>
-        <p>Tekankan fleksibilitas penyesuaian teknis di lapangan dan kemudahan diskusi langsung dengan pengambil keputusan.</p>
-      </div>
+      <p class="ui-caption"><strong>Cara Menggunakan Peta Ini:</strong> Pilih satu baris segmen sebelum membuat postingan, lalu jadikan kalimat di kolom kanan sebagai judul utama konten.</p>
     </div>
   </section>
 
@@ -847,7 +992,6 @@ footer strong{color:#ffffff}
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">4</span>Panduan Menata Instagram &amp; WhatsApp Business</h2>
-      <span class="principle-badge">Prinsip Spatial Contiguity</span>
     </div>
     <p>Gunakan dua kanal secara saling melengkapi: <strong>Instagram</strong> berfungsi sebagai etalase visual untuk membangun kepercayaan, sedangkan <strong>WhatsApp Business</strong> berfungsi sebagai ruang konsultasi dan penguncian jadwal. Perhatikan penempatan elemen bernomor pada simulasi antarmuka berikut:</p>
 
@@ -952,7 +1096,6 @@ footer strong{color:#ffffff}
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">5</span>Cara Mengumpulkan &amp; Mengemas Portofolio</h2>
-      <span class="principle-badge">Prinsip Multimedia</span>
     </div>
     <p>Dalam bisnis jasa dokumentasi, calon klien menilai kualitas kerja dari bukti visual, bukan sekadar janji tulisan. Terapkan standar pengambilan dokumentasi berikut setiap kali bertugas di lapangan:</p>
 
@@ -984,7 +1127,6 @@ footer strong{color:#ffffff}
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">6</span>Panduan Menyusun Video Pendek (Reel) di CapCut</h2>
-      <span class="principle-badge">Prinsip Temporal &amp; Spatial Contiguity</span>
     </div>
     <p>Pengeditan video promosi dapat dikerjakan langsung melalui ponsel menggunakan aplikasi gratis <strong>CapCut</strong>. Perhatikan susunan 3 lapisan utama pada antarmuka timeline berikut agar pesan tersampaikan tanpa membuat penonton lelah:</p>
 
@@ -1038,7 +1180,6 @@ footer strong{color:#ffffff}
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">7</span>Contoh Kerangka Template &amp; Cara Riset Tren</h2>
-      <span class="principle-badge">Prinsip Multimedia &amp; Coherence</span>
     </div>
     <p>Pelaku UMKM tidak perlu mendesain dari kanvas kosong. Gunakan <strong>4 kerangka tata letak (wireframe)</strong> di bawah ini sebagai acuan saat menyusun materi promosi di Canva maupun CapCut:</p>
 
@@ -1145,7 +1286,7 @@ footer strong{color:#ffffff}
     </div>
 
     <ol class="steps" start="3">
-      <li><b>Saring Template Berdasarkan Prinsip Koherensi.</b> Pilih template yang memiliki ruang foto besar, maksimal 2 jenis huruf yang mudah dibaca, serta bebas dari stiker dekoratif yang menutupi informasi utama.</li>
+      <li><b>Saring Template Berdasarkan Kerapian Visual.</b> Pilih template yang memiliki ruang foto besar, maksimal 2 jenis huruf yang mudah dibaca, serta bebas dari stiker dekoratif yang menutupi informasi utama.</li>
       <li><b>Kustomisasi Identitas Usaha.</b> Selalu ganti foto bawaan template dengan foto dokumentasi asli milik Zigzag Production dan gunakan warna dasar yang konsisten agar audiens langsung mengenali akun Anda.</li>
     </ol>
 
@@ -1192,7 +1333,6 @@ Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">8</span>Menyusun Kalender Konten 4 Minggu</h2>
-      <span class="principle-badge">Prinsip Segmenting</span>
     </div>
     <p>Konsistensi jauh lebih penting daripada mengunggah banyak konten sekaligus lalu berhenti. Terapkan pola <strong>1 konten utama per minggu</strong> pada jam aktif audiens (pukul <strong>19.00–21.00 WIB</strong>):</p>
 
@@ -1224,7 +1364,6 @@ Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">9</span>Alur Penanganan Chat hingga Pemesanan (5 Tahap)</h2>
-      <span class="principle-badge">Prinsip Temporal Contiguity</span>
     </div>
     <p>Setiap pesan yang masuk dari Instagram maupun WhatsApp wajib diproses melalui 5 urutan berikut agar tidak ada prospek yang terlewat:</p>
 
@@ -1241,7 +1380,6 @@ Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">10</span>Cara Melakukan Evaluasi Promosi Sederhana</h2>
-      <span class="principle-badge">Prinsip Multimedia</span>
     </div>
     <p>Pelaku UMKM tidak membutuhkan perangkat lunak analitik yang rumit. Cukup buat satu tabel berisi <strong>5 kolom</strong> di Google Sheets atau buku catatan harian seperti contoh berikut:</p>
 
@@ -1309,7 +1447,6 @@ Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
   <section class="card" style="background:var(--surface-subtle)">
     <div class="sec-head">
       <h2><span class="sec-num">ℹ</span>Informasi Modul &amp; Kredit Penyusun</h2>
-      <span class="principle-badge">Kolofon</span>
     </div>
     <div class="grid-2">
       <div class="guide-box" style="background:#ffffff">
@@ -1320,7 +1457,7 @@ Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
       <div class="guide-box" style="background:#ffffff">
         <span class="gb-tag">Desain Antarmuka &amp; Pengembangan Web</span>
         <h4>M. Ragil Al Yasini</h4>
-        <p>Perancangan struktur multi-halaman interaktif, visualisasi simulasi antarmuka, dan penerapan prinsip desain multimedia.</p>
+        <p>Perancangan struktur multi-halaman interaktif, visualisasi simulasi antarmuka, dan tata letak pembelajaran digital.</p>
       </div>
     </div>
   </section>
