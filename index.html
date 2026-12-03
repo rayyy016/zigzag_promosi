@@ -27,14 +27,14 @@
   --primary-tint:#eff6ff;
   --primary-border:#bfdbfe;
 
-  --live-red:#e11d48;
+  --live-red:#be123c;
   --live-tint:#fff1f2;
 
-  --amber:#d97706;
+  --amber:#b45309;
   --amber-tint:#fffbeb;
   --amber-border:#fde68a;
 
-  --emerald:#059669;
+  --emerald:#047857;
   --emerald-tint:#ecfdf5;
 
   --radius:16px;
@@ -94,7 +94,6 @@ header.hero{
 .hero p.lead{
   margin:0 0 16px;color:#cbd5e1;font-size:.98rem;line-height:1.65;
 }
-.hero strong{color:#ffffff}
 .hero-meta{
   display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.82rem;color:#94a3b8;
 }
@@ -116,8 +115,8 @@ header.hero{
   display:inline-flex;align-items:center;gap:5px;color:#fda4af;font-weight:700;
 }
 .rec-dot::before{
-  content:"";width:8px;height:8px;border-radius:50%;background:var(--live-red);
-  box-shadow:0 0 8px var(--live-red);
+  content:"";width:8px;height:8px;border-radius:50%;background:#e11d48;
+  box-shadow:0 0 8px #e11d48;
 }
 .hud-screen{
   border:1px solid #1e293b;
@@ -243,6 +242,14 @@ ul,ol{margin:0 0 14px;padding-left:22px;color:var(--ink-body)}
 li{margin:7px 0}
 strong{color:var(--ink)}
 
+/* PASTIKAN SEMUA TEKS TEBAL DI ATAS LATAR GELAP BERWARNA PUTIH TERANG */
+.hero strong,
+.usp-output strong,
+.copy-box strong,
+.capcut-ui strong,
+.tpl-canvas:not(.light) strong,
+footer strong{color:#ffffff}
+
 /* GRIDS & INSTRUCTIONAL CARDS */
 .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:14px 0}
 .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0}
@@ -285,10 +292,10 @@ strong{color:var(--ink)}
 .callout.key .callout-label{background:var(--primary);color:#fff}
 
 .callout.tip{background:var(--amber-tint);border:1px solid var(--amber-border);color:#78350f}
-.callout.tip .callout-label{background:var(--amber);color:#fff}
+.callout.tip .callout-label{background:#d97706;color:#fff}
 
 .callout.warn{background:var(--live-tint);border:1px solid #fecdd3;color:#881337}
-.callout.warn .callout-label{background:var(--live-red);color:#fff}
+.callout.warn .callout-label{background:#e11d48;color:#fff}
 
 /* NUMBERED STEPS */
 ol.steps{counter-reset:step;list-style:none;padding:0;margin:14px 0}
@@ -346,7 +353,7 @@ ol.steps li::before{
   font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;
   color:#93c5fd;margin-bottom:4px;display:flex;justify-content:space-between;
 }
-.usp-output p{margin:0;color:#ffffff;font-size:.9rem;line-height:1.55}
+.usp-output p{margin:0;color:#e2e8f0;font-size:.9rem;line-height:1.55}
 
 /* PAGE 1 VISUAL 2: PACKAGE TIER MATRIX & SLOT METER */
 .tier-matrix{
@@ -377,11 +384,11 @@ ol.steps li::before{
   background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:10px 14px;
   display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;
 }
-.slot-blocks{display:flex;gap:6px}
+.slot-blocks{display:flex;flex-wrap:wrap;gap:6px}
 .slot-unit{
   padding:4px 10px;border-radius:6px;font-size:.72rem;font-weight:700;
 }
-.slot-unit.booked{background:var(--studio-dark);color:#fff}
+.slot-unit.booked{background:var(--studio-dark);color:#ffffff}
 .slot-unit.open{background:var(--emerald-tint);color:var(--emerald);border:1px dashed var(--emerald)}
 
 /* PAGE 1 VISUAL 3: AUDIENCE TO ANGLE MAPPING */
@@ -399,7 +406,7 @@ ol.steps li::before{
 /* Annotated Pin Badge */
 .pin{
   display:inline-flex;align-items:center;justify-content:center;
-  width:20px;height:20px;border-radius:50%;background:var(--live-red);color:#fff;
+  width:20px;height:20px;border-radius:50%;background:#e11d48;color:#fff;
   font-size:.72rem;font-weight:800;box-shadow:0 2px 6px rgba(225,29,72,.4);
   flex-shrink:0;
 }
@@ -593,7 +600,7 @@ ol.steps li::before{
   transition:all .15s ease;
 }
 .copy-btn:hover{background:var(--primary);border-color:var(--primary)}
-.copy-btn.copied{background:var(--emerald);border-color:var(--emerald)}
+.copy-btn.copied{background:#059669;border-color:#059669}
 
 .chip-group{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
 .kw-chip{
@@ -675,7 +682,6 @@ footer{
   max-width:980px;margin:0 auto;display:flex;flex-wrap:wrap;
   justify-content:space-between;align-items:center;gap:12px;
 }
-footer strong{color:#ffffff}
 
 /* RESPONSIVE & PRINT */
 @media(max-width:780px){
@@ -1252,7 +1258,7 @@ footer strong{color:#ffffff}
       <div class="tpl-box">
         <div class="tpl-mockup">
           <div class="tpl-canvas light">
-            <div style="font-size:.62rem;font-weight:800;color:#e11d48">STRUKTUR REEL 15 DETIK</div>
+            <div style="font-size:.62rem;font-weight:800;color:#be123c">STRUKTUR REEL 15 DETIK</div>
             <div style="font-size:.7rem;line-height:1.5;margin:6px 0">
               <strong>0–3d:</strong> Masalah (Keluarga jauh tak bisa hadir)<br>
               <strong>4–11d:</strong> Bukti layar siaran jernih<br>
@@ -1386,7 +1392,7 @@ Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
     <div class="ui-showcase">
       <div class="sheet-ui" role="img" aria-label="Simulasi tabel Google Sheets untuk mencatat chat masuk dan status pemesanan">
         <div class="sheet-toolbar mono">
-          <span style="font-weight:700;color:#059669">SHEETS</span>
+          <span style="font-weight:700;color:#047857">SHEETS</span>
           <div class="sheet-fx">fx =COUNTIF(E2:E13, "Deal") → 3 Acara Terjadwal Bulan Ini</div>
         </div>
         <div style="overflow-x:auto">
@@ -1539,7 +1545,7 @@ function copyChip(chip, keyword) {
   const onDone = () => {
     const orig = badge.innerText;
     badge.innerText = 'Tersalin ✓';
-    chip.style.borderColor = '#059669';
+    chip.style.borderColor = '#047857';
     setTimeout(() => {
       badge.innerText = orig;
       chip.style.borderColor = '';
