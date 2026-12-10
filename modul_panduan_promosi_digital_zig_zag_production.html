@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modul Panduan Promosi Digital — Studi Kasus Zig-Zag Production</title>
+<meta name="description" content="Panduan praktis menyusun strategi promosi digital untuk UMKM jasa live streaming (Studi Kasus: Zig-Zag Production, Malang) berbasis 10 Prinsip Multimedia Mayer untuk mahasiswa pengelola promosi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f9;
+  --surface:#ffffff;
+  --surface-subtle:#f8fafc;
+  --ink:#0f172a;
+  --ink-body:#334155;
+  --muted:#64748b;
+  --border:#e2e8f0;
+  --border-strong:#cbd5e1;
+
+  /* Studio Broadcast & Editorial Palette */
+  --studio-dark:#0b1120;
+  --studio-card:#131c31;
+  --primary:#2563eb;
+  --primary-dark:#1d4ed8;
+  --primary-tint:#eff6ff;
+  --primary-border:#bfdbfe;
+
+  --live-red:#be123c;
+  --live-tint:#fff1f2;
+
+  --amber:#b45309;
+  --amber-tint:#fffbeb;
+  --amber-border:#fde68a;
+
+  --emerald:#047857;
+  --emerald-tint:#ecfdf5;
+
+  --radius:16px;
+  --shadow-sm:0 1px 2px rgba(15,23,42,.04), 0 1px 3px rgba(15,23,42,.03);
+  --shadow-md:0 12px 28px -6px rgba(15,23,42,.07), 0 4px 10px -4px rgba(15,23,42,.04);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'Plus Jakarta Sans',system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:16px;
+  line-height:1.68;
+  -webkit-font-smoothing:antialiased;
+}
+.mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+.wrap{max-width:980px;margin:0 auto}
+
+/* TOP HEADER (STUDIO EDITORIAL STYLE) */
+header.hero{
+  background:
+    radial-gradient(circle at 90% 15%, rgba(37,99,235,.28) 0%, transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(225,29,72,.14) 0%, transparent 40%),
+    var(--studio-dark);
+  color:#f8fafc;
+  padding:36px 24px 40px;
+  border-bottom:1px solid #1e293b;
+}
+.hero-top-bar{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:10px;margin-bottom:18px;
+}
+.badge-group{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  padding:5px 12px;border-radius:999px;
+}
+.pill.guide{background:rgba(37,99,235,.22);color:#93c5fd;border:1px solid rgba(59,130,246,.4)}
+.pill.mayer{background:rgba(16,185,129,.18);color:#6ee7b7;border:1px solid rgba(16,185,129,.35)}
+.credit-chip{
+  font-size:.78rem;color:#cbd5e1;background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.12);padding:5px 12px;border-radius:999px;
+}
+.credit-chip strong{color:#ffffff}
+
+.hero-grid{
+  display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:center;
+}
+.hero h1{
+  margin:0 0 12px;
+  font-size:clamp(1.55rem,3.6vw,2.25rem);
+  font-weight:800;line-height:1.2;letter-spacing:-.02em;color:#ffffff;
+}
+.hero p.lead{
+  margin:0 0 16px;color:#cbd5e1;font-size:.98rem;line-height:1.65;
+}
+.hero-meta{
+  display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.82rem;color:#94a3b8;
+}
+
+/* REALISTIC CAMERA MONITOR HUD (HERO VISUAL) */
+.monitor-hud{
+  background:#060913;
+  border:2px solid #334155;
+  border-radius:14px;
+  padding:14px;
+  box-shadow:0 20px 35px -10px rgba(0,0,0,.6);
+  position:relative;
+}
+.hud-top{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:.7rem;color:#94a3b8;margin-bottom:10px;
+}
+.rec-dot{
+  display:inline-flex;align-items:center;gap:5px;color:#fda4af;font-weight:700;
+}
+.rec-dot::before{
+  content:"";width:8px;height:8px;border-radius:50%;background:#e11d48;
+  box-shadow:0 0 8px #e11d48;
+}
+.hud-screen{
+  border:1px solid #1e293b;
+  background:linear-gradient(180deg,#0f172a 0%,#1e293b 100%);
+  border-radius:8px;
+  padding:14px;
+  position:relative;
+}
+.hud-screen::before{
+  content:"";position:absolute;inset:0;
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,.06) 1px, transparent 1px);
+  background-size:33.33% 33.33%;
+  pointer-events:none;
+}
+.hud-center-box{
+  border:1.5px dashed rgba(96,165,250,.65);
+  border-radius:6px;padding:12px;text-align:center;position:relative;z-index:1;
+}
+.hud-center-box .tag{
+  font-size:.68rem;color:#60a5fa;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+}
+.hud-center-box .title{
+  font-size:.95rem;font-weight:800;color:#ffffff;margin:4px 0;
+}
+.hud-center-box .sub{
+  font-size:.76rem;color:#cbd5e1;
+}
+.hud-bottom{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-top:10px;font-size:.68rem;color:#94a3b8;
+}
+.audio-meter{display:flex;align-items:center;gap:3px}
+.audio-meter span{display:inline-block;width:10px;height:5px;border-radius:1px;background:#10b981}
+.audio-meter span.warn{background:#f59e0b}
+.audio-meter span.off{background:#334155}
+
+/* MULTI-PAGE STEPPER NAVIGATION (SEGMENTING PRINCIPLE) */
+nav.page-nav{
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+  position:sticky;top:0;z-index:30;
+  box-shadow:0 4px 12px rgba(15,23,42,.04);
+}
+.page-nav-inner{
+  max-width:980px;margin:0 auto;padding:12px 20px;
+}
+.page-tabs{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:8px;
+}
+.page-tab{
+  appearance:none;border:1.5px solid var(--border);background:var(--surface);
+  border-radius:12px;padding:10px 12px;text-align:left;cursor:pointer;
+  transition:all .18s ease;display:flex;flex-direction:column;gap:2px;
+}
+.page-tab:hover{border-color:#93c5fd;background:var(--primary-tint)}
+.page-tab.active{
+  border-color:var(--primary);background:var(--primary);color:#ffffff;
+  box-shadow:0 6px 14px -3px rgba(37,99,235,.35);
+}
+.page-tab .step-label{
+  font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  color:var(--muted);
+}
+.page-tab.active .step-label{color:#dbeafe}
+.page-tab .step-title{
+  font-size:.86rem;font-weight:700;color:var(--ink);line-height:1.3;
+}
+.page-tab.active .step-title{color:#ffffff}
+
+/* PAGE CONTAINER */
+main{padding:28px 20px 64px}
+.module-page{display:none;animation:fadePage .28s ease}
+.module-page.active{display:block}
+@keyframes fadePage{
+  from{opacity:0;transform:translateY(8px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+.page-header-banner{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:10px;margin-bottom:18px;padding:12px 16px;
+  background:var(--surface);border:1px solid var(--border);border-radius:12px;
+}
+.page-header-banner .pg-indicator{
+  font-size:.82rem;font-weight:700;color:var(--primary);
+}
+.page-header-banner .pg-scope{
+  font-size:.82rem;color:var(--muted);
+}
+
+/* SECTION CARDS */
+section.card{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:28px 30px;
+  margin-bottom:22px;
+  box-shadow:var(--shadow-sm);
+}
+.sec-head{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  gap:10px;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid #f1f5f9;
+}
+section.card h2{
+  margin:0;font-size:1.22rem;font-weight:800;color:var(--ink);
+  display:flex;align-items:center;gap:12px;letter-spacing:-.015em;
+}
+.sec-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:32px;height:32px;border-radius:9px;
+  background:var(--studio-dark);color:#ffffff;
+  font-weight:800;font-size:.86rem;flex-shrink:0;
+}
+.mayer-tag{
+  font-size:.7rem;font-weight:700;color:var(--emerald);
+  background:var(--emerald-tint);border:1px solid #a7f3d0;
+  padding:3px 9px;border-radius:999px;
+}
+section.card h3{
+  margin:22px 0 10px;font-size:1.03rem;font-weight:700;color:var(--ink);
+}
+p{margin:0 0 12px;color:var(--ink-body)}
+ul,ol{margin:0 0 14px;padding-left:22px;color:var(--ink-body)}
+li{margin:7px 0}
+strong{color:var(--ink)}
+
+/* PASTIKAN SEMUA TEKS TEBAL DI ATAS LATAR GELAP BERWARNA PUTIH TERANG */
+.hero strong,
+.usp-output strong,
+.copy-box strong,
+.capcut-ui strong,
+.tpl-canvas:not(.light) strong,
+footer strong{color:#ffffff}
+
+/* GRIDS & INSTRUCTIONAL CARDS */
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:14px 0}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0}
+
+.guide-box{
+  background:var(--surface-subtle);border:1px solid var(--border);
+  border-radius:12px;padding:16px;
+}
+.guide-box .gb-tag{
+  display:inline-block;font-size:.7rem;font-weight:800;text-transform:uppercase;
+  letter-spacing:.05em;color:var(--primary);margin-bottom:6px;
+}
+.guide-box h4{margin:0 0 6px;font-size:.98rem;font-weight:700;color:var(--ink)}
+.guide-box p{margin:0;font-size:.9rem;line-height:1.58}
+
+/* STUDENT TIME-MANAGEMENT CALLOUT */
+.student-hack{
+  background:linear-gradient(135deg,#eff6ff 0%,#f0fdf4 100%);
+  border:1.5px solid #93c5fd;
+  border-radius:14px;
+  padding:16px 18px;
+  margin:16px 0;
+  display:flex;gap:14px;align-items:flex-start;
+}
+.student-hack-icon{
+  width:38px;height:38px;border-radius:10px;background:var(--primary);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem;
+  flex-shrink:0;
+}
+.student-hack h4{margin:0 0 4px;font-size:.95rem;font-weight:800;color:var(--ink)}
+.student-hack p{margin:0;font-size:.88rem;color:var(--ink-body);line-height:1.55}
+
+/* GLOSSARY (PRE-TRAINING PRINCIPLE) */
+.glossary{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin:14px 0}
+.glossary-item{
+  background:var(--surface-subtle);border:1px solid var(--border);
+  padding:13px 15px;border-radius:12px;font-size:.89rem;
+}
+.glossary-item b{
+  display:flex;align-items:center;gap:7px;color:var(--ink);
+  font-size:.93rem;margin-bottom:4px;
+}
+.glossary-item .dot{
+  width:8px;height:8px;border-radius:50%;background:var(--primary);flex-shrink:0;
+}
+
+/* CALLOUTS */
+.callout{
+  padding:14px 18px;border-radius:12px;margin:16px 0;font-size:.93rem;
+  display:flex;gap:12px;align-items:flex-start;
+}
+.callout-label{
+  font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;
+  padding:3px 8px;border-radius:6px;flex-shrink:0;margin-top:2px;
+}
+.callout.key{background:var(--primary-tint);border:1px solid var(--primary-border);color:#1e3a8a}
+.callout.key .callout-label{background:var(--primary);color:#fff}
+
+.callout.tip{background:var(--amber-tint);border:1px solid var(--amber-border);color:#78350f}
+.callout.tip .callout-label{background:#d97706;color:#fff}
+
+.callout.warn{background:var(--live-tint);border:1px solid #fecdd3;color:#881337}
+.callout.warn .callout-label{background:#e11d48;color:#fff}
+
+/* NUMBERED STEPS */
+ol.steps{counter-reset:step;list-style:none;padding:0;margin:14px 0}
+ol.steps li{
+  counter-increment:step;position:relative;padding:12px 16px 12px 50px;
+  background:var(--surface-subtle);border:1px solid var(--border);
+  border-radius:12px;margin-bottom:10px;
+}
+ol.steps li::before{
+  content:counter(step);position:absolute;left:14px;top:12px;
+  width:25px;height:25px;background:var(--primary);color:#fff;
+  border-radius:7px;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:.82rem;
+}
+
+/* ============================================================
+   YOUTUBE MODALITY EMBED CARD (MODALITY & REDUNDANCY PRINCIPLE)
+   ============================================================ */
+.video-box{
+  background:var(--surface-subtle);
+  border:1.5px solid var(--border-strong);
+  border-radius:14px;
+  padding:18px;
+  margin:18px 0;
+}
+.video-head{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;
+  gap:8px;margin-bottom:12px;
+}
+.video-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:#fee2e2;color:#b91c1c;font-size:.72rem;font-weight:800;
+  padding:4px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.04em;
+}
+.video-link-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  background:#ffffff;border:1px solid var(--border-strong);color:var(--ink);
+  text-decoration:none;font-size:.78rem;font-weight:700;
+  padding:5px 11px;border-radius:8px;transition:all .15s ease;
+}
+.video-link-btn:hover{border-color:#dc2626;color:#dc2626;background:#fef2f2}
+.video-frame{
+  position:relative;width:100%;padding-bottom:56.25%;height:0;
+  border-radius:10px;overflow:hidden;background:#0f172a;
+  box-shadow:var(--shadow-sm);
+}
+.video-frame iframe{
+  position:absolute;top:0;left:0;width:100%;height:100%;border:0;
+}
+.video-takeaway{
+  margin-top:12px;background:#ffffff;border:1px solid var(--border);
+  border-left:4px solid var(--primary);border-radius:8px;padding:11px 14px;
+  font-size:.88rem;color:var(--ink-body);
+}
+.video-takeaway strong{color:var(--primary-dark)}
+
+/* ============================================================
+   READY-TO-USE CAPCUT & CANVA TEMPLATE CARDS (1-CLICK OPEN)
+   ============================================================ */
+.direct-tpl-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));
+  gap:14px;margin:14px 0 20px;
+}
+.direct-tpl-card{
+  background:#ffffff;border:1.5px solid var(--border);border-radius:14px;
+  padding:16px;display:flex;flex-direction:column;justify-content:space-between;
+  gap:12px;box-shadow:var(--shadow-sm);transition:all .18s ease;
+}
+.direct-tpl-card:hover{
+  border-color:var(--primary);transform:translateY(-2px);box-shadow:var(--shadow-md);
+}
+.dt-platform{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;
+  padding:3px 9px;border-radius:6px;width:fit-content;
+}
+.dt-platform.capcut{background:#0f172a;color:#ffffff}
+.dt-platform.canva{background:#e0f2fe;color:#0369a1}
+.direct-tpl-card h4{margin:6px 0 4px;font-size:.96rem;font-weight:800;color:var(--ink)}
+.direct-tpl-card p{margin:0;font-size:.85rem;color:var(--ink-body);line-height:1.52}
+.tpl-cta-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;padding:10px 14px;border-radius:10px;text-decoration:none;
+  font-size:.84rem;font-weight:700;transition:all .15s ease;
+}
+.tpl-cta-btn.capcut-btn{
+  background:var(--studio-dark);color:#ffffff;
+}
+.tpl-cta-btn.capcut-btn:hover{background:#1e293b}
+.tpl-cta-btn.canva-btn{
+  background:var(--primary);color:#ffffff;
+}
+.tpl-cta-btn.canva-btn:hover{background:var(--primary-dark)}
+
+/* ============================================================
+   REALISTIC UI MOCKUPS & VISUAL DIAGRAMS
+   ============================================================ */
+.ui-showcase{
+  background:var(--surface-subtle);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:20px;
+  margin:18px 0;
+}
+.ui-caption{
+  margin-top:12px;font-size:.84rem;color:var(--muted);text-align:center;line-height:1.5;
+}
+.ui-caption strong{color:var(--ink)}
+
+/* PAGE 1 VISUAL 1: USP FORMULA BUILDER */
+.usp-builder{
+  display:flex;flex-direction:column;gap:14px;
+}
+.usp-inputs{
+  display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:center;
+}
+.usp-pill-card{
+  background:#ffffff;border:1.5px solid #cbd5e1;border-radius:10px;padding:12px;
+}
+.usp-pill-card .lbl{
+  font-size:.68rem;font-weight:800;text-transform:uppercase;color:var(--primary);letter-spacing:.04em;
+}
+.usp-pill-card .val{
+  font-size:.84rem;font-weight:700;color:var(--ink);margin-top:3px;
+}
+.usp-plus{
+  font-weight:800;font-size:1.1rem;color:var(--primary);text-align:center;
+}
+.usp-output{
+  background:var(--studio-dark);color:#f8fafc;border-radius:12px;padding:14px 16px;
+  border-left:4px solid var(--primary);
+}
+.usp-output .out-head{
+  font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;
+  color:#93c5fd;margin-bottom:4px;display:flex;justify-content:space-between;
+}
+.usp-output p{margin:0;color:#e2e8f0;font-size:.9rem;line-height:1.55}
+
+/* PAGE 1 VISUAL 2: PACKAGE TIER MATRIX & SLOT METER */
+.tier-matrix{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px;
+}
+.tier-col{
+  background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:12px;
+}
+.tier-col.highlight{
+  border:2px solid var(--primary);background:#ffffff;
+}
+.tier-top{
+  display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;
+}
+.tier-name{font-size:.86rem;font-weight:800;color:var(--ink)}
+.tier-tag{
+  font-size:.64rem;font-weight:800;padding:2px 6px;border-radius:4px;
+  background:var(--primary-tint);color:var(--primary);text-transform:uppercase;
+}
+.tier-specs{list-style:none;padding:0;margin:0;font-size:.78rem}
+.tier-specs li{
+  margin:4px 0;padding-left:14px;position:relative;color:var(--ink-body);
+}
+.tier-specs li::before{
+  content:"▪";position:absolute;left:0;color:var(--primary);font-weight:800;
+}
+.slot-bar-box{
+  background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:10px 14px;
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;
+}
+.slot-blocks{display:flex;flex-wrap:wrap;gap:6px}
+.slot-unit{
+  padding:4px 10px;border-radius:6px;font-size:.72rem;font-weight:700;
+}
+.slot-unit.booked{background:var(--studio-dark);color:#ffffff}
+.slot-unit.open{background:var(--emerald-tint);color:var(--emerald);border:1px dashed var(--emerald)}
+
+/* PAGE 1 VISUAL 3: AUDIENCE TO ANGLE MAPPING */
+.map-rows{display:flex;flex-direction:column;gap:8px}
+.map-row{
+  display:grid;grid-template-columns:1.1fr auto 1.2fr auto 1.4fr;gap:8px;align-items:center;
+  background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:10px 12px;
+  font-size:.8rem;
+}
+.map-seg{font-weight:800;color:var(--ink)}
+.map-pain{color:var(--live-red);font-weight:600}
+.map-angle{color:var(--primary-dark);font-weight:700;background:var(--primary-tint);padding:4px 8px;border-radius:6px}
+.map-arrow{color:var(--muted);font-weight:800;text-align:center}
+
+/* Annotated Pin Badge (Signaling Principle) */
+.pin{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:20px;height:20px;border-radius:50%;background:#e11d48;color:#fff;
+  font-size:.72rem;font-weight:800;box-shadow:0 2px 6px rgba(225,29,72,.4);
+  flex-shrink:0;
+}
+
+/* Realistic Phone Shell (Instagram & WhatsApp) */
+.dual-phone-layout{
+  display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start;
+}
+.phone-frame{
+  background:#ffffff;border:2px solid #cbd5e1;border-radius:26px;
+  overflow:hidden;box-shadow:var(--shadow-md);max-width:340px;margin:0 auto;width:100%;
+}
+.phone-statusbar{
+  background:#f8fafc;padding:7px 16px;display:flex;justify-content:space-between;
+  font-size:.7rem;font-weight:700;color:#334155;border-bottom:1px solid #f1f5f9;
+}
+/* IG App UI */
+.ig-header{
+  padding:10px 14px;display:flex;justify-content:space-between;align-items:center;
+  border-bottom:1px solid #f1f5f9;font-size:.84rem;font-weight:800;color:#0f172a;
+}
+.ig-profile-top{
+  padding:14px;display:flex;align-items:center;gap:14px;
+}
+.ig-avatar{
+  width:56px;height:56px;border-radius:50%;background:var(--studio-dark);
+  color:#fff;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:1rem;border:2px solid var(--primary);flex-shrink:0;
+}
+.ig-stats{
+  display:flex;justify-content:space-around;flex:1;text-align:center;font-size:.76rem;
+}
+.ig-stats strong{display:block;font-size:.92rem;color:#0f172a}
+.ig-bio{padding:0 14px 12px;font-size:.78rem;line-height:1.48;color:#334155}
+.ig-bio-row{display:flex;align-items:center;gap:6px;margin-bottom:3px}
+.ig-link{color:var(--primary);font-weight:700}
+.ig-actions{padding:0 14px 12px;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ig-btn{
+  text-align:center;padding:6px 8px;border-radius:7px;font-size:.75rem;font-weight:700;
+}
+.ig-btn.primary{background:var(--primary);color:#fff}
+.ig-btn.secondary{background:#f1f5f9;color:#0f172a}
+.ig-highlights{
+  padding:4px 14px 14px;display:flex;justify-content:space-between;gap:6px;
+}
+.ig-hl{text-align:center;font-size:.68rem;font-weight:600;color:#334155}
+.ig-hl-circle{
+  width:44px;height:44px;border-radius:50%;border:1.5px solid #cbd5e1;
+  background:#f8fafc;display:flex;align-items:center;justify-content:center;
+  margin:0 auto 4px;font-size:.72rem;font-weight:800;color:var(--primary);
+}
+.ig-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#e2e8f0;border-top:1px solid #e2e8f0;
+}
+.ig-tile{
+  aspect-ratio:1/1;background:#1e293b;color:#f8fafc;padding:6px;
+  display:flex;flex-direction:column;justify-content:space-between;font-size:.65rem;
+}
+.ig-tile.alt{background:#0f172a}
+.ig-tile .badge{
+  align-self:flex-end;background:rgba(0,0,0,.55);padding:2px 5px;border-radius:4px;font-size:.6rem;
+}
+
+/* WA Business UI */
+.wa-header{
+  background:#075e54;color:#fff;padding:10px 14px;display:flex;align-items:center;gap:10px;
+}
+.wa-avatar{
+  width:34px;height:34px;border-radius:50%;background:#ffffff;color:#075e54;
+  font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;
+}
+.wa-body{background:#efeae2;padding:12px;display:flex;flex-direction:column;gap:10px}
+.wa-catalog-card{
+  background:#ffffff;border-radius:10px;padding:10px;border:1px solid #d1d5db;
+  font-size:.76rem;
+}
+.wa-catalog-title{
+  font-weight:800;color:#075e54;margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;
+}
+.wa-item{
+  padding:6px 8px;background:#f8fafc;border-radius:6px;margin-bottom:5px;
+  border-left:3px solid var(--primary);
+}
+.wa-bubble{
+  background:#dcf8c6;color:#111827;padding:9px 11px;border-radius:10px 10px 2px 10px;
+  font-size:.76rem;line-height:1.45;box-shadow:0 1px 1px rgba(0,0,0,.08);
+}
+.wa-time{display:block;text-align:right;font-size:.64rem;color:#64748b;margin-top:4px}
+
+/* REALISTIC CAPCUT EDITOR MOCKUP */
+.capcut-ui{
+  background:#111827;color:#f8fafc;border-radius:14px;padding:16px;
+  border:1px solid #334155;
+}
+.capcut-top{
+  display:flex;justify-content:space-between;align-items:center;
+  padding-bottom:10px;border-bottom:1px solid #1f2937;font-size:.76rem;
+}
+.capcut-export-btn{
+  background:var(--primary);color:#fff;padding:4px 10px;border-radius:6px;font-weight:700;
+  display:inline-flex;align-items:center;gap:5px;
+}
+.capcut-workspace{
+  display:grid;grid-template-columns:160px 1fr;gap:16px;margin-top:14px;align-items:center;
+}
+.capcut-preview{
+  aspect-ratio:9/16;background:#030712;border:1px solid #374151;border-radius:10px;
+  padding:10px;display:flex;flex-direction:column;justify-content:space-between;text-align:center;
+}
+.capcut-safe-text{
+  background:rgba(255,255,255,.92);color:#0f172a;font-size:.7rem;font-weight:800;
+  padding:5px 6px;border-radius:5px;margin-top:14px;
+}
+.capcut-tracks{display:flex;flex-direction:column;gap:8px}
+.track-ruler{
+  display:flex;justify-content:space-between;font-size:.68rem;color:#9ca3af;
+  padding:0 4px;
+}
+.track-row{
+  background:#1f2937;border-radius:8px;padding:8px 10px;
+  display:flex;align-items:center;gap:8px;font-size:.76rem;
+}
+.track-clip{
+  padding:6px 10px;border-radius:6px;font-weight:700;font-size:.74rem;flex:1;
+}
+.track-clip.vid{background:#1d4ed8;color:#fff;border:1px solid #60a5fa}
+.track-clip.txt{background:#b45309;color:#fef3c7;border:1px solid #fbbf24;max-width:75%}
+.track-clip.aud{background:#065f46;color:#d1fae5;border:1px solid #34d399}
+
+/* TEMPLATE WIREFRAME CARDS WITH CANVA DIRECT BUTTONS */
+.tpl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px;margin:14px 0}
+.tpl-box{
+  background:#ffffff;border:1px solid var(--border);border-radius:14px;
+  overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;
+}
+.tpl-mockup{
+  background:#e2e8f0;padding:12px;border-bottom:1px solid var(--border);
+}
+.tpl-canvas{
+  background:var(--studio-dark);color:#fff;border-radius:8px;padding:12px;
+  min-height:155px;display:flex;flex-direction:column;justify-content:space-between;
+  font-size:.74rem;
+}
+.tpl-canvas.light{background:#ffffff;color:#0f172a;border:1px solid #cbd5e1}
+.tpl-info{padding:14px;display:flex;flex-direction:column;flex:1;justify-content:space-between;gap:10px}
+.tpl-info .ratio{
+  font-size:.68rem;font-weight:800;color:var(--primary);text-transform:uppercase;letter-spacing:.05em;
+}
+.tpl-info h4{margin:4px 0 6px;font-size:.95rem;color:var(--ink)}
+.tpl-info p{margin:0;font-size:.84rem;line-height:1.5}
+
+/* REALISTIC GOOGLE SHEETS TRACKER MOCKUP */
+.sheet-ui{
+  background:#ffffff;border:1px solid #cbd5e1;border-radius:12px;overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.sheet-toolbar{
+  background:#f1f5f9;padding:8px 12px;border-bottom:1px solid #cbd5e1;
+  display:flex;align-items:center;gap:8px;font-size:.75rem;color:#475569;
+}
+.sheet-fx{
+  background:#ffffff;border:1px solid #cbd5e1;border-radius:4px;padding:2px 8px;
+  flex:1;color:#0f172a;
+}
+.sheet-table{width:100%;border-collapse:collapse;font-size:.8rem}
+.sheet-table th{
+  background:#f8fafc;color:#475569;font-weight:700;text-align:left;
+  padding:8px 10px;border-bottom:1px solid #cbd5e1;border-right:1px solid #e2e8f0;
+}
+.sheet-table td{
+  padding:8px 10px;border-bottom:1px solid #e2e8f0;border-right:1px solid #f1f5f9;
+  color:#1e293b;
+}
+.status-pill{
+  display:inline-block;padding:2px 8px;border-radius:999px;font-size:.72rem;font-weight:700;
+}
+.status-pill.deal{background:var(--emerald-tint);color:var(--emerald)}
+.status-pill.prospek{background:var(--amber-tint);color:var(--amber)}
+
+/* COPYABLE BOXES & KEYWORD CHIPS */
+.copy-box{
+  position:relative;background:var(--studio-dark);color:#f1f5f9;
+  padding:14px 16px;border-radius:12px;margin:8px 0 16px;
+  font-size:.87rem;line-height:1.6;
+}
+.copy-box pre{margin:0;white-space:pre-wrap;font-family:inherit;padding-right:86px}
+.copy-btn{
+  position:absolute;top:10px;right:10px;
+  background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.22);
+  border-radius:8px;padding:5px 10px;font-size:.74rem;font-weight:700;cursor:pointer;
+  transition:all .15s ease;
+}
+.copy-btn:hover{background:var(--primary);border-color:var(--primary)}
+.copy-btn.copied{background:#059669;border-color:#059669}
+
+.chip-group{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.kw-chip{
+  display:inline-flex;align-items:center;gap:6px;
+  background:#ffffff;border:1.5px solid var(--border-strong);color:var(--ink);
+  padding:6px 12px;border-radius:999px;font-size:.82rem;font-weight:600;
+  cursor:pointer;transition:all .15s ease;
+}
+.kw-chip:hover{border-color:var(--primary);background:var(--primary-tint);color:var(--primary-dark)}
+.kw-chip span{font-size:.72rem;color:var(--primary);font-weight:700}
+
+/* DETAILS ACCORDION */
+details{
+  border:1px solid var(--border);border-radius:12px;padding:13px 16px;
+  margin:10px 0;background:var(--surface-subtle);
+}
+details[open]{background:#ffffff;border-color:#93c5fd}
+details summary{
+  cursor:pointer;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{
+  content:"Buka Panduan ▾";font-size:.76rem;font-weight:700;
+  color:var(--primary);background:var(--primary-tint);padding:3px 10px;border-radius:999px;
+}
+details[open] summary::after{content:"Tutup ▴"}
+details[open] summary{margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid #f1f5f9}
+
+/* CHECKLIST */
+.checklist{list-style:none;padding-left:0}
+.checklist li{
+  padding:10px 14px;background:var(--surface-subtle);border:1px solid var(--border);
+  border-radius:10px;margin:8px 0;display:flex;align-items:center;gap:10px;cursor:pointer;
+}
+.checklist input[type="checkbox"]{
+  width:18px;height:18px;accent-color:var(--primary);cursor:pointer;flex-shrink:0;
+}
+.checklist li.done span{text-decoration:line-through;color:var(--muted)}
+
+/* EDITORIAL CALENDAR GRID */
+.cal-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0;
+}
+.cal-week{
+  background:var(--surface-subtle);border:1px solid var(--border);
+  border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px;
+}
+.cal-week .wk-head{
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:.74rem;font-weight:800;color:var(--primary);text-transform:uppercase;
+}
+.cal-week h4{margin:0;font-size:.95rem;color:var(--ink)}
+.cal-week p{margin:0;font-size:.84rem;line-height:1.5}
+
+/* MAYER 10 PRINCIPLES SUMMARY MATRIX */
+.mayer-matrix{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+  gap:10px;margin-top:14px;
+}
+.mayer-item{
+  background:#ffffff;border:1px solid var(--border);border-radius:10px;
+  padding:11px 13px;font-size:.84rem;
+}
+.mayer-item strong{display:block;color:var(--primary-dark);font-size:.86rem;margin-bottom:2px}
+
+/* BOTTOM PAGINATION BAR */
+.page-pagination{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  margin-top:26px;padding-top:18px;border-top:1px solid var(--border);
+}
+.nav-btn{
+  appearance:none;border:1.5px solid var(--border-strong);background:#ffffff;
+  color:var(--ink);font-family:inherit;font-size:.9rem;font-weight:700;
+  padding:11px 18px;border-radius:12px;cursor:pointer;transition:all .18s ease;
+  display:inline-flex;align-items:center;gap:8px;
+}
+.nav-btn:hover:not(:disabled){border-color:var(--primary);color:var(--primary);background:var(--primary-tint)}
+.nav-btn.primary{
+  background:var(--primary);border-color:var(--primary);color:#ffffff;
+}
+.nav-btn.primary:hover:not(:disabled){background:var(--primary-dark)}
+.nav-btn:disabled{opacity:.4;cursor:not-allowed}
+
+/* FOOTER */
+footer{
+  background:var(--studio-dark);color:#94a3b8;padding:28px 20px;font-size:.84rem;
+}
+.footer-inner{
+  max-width:980px;margin:0 auto;display:flex;flex-wrap:wrap;
+  justify-content:space-between;align-items:center;gap:12px;
+}
+
+/* RESPONSIVE & PRINT */
+@media(max-width:780px){
+  .hero-grid{grid-template-columns:1fr}
+  .page-tabs{grid-template-columns:repeat(2,1fr)}
+  .usp-inputs{grid-template-columns:1fr}
+  .usp-plus{transform:rotate(90deg)}
+  .tier-matrix{grid-template-columns:1fr}
+  .map-row{grid-template-columns:1fr;gap:4px}
+  .map-arrow{display:none}
+  .dual-phone-layout{grid-template-columns:1fr}
+  .capcut-workspace{grid-template-columns:1fr}
+  .capcut-preview{max-width:180px;margin:0 auto}
+  .cal-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:520px){
+  section.card{padding:20px 16px}
+  .cal-grid{grid-template-columns:1fr}
+  .copy-box pre{padding-right:0;padding-top:34px}
+}
+@media print{
+  nav.page-nav, .page-pagination, .copy-btn{display:none !important}
+  .module-page{display:block !important;page-break-after:always}
+  section.card{box-shadow:none;border:1px solid #cbd5e1}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-top-bar">
+      <div class="badge-group">
+        <span class="pill guide">Modul Belajar Mandiri · Mahasiswa Admin UMKM</span>
+        <span class="pill mayer">Desain 10 Prinsip Multimedia Mayer</span>
+      </div>
+      <div class="credit-chip">Disusun oleh <strong>Kelompok 7</strong> · Web oleh <strong>M. Ragil Al Yasini</strong></div>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <h1>Panduan Praktis Kelola Promosi Digital Zig-Zag Production</h1>
+        <p class="lead">Halo! Modul ini dirancang khusus buat kamu sebagai mahasiswa yang dipercaya mengelola promosi <strong>Zig-Zag Production (@nuriz_zigzag, Malang)</strong> di sela-sela jadwal kuliah. Kita bakal bahas langkah demi langkah cara merapikan akun, bikin konten cepat lewat HP, sampai mencatat calon klien tanpa bikin jadwal kuliahmu keteteran.</p>
+        <div class="hero-meta">
+          <span>Estimasi Belajar: ±5 Menit / Halaman</span>
+          <span>Akun Mitra: @nuriz_zigzag</span>
+          <span>November 2026</span>
+        </div>
+      </div>
+
+      <!-- REALISTIC CAMERA MONITOR HUD -->
+      <div class="monitor-hud mono" aria-label="Simulasi layar monitor kamera produksi live streaming">
+        <div class="hud-top">
+          <span class="rec-dot">STANDBY · LIVE</span>
+          <span>1080p 60FPS</span>
+          <span>BAT 94%</span>
+        </div>
+        <div class="hud-screen">
+          <div class="hud-center-box">
+            <div class="tag">Alur Belajar 4 Tahap</div>
+            <div class="title">Rancang → Kemas → Tayangkan</div>
+            <div class="sub">Ubah rekaman acara di lapangan jadi konten promosi siap pakai langsung dari HP kamu.</div>
+          </div>
+        </div>
+        <div class="hud-bottom">
+          <span>CH1/2 AUDIO</span>
+          <div class="audio-meter" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span class="warn"></span><span class="off"></span><span class="off"></span>
+          </div>
+          <span>ISO 400 · 1/60</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MULTI-PAGE NAVIGATION TABS (SEGMENTING PRINCIPLE) -->
+<nav class="page-nav" aria-label="Navigasi Halaman Modul">
+  <div class="page-nav-inner">
+    <div class="page-tabs" role="tablist">
+      <button class="page-tab active" role="tab" aria-selected="true" data-page="1" onclick="goToPage(1)">
+        <span class="step-label">Halaman 1 / 4 · ±5 Mnt</span>
+        <span class="step-title">Fondasi &amp; Strategi Pesan</span>
+      </button>
+      <button class="page-tab" role="tab" aria-selected="false" data-page="2" onclick="goToPage(2)">
+        <span class="step-label">Halaman 2 / 4 · ±5 Mnt</span>
+        <span class="step-title">Penataan Kanal &amp; Portofolio</span>
+      </button>
+      <button class="page-tab" role="tab" aria-selected="false" data-page="3" onclick="goToPage(3)">
+        <span class="step-label">Halaman 3 / 4 · ±6 Mnt</span>
+        <span class="step-title">Produksi &amp; Template Siap Pakai</span>
+      </button>
+      <button class="page-tab" role="tab" aria-selected="false" data-page="4" onclick="goToPage(4)">
+        <span class="step-label">Halaman 4 / 4 · ±4 Mnt</span>
+        <span class="step-title">Kalender, Alur &amp; Evaluasi</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ===================================================================== -->
+<!-- HALAMAN 1: FONDASI & STRATEGI PESAN PROMOSI                           -->
+<!-- ===================================================================== -->
+<div class="module-page active" id="page-1">
+  <div class="page-header-banner">
+    <span class="pg-indicator">HALAMAN 1 DARI 4 — FONDASI &amp; STRATEGI PESAN</span>
+    <span class="pg-scope">Fokus Belajar: Istilah Dasar, Nilai Jual Zig-Zag, Paket Layanan &amp; Target Klien Malang</span>
+  </div>
+
+  <!-- STUDENT TIME-MANAGEMENT HACK -->
+  <div class="student-hack">
+    <div class="student-hack-icon">⏱</div>
+    <div>
+      <h4>Tips Manajemen Waktu Buat Mahasiswa Sibuk Kuliah</h4>
+      <p>Kamu nggak perlu buka laptop tiap hari buat ngurus akun <strong>@nuriz_zigzag</strong>. Terapkan sistem <strong>batching 30 menit seminggu sekali</strong> (misal di sela jam kuliah kosong atau Minggu malam): siapkan 1 stok video di CapCut, salin caption dari modul ini, lalu jadwalkan unggahan. Sisa hari lainnya kamu tinggal balas chat WA pakai template yang sudah tersedia!</p>
+    </div>
+  </div>
+
+  <!-- BAB 0: GLOSARIUM (PRE-TRAINING PRINCIPLE) -->
+  <section class="card">
+    <div class="sec-head">
+      <h2><span class="sec-num">0</span>Kenali 8 Istilah Dasar Sebelum Mulai</h2>
+      <span class="mayer-tag">Prinsip Pre-training</span>
+    </div>
+    <p>Supaya kita satu frekuensi saat membaca panduan di halaman berikutnya, yuk kenali dulu 8 istilah singkat yang bakal sering kamu temui saat mengelola promosi:</p>
+    <div class="glossary">
+      <div class="glossary-item"><b><span class="dot"></span>Inkuiri</b>Chat atau pertanyaan dari calon klien yang masuk lewat WhatsApp maupun DM Instagram.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Bio Profil</b>Ringkasan info layanan di bagian paling atas profil <strong>@nuriz_zigzag</strong> beserta tautan WA.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Highlight</b>Kumpulan Instagram Story yang disimpan permanen di profil agar mudah dicek klien baru.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Reel</b>Video pendek vertikal (15–30 detik) yang jangkauannya paling luas untuk mendatangkan klien baru.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Katalog WA</b>Fitur WhatsApp Business untuk memajang daftar paket live streaming beserta rinciannya.</div>
+      <div class="glossary-item"><b><span class="dot"></span>CTA (Call to Action)</b>Kalimat ajakan di akhir postingan, contohnya: <i>"Cek tanggal kosong via WhatsApp"</i>.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Baseline</b>Catatan kondisi awal sebelum promosi jalan sebagai pembanding hasil evaluasi bulanan.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Konversi</b>Perubahan status calon klien dari yang tadinya cuma tanya-tanya menjadi deal jadwal.</div>
+    </div>
+  </section>
+
+  <!-- BAB 1: MERUMUSKAN NILAI JUAL -->
+  <section class="card">
+    <div class="sec-head">
+      <h2><span class="sec-num">1</span>Cara Merumuskan Nilai Jual Zig-Zag Production</h2>
+      <span class="mayer-tag">Prinsip Coherence &amp; Modality</span>
+    </div>
+    <p>Selama ini Zig-Zag Production sudah punya pengalaman panjang menangani acara di Malang, tapi promosinya masih mengandalkan cerita dari mulut ke mulut. Biar calon klien di luar lingkaran kenalan langsung percaya saat mampir ke profil kita, gabungkan 3 unsur berikut jadi satu kalimat perkenalan utama:</p>
+
+    <!-- VISUAL 1: FORMULA BUILDER NILAI JUAL -->
+    <div class="ui-showcase" role="img" aria-label="Bagan penggabungan tiga unsur nilai jual menjadi kalimat perkenalan 20 detik">
+      <div class="usp-builder">
+        <div class="usp-inputs">
+          <div class="usp-pill-card">
+            <div class="lbl">1. Spesialisasi Acara</div>
+            <div class="val">Pengajian, Kondangan &amp; Seminar</div>
+          </div>
+          <div class="usp-plus">+</div>
+          <div class="usp-pill-card">
+            <div class="lbl">2. Cakupan Wilayah</div>
+            <div class="val">Malang Raya &amp; Kota Sekitar</div>
+          </div>
+          <div class="usp-plus">+</div>
+          <div class="usp-pill-card">
+            <div class="lbl">3. Keunggulan Utama</div>
+            <div class="val">Multicam Jernih &amp; Respons Cepat</div>
+          </div>
+        </div>
+
+        <div class="usp-output">
+          <div class="out-head">
+            <span>Hasil Kalimat Perkenalan (20 Detik)</span>
+            <span class="mono">SIAP PAKAI DI BIO &amp; CHAT</span>
+          </div>
+          <p>"<strong>Zig-Zag Production</strong> melayani jasa live streaming multicam untuk pengajian, kondangan, dan seminar di Malang Raya &amp; sekitarnya, dengan gambar jernih serta konsultasi paket yang praktis."</p>
+        </div>
+      </div>
+      <p class="ui-caption"><strong>Rumus Menyusun Kalimat Utama:</strong> Pastikan calon klien langsung menangkap <em>apa layanannya</em>, <em>di mana areanya</em>, dan <em>apa kelebihannya</em> dalam sekali baca.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="guide-box">
+        <span class="gb-tag">Langkah 1</span>
+        <h4>Sebutkan Jenis Acara</h4>
+        <p>Tulis spesifik acara yang sering kita tangani (pengajian, kondangan, wisuda/seminar) agar panitia langsung merasa cocok.</p>
+      </div>
+      <div class="guide-box">
+        <span class="gb-tag">Langkah 2</span>
+        <h4>Tegaskan Area Malang</h4>
+        <p>Mencantumkan <strong>Malang Raya &amp; sekitarnya</strong> membantu menyaring calon klien yang sesuai jangkauan transportasi kru.</p>
+      </div>
+      <div class="guide-box">
+        <span class="gb-tag">Langkah 3</span>
+        <h4>Tonjolkan Kemudahan</h4>
+        <p>Proses tanya paket yang jelas dan langsung terhubung ke pengelola membuat panitia acara lebih cepat ambil keputusan.</p>
+      </div>
+    </div>
+
+    <!-- VIDEO PANDUAN 1: RAYMOND CHIN -->
+    <div class="video-box">
+      <div class="video-head">
+        <span class="video-badge">Video Referensi #1 · Strategi Marketing Organik</span>
+        <a href="https://youtu.be/jC6undwFl-c?si=W7JT9oa2XDybO92j" target="_blank" rel="noopener noreferrer" class="video-link-btn">Buka di YouTube ↗</a>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/jC6undwFl-c" title="Raymond Chin - 4 Cara Marketing Gratis Yang Kalian Harus Tau" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="video-takeaway">
+        <strong>Intisari Aksi Buat Zig-Zag Production:</strong> Manfaatkan pemasaran gratis tanpa iklan berbayar dengan mengubah kekuatan <em>word of mouth</em> (cerita dari mulut ke mulut) yang sudah dimiliki Zig-Zag menjadi konten portofolio rutin di IG &amp; WA, ditambah ajakan rujukan (<em>referral</em>) ke panitia pengajian atau vendor dekorasi/EO lokal di Malang.
+      </div>
+    </div>
+  </section>
+
+  <!-- BAB 2: CARA MENYUSUN STRUKTUR PAKET -->
+  <section class="card">
+    <div class="sec-head">
+      <h2><span class="sec-num">2</span>Cara Menyusun Struktur Paket Layanan</h2>
+      <span class="mayer-tag">Prinsip Spatial Contiguity</span>
+    </div>
+    <p>Calon klien sering mundur duluan kalau harus tanya dari nol tanpa tahu gambaran layanannya. Bagi penawaran kita menjadi <strong>3 tingkatan paket</strong> berdasarkan skala acara—pakai bahasa yang mudah dipahami panitia acara, bukan istilah teknis kamera yang rumit:</p>
+
+    <!-- VISUAL 2: MATRIKS PAKET & KAPASITAS SLOT -->
+    <div class="ui-showcase" role="img" aria-label="Bagan perbandingan struktur 3 paket layanan dan indikator batas kapasitas bulanan">
+      <div class="tier-matrix">
+        <div class="tier-col">
+          <div class="tier-top">
+            <span class="tier-name">Paket Pengajian</span>
+            <span class="tier-tag">Skala Intim</span>
+          </div>
+          <ul class="tier-specs">
+            <li>1 Kamera + 1 Operator</li>
+            <li>Durasi [X] Jam Siaran</li>
+            <li>Link YouTube / Zoom</li>
+            <li>Label: <strong>Mulai Rp [...]</strong></li>
+          </ul>
+        </div>
+
+        <div class="tier-col highlight">
+          <div class="tier-top">
+            <span class="tier-name">Paket Kondangan</span>
+            <span class="tier-tag">Paling Diminati</span>
+          </div>
+          <ul class="tier-specs">
+            <li>1–2 Kamera + Operator</li>
+            <li>Durasi Akad &amp; Resepsi</li>
+            <li>Grafis Nama Mempelai</li>
+            <li>Label: <strong>Mulai Rp [...]</strong></li>
+          </ul>
+        </div>
+
+        <div class="tier-col">
+          <div class="tier-top">
+            <span class="tier-name">Paket Acara Besar</span>
+            <span class="tier-tag">Multicam Full HD</span>
+          </div>
+          <ul class="tier-specs">
+            <li>2+ Kamera (Wide &amp; Close)</li>
+            <li>Integrasi Audio Mixer</li>
+            <li>Pengajian Akbar / Wisuda</li>
+            <li>Label: <strong>Mulai Rp [...]</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="slot-bar-box">
+        <div style="font-size:.8rem;font-weight:700;color:var(--ink)">Indikator Kapasitas Produksi (Cantumkan di Bio):</div>
+        <div class="slot-blocks mono">
+          <span class="slot-unit booked">Slot 1 · Terisi</span>
+          <span class="slot-unit booked">Slot 2 · Terisi</span>
+          <span class="slot-unit open">Slot 3 · Kosong</span>
+          <span class="slot-unit open">Slot 4 · Kosong</span>
+        </div>
+      </div>
+      <p class="ui-caption"><strong>Tips Penyusunan Harga:</strong> Tulis kata awalan <em>"Mulai Rp [...]"</em> pada katalog publik, lalu konfirmasikan harga final ke pemilik usaha setelah tahu lokasi dan durasi acara klien.</p>
+    </div>
+
+    <div class="callout tip">
+      <span class="callout-label">Penting</span>
+      <div><strong>Manfaat Mencantumkan Batas Kuota (2–4 Event/Bulan):</strong> Selain menjaga kualitas kru tetap prima, info kuota terbatas bikin panitia acara lebih gerak cepat mengamankan tanggal mereka.</div>
+    </div>
+  </section>
+
+  <!-- BAB 3: MENENTUKAN TARGET & SUDUT PESAN -->
+  <section class="card">
+    <div class="sec-head">
+      <h2><span class="sec-num">3</span>Menyesuaikan Pesan dengan Target Klien</h2>
+      <span class="mayer-tag">Prinsip Personalization</span>
+    </div>
+    <p>Tiap calon klien punya masalah yang beda-beda. Sebelum kamu bikin caption atau video pendek, pilih dulu satu baris segmen di bawah ini supaya kalimat pembukanya langsung kena di hati mereka:</p>
+
+    <!-- VISUAL 3: PETA AUDIENS KE SUDUT PESAN -->
+    <div class="ui-showcase" role="img" aria-label="Peta hubungan antara segmen target pasar, masalah utama, dan fokus pesan promosi">
+      <div class="map-rows">
+        <div class="map-row">
+          <div class="map-seg">1. Keluarga &amp; Panitia Hajatan</div>
+          <div class="map-arrow">→</div>
+          <div class="map-pain">Kerabat luar kota tak bisa hadir</div>
+          <div class="map-arrow">→</div>
+          <div class="map-angle">"Saudara jauh tetap bisa menyaksikan momen sakral secara langsung."</div>
+        </div>
+        <div class="map-row">
+          <div class="map-seg">2. Takmir &amp; Panitia Pengajian</div>
+          <div class="map-arrow">→</div>
+          <div class="map-pain">Panitia repot urus alat &amp; sinyal</div>
+          <div class="map-arrow">→</div>
+          <div class="map-angle">"Siaran jernih &amp; suara jelas, panitia terima beres tanpa ribet."</div>
+        </div>
+        <div class="map-row">
+          <div class="map-seg">3. Sekolah, Kampus &amp; Komunitas</div>
+          <div class="map-arrow">→</div>
+          <div class="map-pain">Butuh arsip &amp; akses orang tua</div>
+          <div class="map-arrow">→</div>
+          <div class="map-angle">"Dokumentasi acara sekaligus siaran langsung yang mudah dibagikan."</div>
+        </div>
+        <div class="map-row">
+          <div class="map-seg">4. Event Organizer (EO) Lokal</div>
+          <div class="map-arrow">→</div>
+          <div class="map-pain">Butuh vendor cepat koordinasi</div>
+          <div class="map-arrow">→</div>
+          <div class="map-angle">"Paket multicam fleksibel dan koordinasi teknis cepat."</div>
+        </div>
+      </div>
+      <p class="ui-caption"><strong>Cara Pakai Peta Ini:</strong> Pilih satu segmen target sebelum posting, lalu jadikan kalimat di kolom biru sebelah kanan sebagai judul utama kontenmu.</p>
+    </div>
+  </section>
+
+  <div class="page-pagination">
+    <button class="nav-btn" disabled>← Halaman Sebelumnya</button>
+    <span class="mono" style="font-size:.82rem;color:var(--muted)">Halaman 1 dari 4</span>
+    <button class="nav-btn primary" onclick="goToPage(2)">Lanjut ke Halaman 2 →</button>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- HALAMAN 2: PENATAAN KANAL & PORTOFOLIO                                -->
+<!-- ===================================================================== -->
+<div class="module-page" id="page-2">
+  <div class="page-header-banner">
+    <span class="pg-indicator">HALAMAN 2 DARI 4 — PENATAAN KANAL &amp; PORTOFOLIO</span>
+    <span class="pg-scope">Fokus Belajar: Optimasi @nuriz_zigzag, WhatsApp Business &amp; Aturan Foto Portofolio</span>
+  </div>
+
+  <!-- BAB 4: ANATOMI KANAL INSTAGRAM & WHATSAPP -->
+  <section class="card">
+    <div class="sec-head">
+      <h2><span class="sec-num">4</span>Menata Akun @nuriz_zigzag &amp; WhatsApp Business</h2>
+      <span class="mayer-tag">Prinsip Signaling &amp; Spatial Contiguity</span>
+    </div>
+    <p>Kita nggak perlu bikin akun baru dari nol karena akun <strong>@nuriz_zigzag</strong> sudah punya pengikut dan riwayat postingan. Tugas kita adalah merapikan <strong>Instagram</strong> sebagai etalase portofolio dan <strong>WhatsApp Business</strong> sebagai ruang konsultasi paket. Cocokkan angka pin merah pada simulasi HP di bawah ini dengan akun kita:</p>
+
+    <div class="ui-showcase">
+      <div class="dual-phone-layout">
+        <!-- MOCKUP 1: INSTAGRAM PROFILE -->
+        <div class="phone-frame" role="img" aria-label="Simulasi tampilan profil Instagram @nuriz_zigzag yang tertata rapi">
+          <div class="phone-statusbar"><span>09:41</span><span>5G · 100%</span></div>
+          <div class="ig-header">
+            <span>nuriz_zigzag</span>
+            <span>☰</span>
+          </div>
+          <div class="ig-profile-top">
+            <div class="ig-avatar">ZZ</div>
+            <div class="ig-stats">
+              <div><strong>60</strong>Post</div>
+              <div><strong>697</strong>Pengikut</div>
+              <div><strong>237</strong>Mengikuti</div>
+            </div>
+          </div>
+          <div class="ig-bio">
+            <div class="ig-bio-row"><span class="pin">1</span><strong>Zig-Zag Production · Live Multicam</strong></div>
+            <div class="ig-bio-row"><span class="pin">2</span><span>Pengajian · Kondangan · Video Shooting</span></div>
+            <div class="ig-bio-row"><span class="pin">3</span><span>Malang Raya &amp; Sekitar · Kuota 2–4/bln</span></div>
+            <div class="ig-bio-row"><span class="pin">4</span><span class="ig-link">wa.me/628xxxxxxxxxx</span></div>
+          </div>
+          <div class="ig-actions">
+            <div class="ig-btn primary">Hubungi WhatsApp</div>
+            <div class="ig-btn secondary">Ikuti</div>
+          </div>
+          <div class="ig-highlights">
+            <div class="ig-hl"><div class="ig-hl-circle">PKT</div>Paket</div>
+            <div class="ig-hl"><div class="ig-hl-circle">PRT</div>Portofolio</div>
+            <div class="ig-hl"><div class="ig-hl-circle">TST</div>Testimoni</div>
+            <div class="ig-hl"><div class="ig-hl-circle">SOP</div>Cara Pesan</div>
+          </div>
+          <div class="ig-grid">
+            <div class="ig-tile"><span class="badge">REEL</span><span>Cuplikan Pengajian</span></div>
+            <div class="ig-tile alt"><span class="badge">SLIDE</span><span>Alur Siaran Live</span></div>
+            <div class="ig-tile"><span class="badge">REEL</span><span>Setup Multicam</span></div>
+          </div>
+        </div>
+
+        <!-- MOCKUP 2: WHATSAPP BUSINESS -->
+        <div class="phone-frame" role="img" aria-label="Simulasi tampilan katalog dan pesan sambutan otomatis WhatsApp Business">
+          <div class="phone-statusbar"><span>09:42</span><span>5G · 100%</span></div>
+          <div class="wa-header">
+            <div class="wa-avatar">ZZ</div>
+            <div>
+              <div style="font-size:.82rem;font-weight:800">Zig-Zag Production</div>
+              <div style="font-size:.68rem;opacity:.85">Akun Bisnis · Jasa Live Streaming</div>
+            </div>
+          </div>
+          <div class="wa-body">
+            <div class="wa-catalog-card">
+              <div class="wa-catalog-title">
+                <span>Katalog Layanan</span>
+                <span class="pin">5</span>
+              </div>
+              <div class="wa-item">
+                <strong>Paket Pengajian</strong><br>
+                <span style="color:#64748b">1 Kamera · 1 Operator · Mulai Rp [...]</span>
+              </div>
+              <div class="wa-item">
+                <strong>Paket Kondangan</strong><br>
+                <span style="color:#64748b">1–2 Kamera · Grafis Nama · Mulai Rp [...]</span>
+              </div>
+              <div class="wa-item" style="margin-bottom:0">
+                <strong>Paket Acara Besar</strong><br>
+                <span style="color:#64748b">Multicam + Audio Mixer · Mulai Rp [...]</span>
+              </div>
+            </div>
+
+            <div class="wa-bubble">
+              <div style="display:flex;align-items:center;gap:6px;margin-bottom:4px">
+                <span class="pin">6</span><strong>Pesan Sambutan Otomatis:</strong>
+              </div>
+              Halo Kak! Terima kasih sudah menghubungi Zig-Zag Production. Silakan infokan <strong>jenis acara, tanggal, lokasi, dan perkiraan durasi</strong> agar kami bantu cek jadwalnya.
+              <span class="wa-time">09:42 ✓✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="ui-caption"><strong>Panduan Elemen Bernomor:</strong> (1) Nama usaha + spesialisasi multicam, (2) Jenis acara utama, (3) Cakupan Malang Raya &amp; kuota bulanan, (4) Link langsung ke WhatsApp, (5) Katalog paket ringkas, (6) Pesan sambutan otomatis saat chat pertama masuk.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="guide-box">
+        <span class="gb-tag">Checklist Profil IG</span>
+        <h4>4 Highlight Wajib di @nuriz_zigzag</h4>
+        <p>Simpan 4 sorotan permanen di bawah bio: <strong>Paket</strong> (rincian layanan), <strong>Portofolio</strong> (cuplikan siaran), <strong>Testimoni</strong> (screenshot chat puas klien), dan <strong>Cara Pesan</strong> (alur booking singkat).</p>
+      </div>
+      <div class="guide-box">
+        <span class="gb-tag">Kanal Pencarian Lokal</span>
+        <h4>Google Business Profile</h4>
+        <p>Pastikan titik lokasi Zig-Zag Production aktif di Google Maps supaya muncul saat panitia mencari <i>"jasa live streaming Malang"</i> di Google.</p>
+      </div>
+    </div>
+
+    <!-- VIDEO PANDUAN 2: FLICK SOCIAL MEDIA MANAGER GUIDE -->
+    <div class="video-box">
+      <div class="video-head">
+        <span class="video-badge">Video Referensi #2 · Ritme Kerja Admin Media Sosial</span>
+        <a href="https://youtu.be/y-n1RUbYq6Q?si=W7JT9oa2XDybO92j" target="_blank" rel="noopener noreferrer" class="video-link-btn">Buka di YouTube ↗</a>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/y-n1RUbYq6Q" title="Flick - How To Become A Social Media Manager - Beginners Guide" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="video-takeaway">
+        <strong>Intisari Aksi Buat Mahasiswa Admin:</strong> Sebagai pengelola akun di sela kuliah, pisahkan tugas menjadi 3 blok ringan: (1) <em>Content Creation</em> seminggu sekali, (2) <em>Community Management</em> (cek DM &amp; WA pagi/malam pakai template), dan (3) <em>Analytics Check</em> setiap akhir bulan.
+      </div>
+    </div>
+  </section>
+
+  <!-- BAB 5: CARA MENGUMPULKAN & MENGEMAS PORTOFOLIO -->
+  <section class="card">
+    <div class="sec-head">
+      <h2><span class="sec-num">5</span>Cara Mengumpulkan Bahan Konten dari Lapangan</h2>
+      <span class="mayer-tag">Prinsip Multimedia</span>
+    </div>
+    <p>Kamu nggak perlu bingung mikirin ide konten dari kosong. Setiap kali tim Zig-Zag turun meliput acara pengajian atau kondangan, cukup titip pesan ke kru lapangan untuk menjalankan 4 kebiasaan sederhana ini:</p>
+
+    <ol class="steps">
+      <li><b>Terapkan Rumus "3 Foto + 1 Video Vertikal".</b> Sebelum kru membereskan alat, ambil 3 foto (tampilan layar hasil siaran multicam, posisi kamera/tripod, dan suasana acara) serta 1 video vertikal (9:16) durasi 15 detik.</li>
+      <li><b>Minta Izin Publikasi Secara Sopan.</b> Sampaikan ke panitia atau tuan rumah bahwa cuplikan singkat bakal dipakai untuk portofolio <strong>@nuriz_zigzag</strong> tanpa mengganggu privasi acara.</li>
+      <li><b>Kurasi 5–8 Karya Terbaik Saja.</b> Nggak semua foto harus diunggah. Pilih gambar yang pencahayaannya paling terang dan sudut kameranya paling rapi.</li>
+      <li><b>Minta Testimoni Singkat H+1 Acara.</b> Saat mengirim link rekaman ulang ke klien via WA, selipkan pertanyaan ringan untuk minta tanggapan 1–2 kalimat yang bisa di-screenshot.</li>
+    </ol>
+  </section>
+
+  <div class="page-pagination">
+    <button class="nav-btn" onclick="goToPage(1)">← Kembali ke Halaman 1</button>
+    <span class="mono" style="font-size:.82rem;color:var(--muted)">Halaman 2 dari 4</span>
+    <button class="nav-btn primary" onclick="goToPage(3)">Lanjut ke Halaman 3 →</button>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- HALAMAN 3: PRODUKSI KONTEN & TEMPLATE SIAP PAKAI (CAPCUT + CANVA)     -->
+<!-- ===================================================================== -->
+<div class="module-page" id="page-3">
+  <div class="page-header-banner">
+    <span class="pg-indicator">HALAMAN 3 DARI 4 — PRODUKSI KONTEN &amp; TEMPLATE SIAP PAKAI</span>
+    <span class="pg-scope">Fokus Belajar: Edit Cepat CapCut di HP, Template 1-Klik CapCut &amp; Canva, dan Copywriting</span>
+  </div>
+
+  <!-- BAB 6: CARA MEMBUAT REEL DI CAPCUT -->
+  <section class="card">
+    <div class="sec-head">
+      <h2><span class="sec-num">6</span>Edit Video Pendek (Reel) 15 Detik di CapCut HP</h2>
+      <span class="mayer-tag">Prinsip Spatial &amp; Temporal Contiguity</span>
+    </div>
+    <p>Biar nggak menyita waktu kuliahmu, semua video pendek cukup diedit lewat HP pakai aplikasi <strong>CapCut</strong> dalam waktu kurang dari 15 menit. Ikuti susunan 3 lapisan timeline di bawah ini supaya video terlihat rapi dan profesional:</p>
+
+    <div class="ui-showcase">
+      <div class="capcut-ui" role="img" aria-label="Simulasi antarmuka timeline editor video CapCut dengan tiga lapisan">
+        <div class="capcut-top">
+          <span class="mono" style="color:#9ca3af">PROYEK: REEL_ZIGZAG_01</span>
+          <span class="capcut-export-btn"><span class="pin" style="width:16px;height:16px;font-size:.65rem">5</span> Ekspor 1080p / 30fps</span>
+        </div>
+        <div class="capcut-workspace">
+          <div class="capcut-preview">
+            <span class="mono" style="font-size:.65rem;color:#60a5fa">RASIO 9:16</span>
+            <div class="capcut-safe-text">Siaran Multicam Jernih di Malang</div>
+            <span class="mono" style="font-size:.65rem;color:#9ca3af">00:04 / 00:15</span>
+          </div>
+          <div class="capcut-tracks">
+            <div class="track-ruler mono">
+              <span>00:00</span><span>00:05</span><span>00:10</span><span>00:15</span>
+            </div>
+            <div class="track-row">
+              <span class="pin">2</span>
+              <div class="track-clip vid">Klip 1: Suasana (4d)</div>
+              <div class="track-clip vid">Klip 2: Kamera (5d)</div>
+              <div class="track-clip vid">Klip 3: Hasil (6d)</div>
+            </div>
+            <div class="track-row">
+              <span class="pin">3</span>
+              <div class="track-clip txt">Lapisan Teks Judul (Font Tebal &amp; Kontras)</div>
+            </div>
+            <div class="track-row">
+              <span class="pin">4</span>
+              <div class="track-clip aud">Musik Latar Instrumental (Volume 20%–30%)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="ui-caption"><strong>Urutan Kerja di HP:</strong> (1) Pakai rasio vertikal 9:16, (2) Susun 3 klip padat total 15 detik, (3) Pasang teks judul singkat di tengah-atas, (4) Kecilkan volume musik latar jadi 20%–30%, (5) Ekspor kualitas 1080p.</p>
+    </div>
+
+    <!-- VIDEO PANDUAN 3A: TUTORIAL CAPCUT BAHASA INDONESIA -->
+    <div class="video-box">
+      <div class="video-head">
+        <span class="video-badge">Video Tutorial #3A · Praktik Edit CapCut di HP (Bahasa Indonesia)</span>
+        <a href="https://www.youtube.com/watch?v=BG-5FEcWCw0" target="_blank" rel="noopener noreferrer" class="video-link-btn">Buka di YouTube ↗</a>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/BG-5FEcWCw0" title="Cara Edit Video di CAPCUT untuk Pemula - Tutorial Lengkap Android" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="video-takeaway">
+        <strong>Intisari Aksi Buat Praktik Mandiri:</strong> Tonton bagian memotong klip (<em>split</em>), mengatur rasio 9:16, dan menambah teks judul. Cukup kuasai 3 fitur dasar itu untuk mengolah rekaman mentah acara Zig-Zag jadi Reel portofolio siap unggah.
+      </div>
+    </div>
+
+    <details>
+      <summary>Panduan Memilih Jenis Konten Berdasarkan Kondisi Akun @nuriz_zigzag</summary>
+      <ul>
+        <li><strong>Saat Jadwal Acara Lagi Padat:</strong> Cukup unggah 1 video singkat <i>Behind The Scenes (BTS)</i> setup kamera ke Reels &amp; Story agar akun tetap terlihat aktif.</li>
+        <li><strong>Saat Jadwal Acara Lagi Lengang:</strong> Unggah <i>Carousel Edukasi/Paket</i> atau <i>Recap Portofolio</i> bulan sebelumnya untuk memancing inkuiri acara bulan depan.</li>
+        <li><strong>Banyak yang Tanya Harga tapi Belum Deal:</strong> Unggah <i>Highlight Testimoni</i> dan rincian fasilitas paket multicam agar calon klien yakin dengan kualitasnya.</li>
+      </ul>
+    </details>
+  </section>
+
+  <!-- BAB 7: TEMPLATE CAPCUT & CANVA SIAP PAKAI (1-CLICK) -->
+  <section class="card">
+    <div class="sec-head">
+      <h2><span class="sec-num">7</span>Template CapCut &amp; Canva Siap Pakai (Sekali Klik)</h2>
+      <span class="mayer-tag">Prinsip Temporal Contiguity</span>
+    </div>
+    <p>Biar kamu nggak perlu ngedit dari nol, tim sudah pilihkan <strong>3 Template CapCut</strong> dan <strong>4 Template Canva</strong> yang tinggal kamu klik langsung dari HP/laptop, masukkan foto atau video dokumentasi Zig-Zag Production, lalu simpan!</p>
+
+    <h3>A. 3 Template CapCut Siap Pakai (Klik Langsung Buka di Aplikasi CapCut)</h3>
+    <div class="direct-tpl-grid">
+      <!-- CapCut 1 -->
+      <div class="direct-tpl-card">
+        <div>
+          <span class="dt-platform capcut">CapCut Template #1</span>
+          <h4>Recap &amp; Highlight Acara (15 Detik)</h4>
+          <p>Cocok untuk merangkum cuplikan acara pengajian, kondangan, atau seminar menjadi video portofolio dinamis dengan transisi rapi.</p>
+        </div>
+        <a href="https://www.capcut.com/tv2/ZSG8EdVjG/" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn capcut-btn">
+          Pakai Template CapCut #1 ↗
+        </a>
+      </div>
+
+      <!-- CapCut 2 -->
+      <div class="direct-tpl-card">
+        <div>
+          <span class="dt-platform capcut">CapCut Template #2</span>
+          <h4>Behind The Scenes (BTS) Setup Kamera</h4>
+          <p>Pas banget dipakai saat kru lagi pasang tripod, switcher multicam, dan cek audio sebelum acara mulai. Bikin klien percaya profesionalitas tim.</p>
+        </div>
+        <a href="https://www.capcut.com/tv2/ZSG8EP9bv/" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn capcut-btn">
+          Pakai Template CapCut #2 ↗
+        </a>
+      </div>
+
+      <!-- CapCut 3 -->
+      <div class="direct-tpl-card">
+        <div>
+          <span class="dt-platform capcut">CapCut Template #3</span>
+          <h4>Promo Open Booking &amp; Portofolio Cepat</h4>
+          <p>Template berirama cepat untuk menginfokan slot jadwal kosong bulan depan sekaligus menampilkan cuplikan hasil layar siaran HD.</p>
+        </div>
+        <a href="https://www.capcut.com/tv2/ZSG8ESeGC/" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn capcut-btn">
+          Pakai Template CapCut #3 ↗
+        </a>
+      </div>
+    </div>
+
+    <h3>B. 4 Kerangka &amp; Template Canva Siap Edit (Klik Langsung ke Galeri Template)</h3>
+    <div class="tpl-grid">
+      <!-- Template Canva 1 -->
+      <div class="tpl-box">
+        <div class="tpl-mockup">
+          <div class="tpl-canvas">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span style="background:#e11d48;padding:2px 6px;border-radius:4px;font-size:.62rem;font-weight:800">OPEN BOOKING</span>
+              <span class="mono" style="font-size:.62rem;color:#94a3b8">4:5 FEED</span>
+            </div>
+            <div style="margin:10px 0">
+              <div style="font-weight:800;font-size:.86rem;line-height:1.3">Jasa Live Streaming Malang Raya</div>
+              <div style="color:#cbd5e1;font-size:.68rem;margin-top:4px">• Pengajian &amp; Hajatan<br>• Gambar Jernih &amp; Stabil</div>
+            </div>
+            <div style="background:#2563eb;text-align:center;padding:5px;border-radius:5px;font-weight:700;font-size:.68rem">Cek Jadwal via WhatsApp</div>
+          </div>
+        </div>
+        <div class="tpl-info">
+          <div>
+            <span class="ratio">Canva #1 · Poster Feed (4:5)</span>
+            <h4>Pengumuman Jadwal Tersedia</h4>
+            <p>Ganti foto latar dengan dokumentasi asli acara, sesuaikan tanggal kosong, lalu unggah ke feed IG.</p>
+          </div>
+          <a href="https://www.canva.com/templates/?query=event+production+instagram+post" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn canva-btn">
+            Buka Template Canva ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Template Canva 2 -->
+      <div class="tpl-box">
+        <div class="tpl-mockup">
+          <div class="tpl-canvas light">
+            <div style="font-size:.62rem;font-weight:800;color:#2563eb">KATALOG PAKET · 4:5</div>
+            <div style="margin:8px 0">
+              <div style="font-weight:800;font-size:.84rem">Pilihan Paket Live Multicam</div>
+              <div style="color:#64748b;font-size:.68rem;margin-top:4px">• Paket Pengajian<br>• Paket Kondangan<br>• Paket Acara Besar</div>
+            </div>
+            <div style="background:#f1f5f9;text-align:center;padding:5px;border-radius:5px;font-weight:700;font-size:.68rem;color:#0f172a">Simpan ke Highlight "Paket"</div>
+          </div>
+        </div>
+        <div class="tpl-info">
+          <div>
+            <span class="ratio">Canva #2 · Daftar Paket Layanan</span>
+            <h4>Price List &amp; Spesifikasi Ringkas</h4>
+            <p>Desain bersih untuk memajang 3 pilihan paket utama supaya calon klien nggak bingung saat bertanya.</p>
+          </div>
+          <a href="https://www.canva.com/templates/?query=minimalist+service+price+list" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn canva-btn">
+            Buka Template Canva ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Template Canva 3 -->
+      <div class="tpl-box">
+        <div class="tpl-mockup">
+          <div class="tpl-canvas light">
+            <div style="font-size:.62rem;font-weight:800;color:#2563eb">SLIDE 1 → SLIDE 4 → SLIDE 5</div>
+            <div style="margin:8px 0">
+              <div style="font-weight:800;font-size:.84rem">3 Hal yang Perlu Disiapkan Sebelum Acara Live</div>
+              <div style="color:#64748b;font-size:.68rem;margin-top:4px">1. Titik listrik &amp; sinyal<br>2. Pencahayaan panggung<br>3. Jalur audio mixer</div>
+            </div>
+            <div style="background:#f1f5f9;text-align:center;padding:5px;border-radius:5px;font-weight:700;font-size:.68rem;color:#0f172a">Slide Akhir: Konsultasi Gratis</div>
+          </div>
+        </div>
+        <div class="tpl-info">
+          <div>
+            <span class="ratio">Canva #3 · Carousel Edukasi</span>
+            <h4>Tips Persiapan Teknis Acara</h4>
+            <p>5 slide geser berisi panduan ringan untuk panitia acara. Tutup di slide terakhir dengan ajakan chat WA.</p>
+          </div>
+          <a href="https://www.canva.com/templates/?query=clean+educational+carousel" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn canva-btn">
+            Buka Template Canva ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Template Canva 4 -->
+      <div class="tpl-box">
+        <div class="tpl-mockup">
+          <div class="tpl-canvas">
+            <div style="display:flex;justify-content:space-between;font-size:.62rem;color:#93c5fd">
+              <span>STORY · 9:16</span><span>📍 Malang</span>
+            </div>
+            <div style="border:1px dashed #475569;padding:8px;border-radius:6px;text-align:center;margin:6px 0">
+              <div style="font-size:.68rem;color:#cbd5e1">[Foto Setup Kamera di Lokasi]</div>
+            </div>
+            <div style="background:#ffffff;color:#0f172a;padding:6px;border-radius:6px;text-align:center;font-size:.66rem;font-weight:700">
+              Stiker IG: "Tanya seputar paket live?"
+            </div>
+          </div>
+        </div>
+        <div class="tpl-info">
+          <div>
+            <span class="ratio">Canva #4 · Story Interaktif (9:16)</span>
+            <h4>Update Behind The Scenes</h4>
+            <p>Bingkai story rapi untuk mengunggah aktivitas liputan hari ini, tinggal tempel stiker Polling/Question di IG.</p>
+          </div>
+          <a href="https://www.canva.com/templates/?query=instagram+story+behind+the+scenes" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn canva-btn">
+            Buka Template Canva ↗
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIDEO PANDUAN 3B: MARLEY JAXX -->
+    <div class="video-box">
+      <div class="video-head">
+        <span class="video-badge">Video Referensi #3B · Pola Konten Bisnis &amp; CTA</span>
+        <a href="https://youtu.be/RmwI_QqcPQc?si=btY0SvVnGoQ6hsuc" target="_blank" rel="noopener noreferrer" class="video-link-btn">Buka di YouTube ↗</a>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/RmwI_QqcPQc" title="Marley Jaxx - How To Market Your Business On Social Media" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="video-takeaway">
+        <strong>Intisari Aksi Buat Konten @nuriz_zigzag:</strong> Terapkan aturan <strong>80% Edukasi &amp; Cerita Lapangan (Portofolio/BTS)</strong> berbanding <strong>20% Penawaran Paket Langsung</strong>, dan selalu akhiri setiap unggahan dengan 1 ajakan jelas (CTA) menuju WhatsApp.
+      </div>
+    </div>
+
+    <h3>C. Kata Kunci Pencarian Tambahan (Klik untuk Salin)</h3>
+    <div class="chip-group">
+      <button class="kw-chip" type="button" onclick="copyChip(this, 'event production instagram post')">Canva Poster: <b>event production instagram post</b> <span>Salin</span></button>
+      <button class="kw-chip" type="button" onclick="copyChip(this, 'minimalist service price list')">Canva Paket: <b>minimalist service price list</b> <span>Salin</span></button>
+      <button class="kw-chip" type="button" onclick="copyChip(this, 'clean educational carousel')">Canva Tips: <b>clean educational carousel</b> <span>Salin</span></button>
+      <button class="kw-chip" type="button" onclick="copyChip(this, 'event highlight recap')">CapCut Reel: <b>event highlight recap</b> <span>Salin</span></button>
+      <button class="kw-chip" type="button" onclick="copyChip(this, 'behind the scenes business')">CapCut BTS: <b>behind the scenes business</b> <span>Salin</span></button>
+    </div>
+
+    <div class="callout warn">
+      <span class="callout-label">Batasan Tren</span>
+      <div><strong>Selektif Memilih Audio Tren:</strong> Hindari memakai sound komedi atau lelucon yang kurang pas apabila target klien utama kita adalah panitia pengajian maupun keluarga acara pernikahan sakral.</div>
+    </div>
+
+    <h3>D. Template Teks Caption &amp; Balasan Chat WA (Klik Salin)</h3>
+    <p><strong>1. Template Caption Perkenalan &amp; Portofolio Layanan:</strong></p>
+    <div class="copy-box">
+      <button class="copy-btn" type="button" onclick="copyText(this)">Salin Teks</button>
+      <pre>Momen penting tetap bisa disaksikan keluarga dan jamaah dari mana saja dengan gambar multicam yang jernih.
+Zig-Zag Production melayani jasa live streaming & video shooting untuk pengajian, kondangan, dan seminar di Malang Raya & sekitarnya.
+Konsultasi paket & cek ketersediaan tanggal via WA: [nomor] · #jasalivestreamingmalang #livestreamingmalang #zigzagproduction</pre>
+    </div>
+
+    <p><strong>2. Template Balasan WhatsApp Saat Calon Klien Menanyakan Harga (Biar Nggak Muter-Muter):</strong></p>
+    <div class="copy-box">
+      <button class="copy-btn" type="button" onclick="copyText(this)">Salin Teks</button>
+      <pre>Halo Kak! Terima kasih sudah menghubungi Zig-Zag Production.
+Boleh dibantu info detail acaranya: jenis acaranya apa (pengajian/kondangan/seminar), tanggal berapa, lokasi di mana, dan perkiraan durasinya?
+Dari detail tersebut, kami bantu kirimkan pilihan paket yang paling sesuai beserta estimasinya.</pre>
+    </div>
+  </section>
+
+  <div class="page-pagination">
+    <button class="nav-btn" onclick="goToPage(2)">← Kembali ke Halaman 2</button>
+    <span class="mono" style="font-size:.82rem;color:var(--muted)">Halaman 3 dari 4</span>
+    <button class="nav-btn primary" onclick="goToPage(4)">Lanjut ke Halaman 4 →</button>
+  </div>
+</div>
+
+<!-- ===================================================================== -->
+<!-- HALAMAN 4: KALENDER, ALUR PEMESANAN & EVALUASI                        -->
+<!-- ===================================================================== -->
+<div class="module-page" id="page-4">
+  <div class="page-header-banner">
+    <span class="pg-indicator">HALAMAN 4 DARI 4 — KALENDER, ALUR &amp; EVALUASI</span>
+    <span class="pg-scope">Fokus Belajar: Jadwal Posting 1x/Minggu, SOP Chat WA, Tabel Google Sheets &amp; Prinsip Mayer</span>
+  </div>
+
+  <!-- BAB 8: KALENDER KONTEN -->
+  <section class="card">
+    <div class="sec-head">
+      <h2><span class="sec-num">8</span>Kalender Konten 4 Minggu (Cukup 1x/Minggu!)</h2>
+      <span class="mayer-tag">Prinsip Segmenting</span>
+    </div>
+    <p>Sebagai mahasiswa yang punya banyak tugas kuliah, kamu <strong>nggak wajib posting setiap hari</strong>. Yang penting konsisten <strong>1 konten utama per minggu</strong> di jam santai audiens (pukul <strong>19.00–21.00 WIB</strong>). Kalau lagi pekan UAS/sibuk banget, cukup unggah 1 foto ke Status WA dan IG Story:</p>
+
+    <div class="cal-grid">
+      <div class="cal-week">
+        <div class="wk-head"><span>Minggu 1</span><span>Kamis · 19.30</span></div>
+        <h4>Konten Perkenalan</h4>
+        <p>Unggah Reel singkat (15 detik) memakai Template CapCut #3 untuk mengenalkan layanan multicam di Malang Raya.</p>
+      </div>
+      <div class="cal-week">
+        <div class="wk-head"><span>Minggu 2</span><span>Jumat · 20.00</span></div>
+        <h4>Konten Portofolio</h4>
+        <p>Unggah cuplikan hasil siaran acara terbaru (pengajian/kondangan) memakai Template CapCut #1.</p>
+      </div>
+      <div class="cal-week">
+        <div class="wk-head"><span>Minggu 3</span><span>Rabu · 19.30</span></div>
+        <h4>Konten Edukasi / Tips</h4>
+        <p>Unggah Carousel Canva #3 berisi tips persiapan lokasi &amp; sinyal sebelum panitia menggelar acara live.</p>
+      </div>
+      <div class="cal-week">
+        <div class="wk-head"><span>Minggu 4</span><span>Sabtu · 20.00</span></div>
+        <h4>Testimoni &amp; Kuota</h4>
+        <p>Unggah screenshot ulasan klien atau video BTS (Template CapCut #2) disertai info sisa slot bulan depan.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAB 9: ALUR PEMESANAN -->
+  <section class="card">
+    <div class="sec-head">
+      <h2><span class="sec-num">9</span>Alur Penanganan Chat hingga Kunci Jadwal (5 Tahap)</h2>
+    </div>
+    <p>Setiap kali ada pesan masuk di DM Instagram atau WhatsApp Business, ikuti 5 langkah standar ini supaya komunikasi ke klien rapi dan keputusan harga tetap terkoordinasi dengan pemilik usaha:</p>
+
+    <ol class="steps">
+      <li><b>Balas Cepat dengan Template Sambutan:</b> Gunakan template balasan chat dari Halaman 3 agar calon klien langsung merasa dilayani dengan ramah.</li>
+      <li><b>Kumpulkan 4 Data Wajib Acara:</b> Pastikan kamu mencatat jenis acara, tanggal pelaksanaan, alamat/lokasi lengkap, dan perkiraan jam mulai–selesai.</li>
+      <li><b>Konfirmasi Jadwal &amp; Harga ke Pemilik Usaha:</b> Teruskan 4 data tadi ke pemilik usaha untuk memastikan ketersediaan kru dan rincian paket final.</li>
+      <li><b>Kirimkan Penawaran &amp; Kunci Tanggal (DP):</b> Sampaikan rincian paket ke calon klien; setelah sepakat, kunci tanggal di kalender produksi.</li>
+      <li><b>Catat Semua Chat Masuk ke Tabel Evaluasi:</b> Baik yang akhirnya <i>Deal</i> maupun yang baru tanya-tanya (<i>Prospek</i>), semuanya wajib dicatat di Google Sheets.</li>
+    </ol>
+  </section>
+
+  <!-- BAB 10: EVALUASI SEDERHANA -->
+  <section class="card">
+    <div class="sec-head">
+      <h2><span class="sec-num">10</span>Cara Evaluasi Promosi Sederhana di Google Sheets</h2>
+      <span class="mayer-tag">Prinsip Coherence &amp; Redundancy</span>
+    </div>
+    <p>Sebelumnya belum ada catatan berapa banyak orang yang bertanya lewat WA/DM tiap bulannya. Mulai sekarang, cukup isi <strong>5 kolom sederhana</strong> di Google Sheets lewat HP setiap kali ada chat masuk:</p>
+
+    <div class="ui-showcase">
+      <div class="sheet-ui" role="img" aria-label="Simulasi tabel Google Sheets untuk mencatat chat masuk dan status pemesanan">
+        <div class="sheet-toolbar mono">
+          <span style="font-weight:700;color:#047857">SHEETS</span>
+          <div class="sheet-fx">fx =COUNTIF(E2:E13, "Deal") → Rekap Otomatis Bulan Berjalan</div>
+        </div>
+        <div style="overflow-x:auto">
+          <table class="sheet-table">
+            <thead>
+              <tr>
+                <th>A · Tanggal</th>
+                <th>B · Nama Calon Klien</th>
+                <th>C · Sumber Chat</th>
+                <th>D · Jenis Acara</th>
+                <th>E · Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="mono">05/12/2026</td>
+                <td>Bapak Ahmad (Takmir)</td>
+                <td>Instagram Reels</td>
+                <td>Pengajian Akbar</td>
+                <td><span class="status-pill deal">Deal</span></td>
+              </tr>
+              <tr>
+                <td class="mono">12/12/2026</td>
+                <td>Saudari Dinda</td>
+                <td>Link Bio IG → WA</td>
+                <td>Akad &amp; Resepsi</td>
+                <td><span class="status-pill prospek">Prospek</span></td>
+              </tr>
+              <tr>
+                <td class="mono">19/12/2026</td>
+                <td>Panitia Wisuda SMA</td>
+                <td>Google Maps</td>
+                <td>Wisuda Sekolah</td>
+                <td><span class="status-pill deal">Deal</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="ui-caption"><strong>Manfaat Tabel 5 Kolom:</strong> Di akhir bulan, kamu dan pemilik usaha bisa langsung tahu konten mana yang paling efektif mendatangkan klien acara.</p>
+    </div>
+
+    <!-- VIDEO PANDUAN 4: ALEX HORMOZI -->
+    <div class="video-box">
+      <div class="video-head">
+        <span class="video-badge">Video Referensi #4 · Pola Pikir Evaluasi Konten Bisnis</span>
+        <a href="https://youtu.be/dMZ-n2KSlxE?si=iRW1O4Nr8bdNGOTR" target="_blank" rel="noopener noreferrer" class="video-link-btn">Buka di YouTube ↗</a>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/dMZ-n2KSlxE" title="Alex Hormozi - My Actual Social Media Strategy For 2026" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="video-takeaway">
+        <strong>Intisari Aksi Buat Evaluasi @nuriz_zigzag:</strong> Fokuslah pada <em>Interest Media</em> (menjangkau calon klien yang benar-benar butuh jasa live streaming di Malang Raya). Jangan berkecil hati kalau jumlah <em>views</em> ratusan—asal ada 2–4 panitia acara yang tanya paket dan <em>deal</em> tiap bulan, target kapasitas produksi Zig-Zag sudah terpenuhi!
+      </div>
+    </div>
+
+    <h3>Checklist Evaluasi Akhir Bulan (Klik untuk Menandai)</h3>
+    <ul class="checklist" id="evalChecklist">
+      <li><input type="checkbox"><span>Hitung total chat WhatsApp dan DM Instagram yang masuk selama 1 bulan.</span></li>
+      <li><input type="checkbox"><span>Hitung jumlah pemesanan yang berhasil dikunci (status <i>Deal</i>) bersama pemilik usaha.</span></li>
+      <li><input type="checkbox"><span>Cek jenis acara apa yang paling banyak ditanyakan bulan ini (pengajian, kondangan, atau seminar).</span></li>
+      <li><input type="checkbox"><span>Pilih 1 konten dengan respons terbaik untuk dibuatkan versi serupa pada bulan berikutnya.</span></li>
+    </ul>
+
+    <div class="callout key">
+      <span class="callout-label">Keberlanjutan</span>
+      <div><strong>Ritme Pengelolaan Rutin:</strong> Cek pesan masuk minimal 2 kali sehari (pagi sebelum kuliah &amp; malam hari). Kalau jadwal kuliah sedang sangat padat, jaga keaktifan akun cukup dengan mengunggah foto dokumentasi singkat ke Status WhatsApp dan Instagram Story.</div>
+    </div>
+  </section>
+
+  <!-- KOLOFON & PENERAPAN 10 PRINSIP MAYER -->
+  <section class="card" style="background:var(--surface-subtle)">
+    <div class="sec-head">
+      <h2><span class="sec-num">ℹ</span>Landasan Desain Modul (10 Prinsip Multimedia Mayer) &amp; Kredit</h2>
+    </div>
+    <p>Modul web ini disusun menggunakan <strong>10 Prinsip Pembelajaran Multimedia Richard E. Mayer</strong> agar mudah dipelajari secara mandiri oleh mahasiswa pengelola promosi UMKM tanpa beban kognitif berlebih:</p>
+
+    <div class="mayer-matrix">
+      <div class="mayer-item"><strong>1. Personalization Principle</strong>Menggunakan sapaan akrab ("kamu", "kita") serta tips manajemen waktu kuliah yang relevan dengan peran mahasiswa admin.</div>
+      <div class="mayer-item"><strong>2. Segmenting Principle</strong>Materi dibagi menjadi 4 halaman terukur (±5 menit/halaman) dengan navigasi bertahap sehingga pebelajar mengatur tempo sendiri.</div>
+      <div class="mayer-item"><strong>3. Pre-training Principle</strong>Diawali Glosarium 8 istilah kunci dan alur ringkas di Halaman 1 sebelum masuk ke teknis penataan akun &amp; produksi.</div>
+      <div class="mayer-item"><strong>4. Coherence Principle</strong>Seluruh contoh difokuskan pada kebutuhan riil Zig-Zag Production (acara pengajian, kondangan, seminar di Malang Raya).</div>
+      <div class="mayer-item"><strong>5. Signaling Principle</strong>Menggunakan pin nomor merah pada mockup HP/CapCut, badge kategori, dan penebalan kata kunci tindakan utama.</div>
+      <div class="mayer-item"><strong>6. Spatial Contiguity Principle</strong>Keterangan elemen ditempatkan menyatu langsung di dalam dan tepat di bawah simulasi antarmuka IG, WA, dan CapCut.</div>
+      <div class="mayer-item"><strong>7. Temporal Contiguity Principle</strong>Tombol salin teks dan tautan template CapCut/Canva 1-klik disediakan langsung berdampingan dengan instruksi kerja.</div>
+      <div class="mayer-item"><strong>8. Multimedia Principle</strong>Memadukan teks instruksional dengan diagram rumus USP, mockup antarmuka ponsel, timeline editor, dan tabel simulasi.</div>
+      <div class="mayer-item"><strong>9. Modality Principle</strong>Menyematkan video tutorial YouTube (narasi audio-visual) untuk memperjelas strategi pemasaran dan praktik edit CapCut.</div>
+      <div class="mayer-item"><strong>10. Redundancy Principle</strong>Di bawah video hanya disajikan intisari poin aksi singkat untuk Zig-Zag Production, bukan transkrip panjang yang mengulang audio.</div>
+    </div>
+
+    <div class="grid-2" style="margin-top:16px">
+      <div class="guide-box" style="background:#ffffff">
+        <span class="gb-tag">Tim Penyusun Materi</span>
+        <h4>Kelompok 7 — Manajemen Sumber Belajar</h4>
+        <p>Modul pemberdayaan UMKM jasa live streaming dengan studi kasus mitra <strong>Zig-Zag Production (@nuriz_zigzag, Malang)</strong>.</p>
+      </div>
+      <div class="guide-box" style="background:#ffffff">
+        <span class="gb-tag">Desain Antarmuka &amp; Pengembangan Web</span>
+        <h4>M. Ragil Al Yasini</h4>
+        <p>Perancangan struktur multi-halaman interaktif, integrasi multimedia, dan simulasi antarmuka kerja digital.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-pagination">
+    <button class="nav-btn" onclick="goToPage(3)">← Kembali ke Halaman 3</button>
+    <span class="mono" style="font-size:.82rem;color:var(--muted)">Halaman 4 dari 4 (Selesai)</span>
+    <button class="nav-btn primary" onclick="goToPage(1)">Ulangi dari Halaman 1 ↺</button>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div><strong>Modul Panduan Promosi Digital UMKM</strong> · Studi Kasus: Zig-Zag Production (@nuriz_zigzag)</div>
+    <div>Disusun oleh <strong>Kelompok 7</strong> · Web oleh <strong>M. Ragil Al Yasini</strong> · November 2026</div>
+  </div>
+</footer>
+
+<script>
+// Multi-Page Navigation Controller
+function goToPage(pageNum) {
+  const pages = document.querySelectorAll('.module-page');
+  const tabs = document.querySelectorAll('.page-tab');
+
+  pages.forEach(p => p.classList.remove('active'));
+  tabs.forEach(t => {
+    t.classList.remove('active');
+    t.setAttribute('aria-selected', 'false');
+  });
+
+  const targetPage = document.getElementById('page-' + pageNum);
+  const targetTab = document.querySelector('.page-tab[data-page="' + pageNum + '"]');
+
+  if (targetPage && targetTab) {
+    targetPage.classList.add('active');
+    targetTab.classList.add('active');
+    targetTab.setAttribute('aria-selected', 'true');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}
+
+// Copy Text Utility with Fallback
+function fallbackCopy(text, callback) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try {
+    document.execCommand('copy');
+    callback();
+  } catch (e) {}
+  document.body.removeChild(ta);
+}
+
+function copyText(btn) {
+  const text = btn.parentElement.querySelector('pre').innerText;
+  const onDone = () => {
+    const orig = btn.innerText;
+    btn.innerText = 'Tersalin ✓';
+    btn.classList.add('copied');
+    setTimeout(() => {
+      btn.innerText = orig;
+      btn.classList.remove('copied');
+    }, 1800);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(onDone).catch(() => fallbackCopy(text, onDone));
+  } else {
+    fallbackCopy(text, onDone);
+  }
+}
+
+function copyChip(chip, keyword) {
+  const badge = chip.querySelector('span');
+  const onDone = () => {
+    const orig = badge.innerText;
+    badge.innerText = 'Tersalin ✓';
+    chip.style.borderColor = '#047857';
+    setTimeout(() => {
+      badge.innerText = orig;
+      chip.style.borderColor = '';
+    }, 1600);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(keyword).then(onDone).catch(() => fallbackCopy(keyword, onDone));
+  } else {
+    fallbackCopy(keyword, onDone);
+  }
+}
+
+// Interactive Evaluation Checklist
+document.querySelectorAll('#evalChecklist li').forEach(item => {
+  const cb = item.querySelector('input[type="checkbox"]');
+  item.addEventListener('click', (e) => {
+    if (e.target !== cb) cb.checked = !cb.checked;
+    item.classList.toggle('done', cb.checked);
+  });
+});
+</script>
+</body>
+</html>
