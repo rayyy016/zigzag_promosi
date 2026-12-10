@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Modul Panduan Promosi Digital — Studi Kasus Zigzag Production</title>
-<meta name="description" content="Panduan praktis menyusun strategi promosi digital untuk UMKM jasa live streaming (Studi Kasus: Zigzag Production, Malang). Disusun oleh Kelompok 7.">
+<title>Modul Panduan Promosi Digital — Studi Kasus Zig-Zag Production</title>
+<meta name="description" content="Panduan praktis menyusun strategi promosi digital untuk UMKM jasa live streaming (Studi Kasus: Zig-Zag Production, Malang) berbasis 10 Prinsip Multimedia Mayer untuk mahasiswa pengelola promosi.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -77,6 +77,7 @@ header.hero{
   padding:5px 12px;border-radius:999px;
 }
 .pill.guide{background:rgba(37,99,235,.22);color:#93c5fd;border:1px solid rgba(59,130,246,.4)}
+.pill.mayer{background:rgba(16,185,129,.18);color:#6ee7b7;border:1px solid rgba(16,185,129,.35)}
 .credit-chip{
   font-size:.78rem;color:#cbd5e1;background:rgba(255,255,255,.06);
   border:1px solid rgba(255,255,255,.12);padding:5px 12px;border-radius:999px;
@@ -155,7 +156,7 @@ header.hero{
 .audio-meter span.warn{background:#f59e0b}
 .audio-meter span.off{background:#334155}
 
-/* MULTI-PAGE STEPPER NAVIGATION */
+/* MULTI-PAGE STEPPER NAVIGATION (SEGMENTING PRINCIPLE) */
 nav.page-nav{
   background:rgba(255,255,255,.94);
   backdrop-filter:blur(12px);
@@ -234,6 +235,11 @@ section.card h2{
   background:var(--studio-dark);color:#ffffff;
   font-weight:800;font-size:.86rem;flex-shrink:0;
 }
+.mayer-tag{
+  font-size:.7rem;font-weight:700;color:var(--emerald);
+  background:var(--emerald-tint);border:1px solid #a7f3d0;
+  padding:3px 9px;border-radius:999px;
+}
 section.card h3{
   margin:22px 0 10px;font-size:1.03rem;font-weight:700;color:var(--ink);
 }
@@ -265,7 +271,24 @@ footer strong{color:#ffffff}
 .guide-box h4{margin:0 0 6px;font-size:.98rem;font-weight:700;color:var(--ink)}
 .guide-box p{margin:0;font-size:.9rem;line-height:1.58}
 
-/* GLOSSARY */
+/* STUDENT TIME-MANAGEMENT CALLOUT */
+.student-hack{
+  background:linear-gradient(135deg,#eff6ff 0%,#f0fdf4 100%);
+  border:1.5px solid #93c5fd;
+  border-radius:14px;
+  padding:16px 18px;
+  margin:16px 0;
+  display:flex;gap:14px;align-items:flex-start;
+}
+.student-hack-icon{
+  width:38px;height:38px;border-radius:10px;background:var(--primary);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem;
+  flex-shrink:0;
+}
+.student-hack h4{margin:0 0 4px;font-size:.95rem;font-weight:800;color:var(--ink)}
+.student-hack p{margin:0;font-size:.88rem;color:var(--ink-body);line-height:1.55}
+
+/* GLOSSARY (PRE-TRAINING PRINCIPLE) */
 .glossary{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px;margin:14px 0}
 .glossary-item{
   background:var(--surface-subtle);border:1px solid var(--border);
@@ -310,6 +333,85 @@ ol.steps li::before{
   border-radius:7px;display:flex;align-items:center;justify-content:center;
   font-weight:800;font-size:.82rem;
 }
+
+/* ============================================================
+   YOUTUBE MODALITY EMBED CARD (MODALITY & REDUNDANCY PRINCIPLE)
+   ============================================================ */
+.video-box{
+  background:var(--surface-subtle);
+  border:1.5px solid var(--border-strong);
+  border-radius:14px;
+  padding:18px;
+  margin:18px 0;
+}
+.video-head{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;
+  gap:8px;margin-bottom:12px;
+}
+.video-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:#fee2e2;color:#b91c1c;font-size:.72rem;font-weight:800;
+  padding:4px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.04em;
+}
+.video-link-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  background:#ffffff;border:1px solid var(--border-strong);color:var(--ink);
+  text-decoration:none;font-size:.78rem;font-weight:700;
+  padding:5px 11px;border-radius:8px;transition:all .15s ease;
+}
+.video-link-btn:hover{border-color:#dc2626;color:#dc2626;background:#fef2f2}
+.video-frame{
+  position:relative;width:100%;padding-bottom:56.25%;height:0;
+  border-radius:10px;overflow:hidden;background:#0f172a;
+  box-shadow:var(--shadow-sm);
+}
+.video-frame iframe{
+  position:absolute;top:0;left:0;width:100%;height:100%;border:0;
+}
+.video-takeaway{
+  margin-top:12px;background:#ffffff;border:1px solid var(--border);
+  border-left:4px solid var(--primary);border-radius:8px;padding:11px 14px;
+  font-size:.88rem;color:var(--ink-body);
+}
+.video-takeaway strong{color:var(--primary-dark)}
+
+/* ============================================================
+   READY-TO-USE CAPCUT & CANVA TEMPLATE CARDS (1-CLICK OPEN)
+   ============================================================ */
+.direct-tpl-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));
+  gap:14px;margin:14px 0 20px;
+}
+.direct-tpl-card{
+  background:#ffffff;border:1.5px solid var(--border);border-radius:14px;
+  padding:16px;display:flex;flex-direction:column;justify-content:space-between;
+  gap:12px;box-shadow:var(--shadow-sm);transition:all .18s ease;
+}
+.direct-tpl-card:hover{
+  border-color:var(--primary);transform:translateY(-2px);box-shadow:var(--shadow-md);
+}
+.dt-platform{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;
+  padding:3px 9px;border-radius:6px;width:fit-content;
+}
+.dt-platform.capcut{background:#0f172a;color:#ffffff}
+.dt-platform.canva{background:#e0f2fe;color:#0369a1}
+.direct-tpl-card h4{margin:6px 0 4px;font-size:.96rem;font-weight:800;color:var(--ink)}
+.direct-tpl-card p{margin:0;font-size:.85rem;color:var(--ink-body);line-height:1.52}
+.tpl-cta-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;padding:10px 14px;border-radius:10px;text-decoration:none;
+  font-size:.84rem;font-weight:700;transition:all .15s ease;
+}
+.tpl-cta-btn.capcut-btn{
+  background:var(--studio-dark);color:#ffffff;
+}
+.tpl-cta-btn.capcut-btn:hover{background:#1e293b}
+.tpl-cta-btn.canva-btn{
+  background:var(--primary);color:#ffffff;
+}
+.tpl-cta-btn.canva-btn:hover{background:var(--primary-dark)}
 
 /* ============================================================
    REALISTIC UI MOCKUPS & VISUAL DIAGRAMS
@@ -403,7 +505,7 @@ ol.steps li::before{
 .map-angle{color:var(--primary-dark);font-weight:700;background:var(--primary-tint);padding:4px 8px;border-radius:6px}
 .map-arrow{color:var(--muted);font-weight:800;text-align:center}
 
-/* Annotated Pin Badge */
+/* Annotated Pin Badge (Signaling Principle) */
 .pin{
   display:inline-flex;align-items:center;justify-content:center;
   width:20px;height:20px;border-radius:50%;background:#e11d48;color:#fff;
@@ -536,11 +638,11 @@ ol.steps li::before{
 .track-clip.txt{background:#b45309;color:#fef3c7;border:1px solid #fbbf24;max-width:75%}
 .track-clip.aud{background:#065f46;color:#d1fae5;border:1px solid #34d399}
 
-/* TEMPLATE WIREFRAME CARDS */
+/* TEMPLATE WIREFRAME CARDS WITH CANVA DIRECT BUTTONS */
 .tpl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px;margin:14px 0}
 .tpl-box{
   background:#ffffff;border:1px solid var(--border);border-radius:14px;
-  overflow:hidden;display:flex;flex-direction:column;
+  overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;
 }
 .tpl-mockup{
   background:#e2e8f0;padding:12px;border-bottom:1px solid var(--border);
@@ -551,7 +653,7 @@ ol.steps li::before{
   font-size:.74rem;
 }
 .tpl-canvas.light{background:#ffffff;color:#0f172a;border:1px solid #cbd5e1}
-.tpl-info{padding:14px}
+.tpl-info{padding:14px;display:flex;flex-direction:column;flex:1;justify-content:space-between;gap:10px}
 .tpl-info .ratio{
   font-size:.68rem;font-weight:800;color:var(--primary);text-transform:uppercase;letter-spacing:.05em;
 }
@@ -656,6 +758,17 @@ details[open] summary{margin-bottom:10px;padding-bottom:8px;border-bottom:1px so
 .cal-week h4{margin:0;font-size:.95rem;color:var(--ink)}
 .cal-week p{margin:0;font-size:.84rem;line-height:1.5}
 
+/* MAYER 10 PRINCIPLES SUMMARY MATRIX */
+.mayer-matrix{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+  gap:10px;margin-top:14px;
+}
+.mayer-item{
+  background:#ffffff;border:1px solid var(--border);border-radius:10px;
+  padding:11px 13px;font-size:.84rem;
+}
+.mayer-item strong{display:block;color:var(--primary-dark);font-size:.86rem;margin-bottom:2px}
+
 /* BOTTOM PAGINATION BAR */
 .page-pagination{
   display:flex;justify-content:space-between;align-items:center;gap:12px;
@@ -715,23 +828,24 @@ footer{
   <div class="wrap">
     <div class="hero-top-bar">
       <div class="badge-group">
-        <span class="pill guide">Modul Pelatihan Digital UMKM</span>
+        <span class="pill guide">Modul Belajar Mandiri · Mahasiswa Admin UMKM</span>
+        <span class="pill mayer">Desain 10 Prinsip Multimedia Mayer</span>
       </div>
       <div class="credit-chip">Disusun oleh <strong>Kelompok 7</strong> · Web oleh <strong>M. Ragil Al Yasini</strong></div>
     </div>
 
     <div class="hero-grid">
       <div>
-        <h1>Panduan Menyusun Promosi Digital untuk Usaha Jasa Live Streaming</h1>
-        <p class="lead">Modul pembelajaran praktis untuk membantu pelaku UMKM (studi kasus: <strong>Zigzag Production, Malang</strong>) merancang pesan promosi, menata profil Instagram &amp; WhatsApp Business, memilih template konten, hingga mengevaluasi hasil pemasaran.</p>
+        <h1>Panduan Praktis Kelola Promosi Digital Zig-Zag Production</h1>
+        <p class="lead">Halo! Modul ini dirancang khusus buat kamu sebagai mahasiswa yang dipercaya mengelola promosi <strong>Zig-Zag Production (@nuriz_zigzag, Malang)</strong> di sela-sela jadwal kuliah. Kita bakal bahas langkah demi langkah cara merapikan akun, bikin konten cepat lewat HP, sampai mencatat calon klien tanpa bikin jadwal kuliahmu keteteran.</p>
         <div class="hero-meta">
-          <span>Format: Modul 4 Halaman Interaktif</span>
-          <span>Mitra Studi Kasus: Zigzag Production</span>
+          <span>Estimasi Belajar: ±5 Menit / Halaman</span>
+          <span>Akun Mitra: @nuriz_zigzag</span>
           <span>November 2026</span>
         </div>
       </div>
 
-      <!-- REALISTIC BROADCAST CAMERA MONITOR HUD -->
+      <!-- REALISTIC CAMERA MONITOR HUD -->
       <div class="monitor-hud mono" aria-label="Simulasi layar monitor kamera produksi live streaming">
         <div class="hud-top">
           <span class="rec-dot">STANDBY · LIVE</span>
@@ -740,9 +854,9 @@ footer{
         </div>
         <div class="hud-screen">
           <div class="hud-center-box">
-            <div class="tag">Fokus Modul Pembelajaran</div>
+            <div class="tag">Alur Belajar 4 Tahap</div>
             <div class="title">Rancang → Kemas → Tayangkan</div>
-            <div class="sub">Mengubah dokumentasi acara menjadi konten promosi yang meyakinkan calon klien.</div>
+            <div class="sub">Ubah rekaman acara di lapangan jadi konten promosi siap pakai langsung dari HP kamu.</div>
           </div>
         </div>
         <div class="hud-bottom">
@@ -757,24 +871,24 @@ footer{
   </div>
 </header>
 
-<!-- MULTI-PAGE NAVIGATION TABS -->
+<!-- MULTI-PAGE NAVIGATION TABS (SEGMENTING PRINCIPLE) -->
 <nav class="page-nav" aria-label="Navigasi Halaman Modul">
   <div class="page-nav-inner">
     <div class="page-tabs" role="tablist">
       <button class="page-tab active" role="tab" aria-selected="true" data-page="1" onclick="goToPage(1)">
-        <span class="step-label">Halaman 1 / 4</span>
+        <span class="step-label">Halaman 1 / 4 · ±5 Mnt</span>
         <span class="step-title">Fondasi &amp; Strategi Pesan</span>
       </button>
       <button class="page-tab" role="tab" aria-selected="false" data-page="2" onclick="goToPage(2)">
-        <span class="step-label">Halaman 2 / 4</span>
+        <span class="step-label">Halaman 2 / 4 · ±5 Mnt</span>
         <span class="step-title">Penataan Kanal &amp; Portofolio</span>
       </button>
       <button class="page-tab" role="tab" aria-selected="false" data-page="3" onclick="goToPage(3)">
-        <span class="step-label">Halaman 3 / 4</span>
-        <span class="step-title">Produksi Konten &amp; Template</span>
+        <span class="step-label">Halaman 3 / 4 · ±6 Mnt</span>
+        <span class="step-title">Produksi &amp; Template Siap Pakai</span>
       </button>
       <button class="page-tab" role="tab" aria-selected="false" data-page="4" onclick="goToPage(4)">
-        <span class="step-label">Halaman 4 / 4</span>
+        <span class="step-label">Halaman 4 / 4 · ±4 Mnt</span>
         <span class="step-title">Kalender, Alur &amp; Evaluasi</span>
       </button>
     </div>
@@ -789,33 +903,44 @@ footer{
 <div class="module-page active" id="page-1">
   <div class="page-header-banner">
     <span class="pg-indicator">HALAMAN 1 DARI 4 — FONDASI &amp; STRATEGI PESAN</span>
-    <span class="pg-scope">Topik: Glosarium, Perumusan Nilai Jual, Struktur Paket &amp; Target Audiens</span>
+    <span class="pg-scope">Fokus Belajar: Istilah Dasar, Nilai Jual Zig-Zag, Paket Layanan &amp; Target Klien Malang</span>
   </div>
 
-  <!-- BAB 0: GLOSARIUM -->
+  <!-- STUDENT TIME-MANAGEMENT HACK -->
+  <div class="student-hack">
+    <div class="student-hack-icon">⏱</div>
+    <div>
+      <h4>Tips Manajemen Waktu Buat Mahasiswa Sibuk Kuliah</h4>
+      <p>Kamu nggak perlu buka laptop tiap hari buat ngurus akun <strong>@nuriz_zigzag</strong>. Terapkan sistem <strong>batching 30 menit seminggu sekali</strong> (misal di sela jam kuliah kosong atau Minggu malam): siapkan 1 stok video di CapCut, salin caption dari modul ini, lalu jadwalkan unggahan. Sisa hari lainnya kamu tinggal balas chat WA pakai template yang sudah tersedia!</p>
+    </div>
+  </div>
+
+  <!-- BAB 0: GLOSARIUM (PRE-TRAINING PRINCIPLE) -->
   <section class="card">
     <div class="sec-head">
-      <h2><span class="sec-num">0</span>Glosarium Istilah Promosi Digital</h2>
+      <h2><span class="sec-num">0</span>Kenali 8 Istilah Dasar Sebelum Mulai</h2>
+      <span class="mayer-tag">Prinsip Pre-training</span>
     </div>
-    <p>Sebelum menyusun materi promosi, pahami terlebih dahulu 8 istilah dasar yang akan digunakan di sepanjang panduan ini:</p>
+    <p>Supaya kita satu frekuensi saat membaca panduan di halaman berikutnya, yuk kenali dulu 8 istilah singkat yang bakal sering kamu temui saat mengelola promosi:</p>
     <div class="glossary">
-      <div class="glossary-item"><b><span class="dot"></span>Inkuiri</b>Pesan atau pertanyaan dari calon konsumen yang masuk melalui WhatsApp maupun DM Instagram.</div>
-      <div class="glossary-item"><b><span class="dot"></span>Bio Profil</b>Ringkasan identitas usaha di bagian paling atas halaman Instagram beserta tautan kontak.</div>
-      <div class="glossary-item"><b><span class="dot"></span>Highlight</b>Kumpulan Instagram Story yang disimpan permanen di profil agar mudah dilihat pengunjung baru.</div>
-      <div class="glossary-item"><b><span class="dot"></span>Reel</b>Format video pendek vertikal (15–60 detik) yang memiliki jangkauan audiens baru paling luas.</div>
-      <div class="glossary-item"><b><span class="dot"></span>Katalog WA</b>Fitur WhatsApp Business untuk menampilkan daftar jenis layanan beserta rincian fasilitasnya.</div>
-      <div class="glossary-item"><b><span class="dot"></span>CTA (Call to Action)</b>Kalimat ajakan bertindak di akhir konten, misalnya <i>"Cek ketersediaan tanggal via WhatsApp"</i>.</div>
-      <div class="glossary-item"><b><span class="dot"></span>Baseline</b>Catatan kondisi awal sebelum promosi digital dijalankan sebagai pembanding hasil evaluasi.</div>
-      <div class="glossary-item"><b><span class="dot"></span>Konversi</b>Perubahan status calon konsumen dari sekadar bertanya menjadi pemesanan yang disepakati.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Inkuiri</b>Chat atau pertanyaan dari calon klien yang masuk lewat WhatsApp maupun DM Instagram.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Bio Profil</b>Ringkasan info layanan di bagian paling atas profil <strong>@nuriz_zigzag</strong> beserta tautan WA.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Highlight</b>Kumpulan Instagram Story yang disimpan permanen di profil agar mudah dicek klien baru.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Reel</b>Video pendek vertikal (15–30 detik) yang jangkauannya paling luas untuk mendatangkan klien baru.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Katalog WA</b>Fitur WhatsApp Business untuk memajang daftar paket live streaming beserta rinciannya.</div>
+      <div class="glossary-item"><b><span class="dot"></span>CTA (Call to Action)</b>Kalimat ajakan di akhir postingan, contohnya: <i>"Cek tanggal kosong via WhatsApp"</i>.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Baseline</b>Catatan kondisi awal sebelum promosi jalan sebagai pembanding hasil evaluasi bulanan.</div>
+      <div class="glossary-item"><b><span class="dot"></span>Konversi</b>Perubahan status calon klien dari yang tadinya cuma tanya-tanya menjadi deal jadwal.</div>
     </div>
   </section>
 
   <!-- BAB 1: MERUMUSKAN NILAI JUAL -->
   <section class="card">
     <div class="sec-head">
-      <h2><span class="sec-num">1</span>Cara Merumuskan Nilai Jual Usaha (USP)</h2>
+      <h2><span class="sec-num">1</span>Cara Merumuskan Nilai Jual Zig-Zag Production</h2>
+      <span class="mayer-tag">Prinsip Coherence &amp; Modality</span>
     </div>
-    <p>Kesalahan umum UMKM saat mulai berpromosi adalah hanya menulis <i>"Menerima jasa live streaming"</i> tanpa menjelaskan alasan mengapa konsumen harus memilih mereka. Gabungkan 3 unsur berikut menjadi satu kalimat perkenalan utama:</p>
+    <p>Selama ini Zig-Zag Production sudah punya pengalaman panjang menangani acara di Malang, tapi promosinya masih mengandalkan cerita dari mulut ke mulut. Biar calon klien di luar lingkaran kenalan langsung percaya saat mampir ke profil kita, gabungkan 3 unsur berikut jadi satu kalimat perkenalan utama:</p>
 
     <!-- VISUAL 1: FORMULA BUILDER NILAI JUAL -->
     <div class="ui-showcase" role="img" aria-label="Bagan penggabungan tiga unsur nilai jual menjadi kalimat perkenalan 20 detik">
@@ -833,7 +958,7 @@ footer{
           <div class="usp-plus">+</div>
           <div class="usp-pill-card">
             <div class="lbl">3. Keunggulan Utama</div>
-            <div class="val">Siaran Jernih &amp; Langsung ke Pemilik</div>
+            <div class="val">Multicam Jernih &amp; Respons Cepat</div>
           </div>
         </div>
 
@@ -842,27 +967,41 @@ footer{
             <span>Hasil Kalimat Perkenalan (20 Detik)</span>
             <span class="mono">SIAP PAKAI DI BIO &amp; CHAT</span>
           </div>
-          <p>"<strong>Zigzag Production</strong> melayani live streaming pengajian, kondangan, dan seminar di Malang &amp; sekitarnya, dengan peralatan memadai serta konsultasi langsung ke pemilik."</p>
+          <p>"<strong>Zig-Zag Production</strong> melayani jasa live streaming multicam untuk pengajian, kondangan, dan seminar di Malang Raya &amp; sekitarnya, dengan gambar jernih serta konsultasi paket yang praktis."</p>
         </div>
       </div>
-      <p class="ui-caption"><strong>Rumus Menyusun Kalimat Utama:</strong> Pastikan calon konsumen langsung menangkap <em>apa layanannya</em>, <em>di mana lokasinya</em>, dan <em>apa kelebihannya</em> dalam sekali baca.</p>
+      <p class="ui-caption"><strong>Rumus Menyusun Kalimat Utama:</strong> Pastikan calon klien langsung menangkap <em>apa layanannya</em>, <em>di mana areanya</em>, dan <em>apa kelebihannya</em> dalam sekali baca.</p>
     </div>
 
     <div class="grid-3">
       <div class="guide-box">
         <span class="gb-tag">Langkah 1</span>
         <h4>Sebutkan Jenis Acara</h4>
-        <p>Hindari istilah terlalu luas. Tulis spesifik acara yang sering ditangani agar panitia merasa relevan.</p>
+        <p>Tulis spesifik acara yang sering kita tangani (pengajian, kondangan, wisuda/seminar) agar panitia langsung merasa cocok.</p>
       </div>
       <div class="guide-box">
         <span class="gb-tag">Langkah 2</span>
-        <h4>Tegaskan Batas Area</h4>
-        <p>Mencantumkan <strong>Malang &amp; sekitarnya</strong> menyaring calon klien yang sesuai jangkauan transportasi tim.</p>
+        <h4>Tegaskan Area Malang</h4>
+        <p>Mencantumkan <strong>Malang Raya &amp; sekitarnya</strong> membantu menyaring calon klien yang sesuai jangkauan transportasi kru.</p>
       </div>
       <div class="guide-box">
         <span class="gb-tag">Langkah 3</span>
         <h4>Tonjolkan Kemudahan</h4>
-        <p>Komunikasi langsung dengan pemilik mempercepat keputusan tanpa melalui perantara yang berbelit.</p>
+        <p>Proses tanya paket yang jelas dan langsung terhubung ke pengelola membuat panitia acara lebih cepat ambil keputusan.</p>
+      </div>
+    </div>
+
+    <!-- VIDEO PANDUAN 1: RAYMOND CHIN -->
+    <div class="video-box">
+      <div class="video-head">
+        <span class="video-badge">Video Referensi #1 · Strategi Marketing Organik</span>
+        <a href="https://youtu.be/jC6undwFl-c?si=W7JT9oa2XDybO92j" target="_blank" rel="noopener noreferrer" class="video-link-btn">Buka di YouTube ↗</a>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/jC6undwFl-c" title="Raymond Chin - 4 Cara Marketing Gratis Yang Kalian Harus Tau" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="video-takeaway">
+        <strong>Intisari Aksi Buat Zig-Zag Production:</strong> Manfaatkan pemasaran gratis tanpa iklan berbayar dengan mengubah kekuatan <em>word of mouth</em> (cerita dari mulut ke mulut) yang sudah dimiliki Zig-Zag menjadi konten portofolio rutin di IG &amp; WA, ditambah ajakan rujukan (<em>referral</em>) ke panitia pengajian atau vendor dekorasi/EO lokal di Malang.
       </div>
     </div>
   </section>
@@ -871,8 +1010,9 @@ footer{
   <section class="card">
     <div class="sec-head">
       <h2><span class="sec-num">2</span>Cara Menyusun Struktur Paket Layanan</h2>
+      <span class="mayer-tag">Prinsip Spatial Contiguity</span>
     </div>
-    <p>Calon konsumen sering ragu menghubungi penyedia jasa jika tidak ada gambaran pembagian layanan. Bagi penawaran menjadi <strong>3 tingkatan paket</strong> berdasarkan skala acara—bukan istilah teknis kamera yang membingungkan orang awam:</p>
+    <p>Calon klien sering mundur duluan kalau harus tanya dari nol tanpa tahu gambaran layanannya. Bagi penawaran kita menjadi <strong>3 tingkatan paket</strong> berdasarkan skala acara—pakai bahasa yang mudah dipahami panitia acara, bukan istilah teknis kamera yang rumit:</p>
 
     <!-- VISUAL 2: MATRIKS PAKET & KAPASITAS SLOT -->
     <div class="ui-showcase" role="img" aria-label="Bagan perbandingan struktur 3 paket layanan dan indikator batas kapasitas bulanan">
@@ -896,7 +1036,7 @@ footer{
             <span class="tier-tag">Paling Diminati</span>
           </div>
           <ul class="tier-specs">
-            <li>1 Kamera + 1 Operator</li>
+            <li>1–2 Kamera + Operator</li>
             <li>Durasi Akad &amp; Resepsi</li>
             <li>Grafis Nama Mempelai</li>
             <li>Label: <strong>Mulai Rp [...]</strong></li>
@@ -906,12 +1046,12 @@ footer{
         <div class="tier-col">
           <div class="tier-top">
             <span class="tier-name">Paket Acara Besar</span>
-            <span class="tier-tag">Multi-Sudut</span>
+            <span class="tier-tag">Multicam Full HD</span>
           </div>
           <ul class="tier-specs">
-            <li>2 Kamera (Wide &amp; Close)</li>
+            <li>2+ Kamera (Wide &amp; Close)</li>
             <li>Integrasi Audio Mixer</li>
-            <li>Konser / Wisuda / Seminar</li>
+            <li>Pengajian Akbar / Wisuda</li>
             <li>Label: <strong>Mulai Rp [...]</strong></li>
           </ul>
         </div>
@@ -926,27 +1066,28 @@ footer{
           <span class="slot-unit open">Slot 4 · Kosong</span>
         </div>
       </div>
-      <p class="ui-caption"><strong>Tips Penyusunan Harga:</strong> Gunakan kata awalan <em>"Mulai Rp [...]"</em> pada katalog publik, lalu kirimkan rincian harga final setelah mengetahui lokasi dan durasi acara via chat pribadi.</p>
+      <p class="ui-caption"><strong>Tips Penyusunan Harga:</strong> Tulis kata awalan <em>"Mulai Rp [...]"</em> pada katalog publik, lalu konfirmasikan harga final ke pemilik usaha setelah tahu lokasi dan durasi acara klien.</p>
     </div>
 
     <div class="callout tip">
       <span class="callout-label">Penting</span>
-      <div><strong>Manfaat Mencantumkan Batas Kuota (2–4 Event/Bulan):</strong> Selain menjaga kualitas kru agar tidak kelelahan, informasi kuota terbatas mendorong panitia acara segera mengunci tanggal lebih awal.</div>
+      <div><strong>Manfaat Mencantumkan Batas Kuota (2–4 Event/Bulan):</strong> Selain menjaga kualitas kru tetap prima, info kuota terbatas bikin panitia acara lebih gerak cepat mengamankan tanggal mereka.</div>
     </div>
   </section>
 
   <!-- BAB 3: MENENTUKAN TARGET & SUDUT PESAN -->
   <section class="card">
     <div class="sec-head">
-      <h2><span class="sec-num">3</span>Menyesuaikan Pesan dengan Target Audiens</h2>
+      <h2><span class="sec-num">3</span>Menyesuaikan Pesan dengan Target Klien</h2>
+      <span class="mayer-tag">Prinsip Personalization</span>
     </div>
-    <p>Setiap kelompok calon konsumen memiliki kekhawatiran yang berbeda. Gunakan peta pemetaan di bawah ini untuk menentukan sudut kalimat promosi (<em>copywriting</em>) yang paling tepat sasaran:</p>
+    <p>Tiap calon klien punya masalah yang beda-beda. Sebelum kamu bikin caption atau video pendek, pilih dulu satu baris segmen di bawah ini supaya kalimat pembukanya langsung kena di hati mereka:</p>
 
     <!-- VISUAL 3: PETA AUDIENS KE SUDUT PESAN -->
     <div class="ui-showcase" role="img" aria-label="Peta hubungan antara segmen target pasar, masalah utama, dan fokus pesan promosi">
       <div class="map-rows">
         <div class="map-row">
-          <div class="map-seg">1. Panitia &amp; Keluarga Hajatan</div>
+          <div class="map-seg">1. Keluarga &amp; Panitia Hajatan</div>
           <div class="map-arrow">→</div>
           <div class="map-pain">Kerabat luar kota tak bisa hadir</div>
           <div class="map-arrow">→</div>
@@ -971,10 +1112,10 @@ footer{
           <div class="map-arrow">→</div>
           <div class="map-pain">Butuh vendor cepat koordinasi</div>
           <div class="map-arrow">→</div>
-          <div class="map-angle">"Paket fleksibel dan diskusi teknis langsung dengan pemilik."</div>
+          <div class="map-angle">"Paket multicam fleksibel dan koordinasi teknis cepat."</div>
         </div>
       </div>
-      <p class="ui-caption"><strong>Cara Menggunakan Peta Ini:</strong> Pilih satu baris segmen sebelum membuat postingan, lalu jadikan kalimat di kolom kanan sebagai judul utama konten.</p>
+      <p class="ui-caption"><strong>Cara Pakai Peta Ini:</strong> Pilih satu segmen target sebelum posting, lalu jadikan kalimat di kolom biru sebelah kanan sebagai judul utama kontenmu.</p>
     </div>
   </section>
 
@@ -991,37 +1132,38 @@ footer{
 <div class="module-page" id="page-2">
   <div class="page-header-banner">
     <span class="pg-indicator">HALAMAN 2 DARI 4 — PENATAAN KANAL &amp; PORTOFOLIO</span>
-    <span class="pg-scope">Topik: Anatomi Profil Instagram, Pengaturan WhatsApp Business &amp; Dokumentasi Portofolio</span>
+    <span class="pg-scope">Fokus Belajar: Optimasi @nuriz_zigzag, WhatsApp Business &amp; Aturan Foto Portofolio</span>
   </div>
 
   <!-- BAB 4: ANATOMI KANAL INSTAGRAM & WHATSAPP -->
   <section class="card">
     <div class="sec-head">
-      <h2><span class="sec-num">4</span>Panduan Menata Instagram &amp; WhatsApp Business</h2>
+      <h2><span class="sec-num">4</span>Menata Akun @nuriz_zigzag &amp; WhatsApp Business</h2>
+      <span class="mayer-tag">Prinsip Signaling &amp; Spatial Contiguity</span>
     </div>
-    <p>Gunakan dua kanal secara saling melengkapi: <strong>Instagram</strong> berfungsi sebagai etalase visual untuk membangun kepercayaan, sedangkan <strong>WhatsApp Business</strong> berfungsi sebagai ruang konsultasi dan penguncian jadwal. Perhatikan penempatan elemen bernomor pada simulasi antarmuka berikut:</p>
+    <p>Kita nggak perlu bikin akun baru dari nol karena akun <strong>@nuriz_zigzag</strong> sudah punya pengikut dan riwayat postingan. Tugas kita adalah merapikan <strong>Instagram</strong> sebagai etalase portofolio dan <strong>WhatsApp Business</strong> sebagai ruang konsultasi paket. Cocokkan angka pin merah pada simulasi HP di bawah ini dengan akun kita:</p>
 
     <div class="ui-showcase">
       <div class="dual-phone-layout">
         <!-- MOCKUP 1: INSTAGRAM PROFILE -->
-        <div class="phone-frame" role="img" aria-label="Simulasi tampilan profil Instagram bisnis yang tertata rapi">
+        <div class="phone-frame" role="img" aria-label="Simulasi tampilan profil Instagram @nuriz_zigzag yang tertata rapi">
           <div class="phone-statusbar"><span>09:41</span><span>5G · 100%</span></div>
           <div class="ig-header">
-            <span>zigzagproduction.mlg</span>
+            <span>nuriz_zigzag</span>
             <span>☰</span>
           </div>
           <div class="ig-profile-top">
-            <div class="ig-avatar">ZP</div>
+            <div class="ig-avatar">ZZ</div>
             <div class="ig-stats">
-              <div><strong>24</strong>Post</div>
-              <div><strong>856</strong>Pengikut</div>
-              <div><strong>140</strong>Mengikuti</div>
+              <div><strong>60</strong>Post</div>
+              <div><strong>697</strong>Pengikut</div>
+              <div><strong>237</strong>Mengikuti</div>
             </div>
           </div>
           <div class="ig-bio">
-            <div class="ig-bio-row"><span class="pin">1</span><strong>Zigzag Production · Live Streaming</strong></div>
-            <div class="ig-bio-row"><span class="pin">2</span><span>Pengajian · Kondangan · Seminar</span></div>
-            <div class="ig-bio-row"><span class="pin">3</span><span>Area Malang Raya · Kuota 2–4 event/bln</span></div>
+            <div class="ig-bio-row"><span class="pin">1</span><strong>Zig-Zag Production · Live Multicam</strong></div>
+            <div class="ig-bio-row"><span class="pin">2</span><span>Pengajian · Kondangan · Video Shooting</span></div>
+            <div class="ig-bio-row"><span class="pin">3</span><span>Malang Raya &amp; Sekitar · Kuota 2–4/bln</span></div>
             <div class="ig-bio-row"><span class="pin">4</span><span class="ig-link">wa.me/628xxxxxxxxxx</span></div>
           </div>
           <div class="ig-actions">
@@ -1037,7 +1179,7 @@ footer{
           <div class="ig-grid">
             <div class="ig-tile"><span class="badge">REEL</span><span>Cuplikan Pengajian</span></div>
             <div class="ig-tile alt"><span class="badge">SLIDE</span><span>Alur Siaran Live</span></div>
-            <div class="ig-tile"><span class="badge">REEL</span><span>Setup 2 Kamera</span></div>
+            <div class="ig-tile"><span class="badge">REEL</span><span>Setup Multicam</span></div>
           </div>
         </div>
 
@@ -1045,9 +1187,9 @@ footer{
         <div class="phone-frame" role="img" aria-label="Simulasi tampilan katalog dan pesan sambutan otomatis WhatsApp Business">
           <div class="phone-statusbar"><span>09:42</span><span>5G · 100%</span></div>
           <div class="wa-header">
-            <div class="wa-avatar">ZP</div>
+            <div class="wa-avatar">ZZ</div>
             <div>
-              <div style="font-size:.82rem;font-weight:800">Zigzag Production</div>
+              <div style="font-size:.82rem;font-weight:800">Zig-Zag Production</div>
               <div style="font-size:.68rem;opacity:.85">Akun Bisnis · Jasa Live Streaming</div>
             </div>
           </div>
@@ -1063,11 +1205,11 @@ footer{
               </div>
               <div class="wa-item">
                 <strong>Paket Kondangan</strong><br>
-                <span style="color:#64748b">1 Kamera · Grafis Nama · Mulai Rp [...]</span>
+                <span style="color:#64748b">1–2 Kamera · Grafis Nama · Mulai Rp [...]</span>
               </div>
               <div class="wa-item" style="margin-bottom:0">
                 <strong>Paket Acara Besar</strong><br>
-                <span style="color:#64748b">2 Kamera + Audio Mixer · Mulai Rp [...]</span>
+                <span style="color:#64748b">Multicam + Audio Mixer · Mulai Rp [...]</span>
               </div>
             </div>
 
@@ -1075,25 +1217,39 @@ footer{
               <div style="display:flex;align-items:center;gap:6px;margin-bottom:4px">
                 <span class="pin">6</span><strong>Pesan Sambutan Otomatis:</strong>
               </div>
-              Halo, terima kasih sudah menghubungi Zigzag Production. Silakan tuliskan <strong>jenis acara, tanggal, lokasi, dan perkiraan durasi</strong> agar kami bantu cek ketersediaan jadwal.
+              Halo Kak! Terima kasih sudah menghubungi Zig-Zag Production. Silakan infokan <strong>jenis acara, tanggal, lokasi, dan perkiraan durasi</strong> agar kami bantu cek jadwalnya.
               <span class="wa-time">09:42 ✓✓</span>
             </div>
           </div>
         </div>
       </div>
-      <p class="ui-caption"><strong>Keterangan Nomor Panduan:</strong> (1) Nama usaha + kata kunci jasa, (2) Jenis acara utama, (3) Cakupan wilayah &amp; batas kuota, (4) Tautan langsung ke WhatsApp, (5) Katalog paket ringkas, (6) Pesan sambutan otomatis saat chat pertama masuk.</p>
+      <p class="ui-caption"><strong>Panduan Elemen Bernomor:</strong> (1) Nama usaha + spesialisasi multicam, (2) Jenis acara utama, (3) Cakupan Malang Raya &amp; kuota bulanan, (4) Link langsung ke WhatsApp, (5) Katalog paket ringkas, (6) Pesan sambutan otomatis saat chat pertama masuk.</p>
     </div>
 
     <div class="grid-2">
       <div class="guide-box">
-        <span class="gb-tag">Langkah Penataan Instagram</span>
-        <h4>4 Highlight Wajib di Profil</h4>
-        <p>Siapkan 4 lingkaran sorotan permanen: <strong>Paket</strong> (rincian layanan), <strong>Portofolio</strong> (cuplikan hasil siaran), <strong>Testimoni</strong> (tangkapan layar ulasan klien), dan <strong>Cara Pesan</strong> (alur booking 5 langkah).</p>
+        <span class="gb-tag">Checklist Profil IG</span>
+        <h4>4 Highlight Wajib di @nuriz_zigzag</h4>
+        <p>Simpan 4 sorotan permanen di bawah bio: <strong>Paket</strong> (rincian layanan), <strong>Portofolio</strong> (cuplikan siaran), <strong>Testimoni</strong> (screenshot chat puas klien), dan <strong>Cara Pesan</strong> (alur booking singkat).</p>
       </div>
       <div class="guide-box">
-        <span class="gb-tag">Kanal Pendukung Lokal</span>
+        <span class="gb-tag">Kanal Pencarian Lokal</span>
         <h4>Google Business Profile</h4>
-        <p>Daftarkan titik lokasi usaha di Google Maps agar muncul saat panitia mengetik kata kunci <i>"jasa live streaming Malang"</i> di mesin pencari Google.</p>
+        <p>Pastikan titik lokasi Zig-Zag Production aktif di Google Maps supaya muncul saat panitia mencari <i>"jasa live streaming Malang"</i> di Google.</p>
+      </div>
+    </div>
+
+    <!-- VIDEO PANDUAN 2: FLICK SOCIAL MEDIA MANAGER GUIDE -->
+    <div class="video-box">
+      <div class="video-head">
+        <span class="video-badge">Video Referensi #2 · Ritme Kerja Admin Media Sosial</span>
+        <a href="https://youtu.be/y-n1RUbYq6Q?si=W7JT9oa2XDybO92j" target="_blank" rel="noopener noreferrer" class="video-link-btn">Buka di YouTube ↗</a>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/y-n1RUbYq6Q" title="Flick - How To Become A Social Media Manager - Beginners Guide" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="video-takeaway">
+        <strong>Intisari Aksi Buat Mahasiswa Admin:</strong> Sebagai pengelola akun di sela kuliah, pisahkan tugas menjadi 3 blok ringan: (1) <em>Content Creation</em> seminggu sekali, (2) <em>Community Management</em> (cek DM &amp; WA pagi/malam pakai template), dan (3) <em>Analytics Check</em> setiap akhir bulan.
       </div>
     </div>
   </section>
@@ -1101,15 +1257,16 @@ footer{
   <!-- BAB 5: CARA MENGUMPULKAN & MENGEMAS PORTOFOLIO -->
   <section class="card">
     <div class="sec-head">
-      <h2><span class="sec-num">5</span>Cara Mengumpulkan &amp; Mengemas Portofolio</h2>
+      <h2><span class="sec-num">5</span>Cara Mengumpulkan Bahan Konten dari Lapangan</h2>
+      <span class="mayer-tag">Prinsip Multimedia</span>
     </div>
-    <p>Dalam bisnis jasa dokumentasi, calon klien menilai kualitas kerja dari bukti visual, bukan sekadar janji tulisan. Terapkan standar pengambilan dokumentasi berikut setiap kali bertugas di lapangan:</p>
+    <p>Kamu nggak perlu bingung mikirin ide konten dari kosong. Setiap kali tim Zig-Zag turun meliput acara pengajian atau kondangan, cukup titip pesan ke kru lapangan untuk menjalankan 4 kebiasaan sederhana ini:</p>
 
     <ol class="steps">
-      <li><b>Terapkan Aturan Dokumentasi "3 Foto + 1 Video Pendek".</b> Sebelum pulang dari lokasi acara, pastikan kru mengambil 3 foto (tampilan layar hasil siaran, posisi kamera/tripod, dan suasana acara) serta 1 video vertikal berdurasi 15 detik.</li>
-      <li><b>Minta Izin Publikasi Secara Sopan.</b> Sampaikan kepada tuan rumah atau panitia bahwa cuplikan singkat akan digunakan sebagai portofolio karya tanpa mengganggu privasi keluarga.</li>
-      <li><b>Pilih 5–8 Karya Terbaik Saja.</b> Hindari mengunggah puluhan foto yang mirip. Kurasi hanya cuplikan dengan pencahayaan paling terang dan sudut gambar paling rapi.</li>
-      <li><b>Kumpulkan Testimoni Singkat 1–2 Kalimat.</b> Sehari setelah acara, kirimkan tautan rekaman siaran sekaligus minta tanggapan singkat via WhatsApp untuk disimpan di Highlight Testimoni.</li>
+      <li><b>Terapkan Rumus "3 Foto + 1 Video Vertikal".</b> Sebelum kru membereskan alat, ambil 3 foto (tampilan layar hasil siaran multicam, posisi kamera/tripod, dan suasana acara) serta 1 video vertikal (9:16) durasi 15 detik.</li>
+      <li><b>Minta Izin Publikasi Secara Sopan.</b> Sampaikan ke panitia atau tuan rumah bahwa cuplikan singkat bakal dipakai untuk portofolio <strong>@nuriz_zigzag</strong> tanpa mengganggu privasi acara.</li>
+      <li><b>Kurasi 5–8 Karya Terbaik Saja.</b> Nggak semua foto harus diunggah. Pilih gambar yang pencahayaannya paling terang dan sudut kameranya paling rapi.</li>
+      <li><b>Minta Testimoni Singkat H+1 Acara.</b> Saat mengirim link rekaman ulang ke klien via WA, selipkan pertanyaan ringan untuk minta tanggapan 1–2 kalimat yang bisa di-screenshot.</li>
     </ol>
   </section>
 
@@ -1121,31 +1278,32 @@ footer{
 </div>
 
 <!-- ===================================================================== -->
-<!-- HALAMAN 3: PRODUKSI KONTEN & RISET TEMPLATE TREN                      -->
+<!-- HALAMAN 3: PRODUKSI KONTEN & TEMPLATE SIAP PAKAI (CAPCUT + CANVA)     -->
 <!-- ===================================================================== -->
 <div class="module-page" id="page-3">
   <div class="page-header-banner">
-    <span class="pg-indicator">HALAMAN 3 DARI 4 — PRODUKSI KONTEN &amp; RISET TEMPLATE</span>
-    <span class="pg-scope">Topik: Editing CapCut, 4 Kerangka Template Promosi, Riset Tren Canva &amp; Template Teks</span>
+    <span class="pg-indicator">HALAMAN 3 DARI 4 — PRODUKSI KONTEN &amp; TEMPLATE SIAP PAKAI</span>
+    <span class="pg-scope">Fokus Belajar: Edit Cepat CapCut di HP, Template 1-Klik CapCut &amp; Canva, dan Copywriting</span>
   </div>
 
   <!-- BAB 6: CARA MEMBUAT REEL DI CAPCUT -->
   <section class="card">
     <div class="sec-head">
-      <h2><span class="sec-num">6</span>Panduan Menyusun Video Pendek (Reel) di CapCut</h2>
+      <h2><span class="sec-num">6</span>Edit Video Pendek (Reel) 15 Detik di CapCut HP</h2>
+      <span class="mayer-tag">Prinsip Spatial &amp; Temporal Contiguity</span>
     </div>
-    <p>Pengeditan video promosi dapat dikerjakan langsung melalui ponsel menggunakan aplikasi gratis <strong>CapCut</strong>. Perhatikan susunan 3 lapisan utama pada antarmuka timeline berikut agar pesan tersampaikan tanpa membuat penonton lelah:</p>
+    <p>Biar nggak menyita waktu kuliahmu, semua video pendek cukup diedit lewat HP pakai aplikasi <strong>CapCut</strong> dalam waktu kurang dari 15 menit. Ikuti susunan 3 lapisan timeline di bawah ini supaya video terlihat rapi dan profesional:</p>
 
     <div class="ui-showcase">
       <div class="capcut-ui" role="img" aria-label="Simulasi antarmuka timeline editor video CapCut dengan tiga lapisan">
         <div class="capcut-top">
-          <span class="mono" style="color:#9ca3af">PROYEK: REEL_PORTOFOLIO_01</span>
+          <span class="mono" style="color:#9ca3af">PROYEK: REEL_ZIGZAG_01</span>
           <span class="capcut-export-btn"><span class="pin" style="width:16px;height:16px;font-size:.65rem">5</span> Ekspor 1080p / 30fps</span>
         </div>
         <div class="capcut-workspace">
           <div class="capcut-preview">
             <span class="mono" style="font-size:.65rem;color:#60a5fa">RASIO 9:16</span>
-            <div class="capcut-safe-text">Siaran Jernih Acara Anda di Malang</div>
+            <div class="capcut-safe-text">Siaran Multicam Jernih di Malang</div>
             <span class="mono" style="font-size:.65rem;color:#9ca3af">00:04 / 00:15</span>
           </div>
           <div class="capcut-tracks">
@@ -1169,29 +1327,83 @@ footer{
           </div>
         </div>
       </div>
-      <p class="ui-caption"><strong>Urutan Kerja Editor:</strong> (1) Rekam vertikal 9:16, (2) Susun 3 klip padat total 15 detik, (3) Tambahkan teks judul singkat di area aman tengah-atas, (4) Pasang musik latar pelan agar suara asli tetap terdengar, (5) Ekspor resolusi 1080p.</p>
+      <p class="ui-caption"><strong>Urutan Kerja di HP:</strong> (1) Pakai rasio vertikal 9:16, (2) Susun 3 klip padat total 15 detik, (3) Pasang teks judul singkat di tengah-atas, (4) Kecilkan volume musik latar jadi 20%–30%, (5) Ekspor kualitas 1080p.</p>
+    </div>
+
+    <!-- VIDEO PANDUAN 3A: TUTORIAL CAPCUT BAHASA INDONESIA -->
+    <div class="video-box">
+      <div class="video-head">
+        <span class="video-badge">Video Tutorial #3A · Praktik Edit CapCut di HP (Bahasa Indonesia)</span>
+        <a href="https://www.youtube.com/watch?v=BG-5FEcWCw0" target="_blank" rel="noopener noreferrer" class="video-link-btn">Buka di YouTube ↗</a>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/BG-5FEcWCw0" title="Cara Edit Video di CAPCUT untuk Pemula - Tutorial Lengkap Android" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="video-takeaway">
+        <strong>Intisari Aksi Buat Praktik Mandiri:</strong> Tonton bagian memotong klip (<em>split</em>), mengatur rasio 9:16, dan menambah teks judul. Cukup kuasai 3 fitur dasar itu untuk mengolah rekaman mentah acara Zig-Zag jadi Reel portofolio siap unggah.
+      </div>
     </div>
 
     <details>
-      <summary>Panduan Memilih Jenis Konten Berdasarkan Kondisi Akun</summary>
+      <summary>Panduan Memilih Jenis Konten Berdasarkan Kondisi Akun @nuriz_zigzag</summary>
       <ul>
-        <li><strong>Akun Baru (&lt; 10 postingan):</strong> Fokus pada <i>Reel Perkenalan</i> (10–15 detik) yang menjelaskan layanan utama dan area Malang Raya.</li>
-        <li><strong>Sudah 10+ Konten tetapi Sepi DM:</strong> Fokus pada <i>Reel Portofolio</i> dan perjelas kalimat ajakan (CTA) di akhir video.</li>
-        <li><strong>Banyak yang Bertanya tetapi Belum Deal:</strong> Unggah <i>Carousel Rincian Paket</i> dan <i>Testimoni Klien</i> untuk memberi kepastian kualitas.</li>
+        <li><strong>Saat Jadwal Acara Lagi Padat:</strong> Cukup unggah 1 video singkat <i>Behind The Scenes (BTS)</i> setup kamera ke Reels &amp; Story agar akun tetap terlihat aktif.</li>
+        <li><strong>Saat Jadwal Acara Lagi Lengang:</strong> Unggah <i>Carousel Edukasi/Paket</i> atau <i>Recap Portofolio</i> bulan sebelumnya untuk memancing inkuiri acara bulan depan.</li>
+        <li><strong>Banyak yang Tanya Harga tapi Belum Deal:</strong> Unggah <i>Highlight Testimoni</i> dan rincian fasilitas paket multicam agar calon klien yakin dengan kualitasnya.</li>
       </ul>
     </details>
   </section>
 
-  <!-- BAB 7: CONTOH KERANGKA TEMPLATE & CARA MENCARI TREN -->
+  <!-- BAB 7: TEMPLATE CAPCUT & CANVA SIAP PAKAI (1-CLICK) -->
   <section class="card">
     <div class="sec-head">
-      <h2><span class="sec-num">7</span>Contoh Kerangka Template &amp; Cara Riset Tren</h2>
+      <h2><span class="sec-num">7</span>Template CapCut &amp; Canva Siap Pakai (Sekali Klik)</h2>
+      <span class="mayer-tag">Prinsip Temporal Contiguity</span>
     </div>
-    <p>Pelaku UMKM tidak perlu mendesain dari kanvas kosong. Gunakan <strong>4 kerangka tata letak (wireframe)</strong> di bawah ini sebagai acuan saat menyusun materi promosi di Canva maupun CapCut:</p>
+    <p>Biar kamu nggak perlu ngedit dari nol, tim sudah pilihkan <strong>3 Template CapCut</strong> dan <strong>4 Template Canva</strong> yang tinggal kamu klik langsung dari HP/laptop, masukkan foto atau video dokumentasi Zig-Zag Production, lalu simpan!</p>
 
-    <h3>A. 4 Kerangka Tata Letak Konten Promosi</h3>
+    <h3>A. 3 Template CapCut Siap Pakai (Klik Langsung Buka di Aplikasi CapCut)</h3>
+    <div class="direct-tpl-grid">
+      <!-- CapCut 1 -->
+      <div class="direct-tpl-card">
+        <div>
+          <span class="dt-platform capcut">CapCut Template #1</span>
+          <h4>Recap &amp; Highlight Acara (15 Detik)</h4>
+          <p>Cocok untuk merangkum cuplikan acara pengajian, kondangan, atau seminar menjadi video portofolio dinamis dengan transisi rapi.</p>
+        </div>
+        <a href="https://www.capcut.com/tv2/ZSG8EdVjG/" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn capcut-btn">
+          Pakai Template CapCut #1 ↗
+        </a>
+      </div>
+
+      <!-- CapCut 2 -->
+      <div class="direct-tpl-card">
+        <div>
+          <span class="dt-platform capcut">CapCut Template #2</span>
+          <h4>Behind The Scenes (BTS) Setup Kamera</h4>
+          <p>Pas banget dipakai saat kru lagi pasang tripod, switcher multicam, dan cek audio sebelum acara mulai. Bikin klien percaya profesionalitas tim.</p>
+        </div>
+        <a href="https://www.capcut.com/tv2/ZSG8EP9bv/" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn capcut-btn">
+          Pakai Template CapCut #2 ↗
+        </a>
+      </div>
+
+      <!-- CapCut 3 -->
+      <div class="direct-tpl-card">
+        <div>
+          <span class="dt-platform capcut">CapCut Template #3</span>
+          <h4>Promo Open Booking &amp; Portofolio Cepat</h4>
+          <p>Template berirama cepat untuk menginfokan slot jadwal kosong bulan depan sekaligus menampilkan cuplikan hasil layar siaran HD.</p>
+        </div>
+        <a href="https://www.capcut.com/tv2/ZSG8ESeGC/" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn capcut-btn">
+          Pakai Template CapCut #3 ↗
+        </a>
+      </div>
+    </div>
+
+    <h3>B. 4 Kerangka &amp; Template Canva Siap Edit (Klik Langsung ke Galeri Template)</h3>
     <div class="tpl-grid">
-      <!-- Template 1 -->
+      <!-- Template Canva 1 -->
       <div class="tpl-box">
         <div class="tpl-mockup">
           <div class="tpl-canvas">
@@ -1207,13 +1419,42 @@ footer{
           </div>
         </div>
         <div class="tpl-info">
-          <span class="ratio">Kerangka 1 · Poster Feed (4:5)</span>
-          <h4>Pengumuman Jadwal Tersedia</h4>
-          <p>Padukan 1 foto asli dokumentasi acara sebagai latar gelap dengan 1 judul utama, 2 poin manfaat, dan tombol nomor WA.</p>
+          <div>
+            <span class="ratio">Canva #1 · Poster Feed (4:5)</span>
+            <h4>Pengumuman Jadwal Tersedia</h4>
+            <p>Ganti foto latar dengan dokumentasi asli acara, sesuaikan tanggal kosong, lalu unggah ke feed IG.</p>
+          </div>
+          <a href="https://www.canva.com/templates/?query=event+production+instagram+post" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn canva-btn">
+            Buka Template Canva ↗
+          </a>
         </div>
       </div>
 
-      <!-- Template 2 -->
+      <!-- Template Canva 2 -->
+      <div class="tpl-box">
+        <div class="tpl-mockup">
+          <div class="tpl-canvas light">
+            <div style="font-size:.62rem;font-weight:800;color:#2563eb">KATALOG PAKET · 4:5</div>
+            <div style="margin:8px 0">
+              <div style="font-weight:800;font-size:.84rem">Pilihan Paket Live Multicam</div>
+              <div style="color:#64748b;font-size:.68rem;margin-top:4px">• Paket Pengajian<br>• Paket Kondangan<br>• Paket Acara Besar</div>
+            </div>
+            <div style="background:#f1f5f9;text-align:center;padding:5px;border-radius:5px;font-weight:700;font-size:.68rem;color:#0f172a">Simpan ke Highlight "Paket"</div>
+          </div>
+        </div>
+        <div class="tpl-info">
+          <div>
+            <span class="ratio">Canva #2 · Daftar Paket Layanan</span>
+            <h4>Price List &amp; Spesifikasi Ringkas</h4>
+            <p>Desain bersih untuk memajang 3 pilihan paket utama supaya calon klien nggak bingung saat bertanya.</p>
+          </div>
+          <a href="https://www.canva.com/templates/?query=minimalist+service+price+list" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn canva-btn">
+            Buka Template Canva ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Template Canva 3 -->
       <div class="tpl-box">
         <div class="tpl-mockup">
           <div class="tpl-canvas light">
@@ -1226,13 +1467,18 @@ footer{
           </div>
         </div>
         <div class="tpl-info">
-          <span class="ratio">Kerangka 2 · Carousel Edukasi</span>
-          <h4>Tips Persiapan Teknis Acara</h4>
-          <p>Gunakan 5–6 slide geser berisi tips praktis bagi panitia acara. Tutup pada slide terakhir dengan ajakan konsultasi layanan.</p>
+          <div>
+            <span class="ratio">Canva #3 · Carousel Edukasi</span>
+            <h4>Tips Persiapan Teknis Acara</h4>
+            <p>5 slide geser berisi panduan ringan untuk panitia acara. Tutup di slide terakhir dengan ajakan chat WA.</p>
+          </div>
+          <a href="https://www.canva.com/templates/?query=clean+educational+carousel" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn canva-btn">
+            Buka Template Canva ↗
+          </a>
         </div>
       </div>
 
-      <!-- Template 3 -->
+      <!-- Template Canva 4 -->
       <div class="tpl-box">
         <div class="tpl-mockup">
           <div class="tpl-canvas">
@@ -1248,41 +1494,33 @@ footer{
           </div>
         </div>
         <div class="tpl-info">
-          <span class="ratio">Kerangka 3 · Story Interaktif</span>
-          <h4>Behind The Scenes (BTS)</h4>
-          <p>Unggah foto persiapan kru sebelum acara dimulai dan tambahkan stiker <i>Question Box</i> atau <i>Polling</i> bawaan Instagram.</p>
-        </div>
-      </div>
-
-      <!-- Template 4 -->
-      <div class="tpl-box">
-        <div class="tpl-mockup">
-          <div class="tpl-canvas light">
-            <div style="font-size:.62rem;font-weight:800;color:#be123c">STRUKTUR REEL 15 DETIK</div>
-            <div style="font-size:.7rem;line-height:1.5;margin:6px 0">
-              <strong>0–3d:</strong> Masalah (Keluarga jauh tak bisa hadir)<br>
-              <strong>4–11d:</strong> Bukti layar siaran jernih<br>
-              <strong>12–15d:</strong> Ajakan klik link WA di bio
-            </div>
-            <div style="background:#0f172a;color:#fff;text-align:center;padding:5px;border-radius:5px;font-weight:700;font-size:.66rem">Formula Hook → Bukti → CTA</div>
+          <div>
+            <span class="ratio">Canva #4 · Story Interaktif (9:16)</span>
+            <h4>Update Behind The Scenes</h4>
+            <p>Bingkai story rapi untuk mengunggah aktivitas liputan hari ini, tinggal tempel stiker Polling/Question di IG.</p>
           </div>
-        </div>
-        <div class="tpl-info">
-          <span class="ratio">Kerangka 4 · Video Pendek (9:16)</span>
-          <h4>Alur Reel 3 Babak</h4>
-          <p>Tahan perhatian penonton di 3 detik pertama dengan pertanyaan relevan, lalu tunjukkan hasil rekaman nyata di detik berikutnya.</p>
+          <a href="https://www.canva.com/templates/?query=instagram+story+behind+the+scenes" target="_blank" rel="noopener noreferrer" class="tpl-cta-btn canva-btn">
+            Buka Template Canva ↗
+          </a>
         </div>
       </div>
     </div>
 
-    <h3>B. Langkah Mencari &amp; Mengadaptasi Template Sesuai Tren</h3>
-    <p>Agar desain tidak terlihat kaku atau ketinggalan zaman, ikuti 4 langkah pencarian template berikut di <strong>Canva</strong> dan <strong>CapCut</strong>:</p>
+    <!-- VIDEO PANDUAN 3B: MARLEY JAXX -->
+    <div class="video-box">
+      <div class="video-head">
+        <span class="video-badge">Video Referensi #3B · Pola Konten Bisnis &amp; CTA</span>
+        <a href="https://youtu.be/RmwI_QqcPQc?si=btY0SvVnGoQ6hsuc" target="_blank" rel="noopener noreferrer" class="video-link-btn">Buka di YouTube ↗</a>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/RmwI_QqcPQc" title="Marley Jaxx - How To Market Your Business On Social Media" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="video-takeaway">
+        <strong>Intisari Aksi Buat Konten @nuriz_zigzag:</strong> Terapkan aturan <strong>80% Edukasi &amp; Cerita Lapangan (Portofolio/BTS)</strong> berbanding <strong>20% Penawaran Paket Langsung</strong>, dan selalu akhiri setiap unggahan dengan 1 ajakan jelas (CTA) menuju WhatsApp.
+      </div>
+    </div>
 
-    <ol class="steps">
-      <li><b>Amati Format yang Sedang Ramai di Tab Reels/Explore.</b> Perhatikan pola perpindahan klip cepat (1–2 detik per klip) dan musik instrumental dengan ikon panah naik (↗) yang cocok untuk suasana acara formal maupun keluarga.</li>
-      <li><b>Gunakan Kata Kunci Pencarian Spesifik di Canva / CapCut.</b> Ketik kata kunci berbahasa Inggris untuk mendapatkan pilihan layout modern (klik tombol salin di bawah ini):</li>
-    </ol>
-
+    <h3>C. Kata Kunci Pencarian Tambahan (Klik untuk Salin)</h3>
     <div class="chip-group">
       <button class="kw-chip" type="button" onclick="copyChip(this, 'event production instagram post')">Canva Poster: <b>event production instagram post</b> <span>Salin</span></button>
       <button class="kw-chip" type="button" onclick="copyChip(this, 'minimalist service price list')">Canva Paket: <b>minimalist service price list</b> <span>Salin</span></button>
@@ -1291,31 +1529,26 @@ footer{
       <button class="kw-chip" type="button" onclick="copyChip(this, 'behind the scenes business')">CapCut BTS: <b>behind the scenes business</b> <span>Salin</span></button>
     </div>
 
-    <ol class="steps" start="3">
-      <li><b>Saring Template Berdasarkan Kerapian Visual.</b> Pilih template yang memiliki ruang foto besar, maksimal 2 jenis huruf yang mudah dibaca, serta bebas dari stiker dekoratif yang menutupi informasi utama.</li>
-      <li><b>Kustomisasi Identitas Usaha.</b> Selalu ganti foto bawaan template dengan foto dokumentasi asli milik Zigzag Production dan gunakan warna dasar yang konsisten agar audiens langsung mengenali akun Anda.</li>
-    </ol>
-
     <div class="callout warn">
       <span class="callout-label">Batasan Tren</span>
-      <div><strong>Selektif Memilih Tren Audio:</strong> Hindari menggunakan tren musik komedi atau lelucon yang kurang pantas apabila segmen utama klien adalah panitia pengajian maupun acara pernikahan sakral.</div>
+      <div><strong>Selektif Memilih Audio Tren:</strong> Hindari memakai sound komedi atau lelucon yang kurang pas apabila target klien utama kita adalah panitia pengajian maupun keluarga acara pernikahan sakral.</div>
     </div>
 
-    <h3>C. Contoh Template Teks Siap Pakai (Klik untuk Menyalin)</h3>
-    <p><strong>1. Template Caption Perkenalan Layanan:</strong></p>
+    <h3>D. Template Teks Caption &amp; Balasan Chat WA (Klik Salin)</h3>
+    <p><strong>1. Template Caption Perkenalan &amp; Portofolio Layanan:</strong></p>
     <div class="copy-box">
       <button class="copy-btn" type="button" onclick="copyText(this)">Salin Teks</button>
-      <pre>Momen penting tetap bisa disaksikan keluarga dan jamaah dari mana saja.
-Zigzag Production melayani jasa live streaming pengajian, kondangan, dan seminar untuk wilayah Malang & sekitarnya.
-Konsultasi paket & cek tanggal via WA: [nomor] · #jasalivestreaming #malang #eventmalang</pre>
+      <pre>Momen penting tetap bisa disaksikan keluarga dan jamaah dari mana saja dengan gambar multicam yang jernih.
+Zig-Zag Production melayani jasa live streaming & video shooting untuk pengajian, kondangan, dan seminar di Malang Raya & sekitarnya.
+Konsultasi paket & cek ketersediaan tanggal via WA: [nomor] · #jasalivestreamingmalang #livestreamingmalang #zigzagproduction</pre>
     </div>
 
-    <p><strong>2. Template Balasan WhatsApp Saat Konsumen Menanyakan Harga:</strong></p>
+    <p><strong>2. Template Balasan WhatsApp Saat Calon Klien Menanyakan Harga (Biar Nggak Muter-Muter):</strong></p>
     <div class="copy-box">
       <button class="copy-btn" type="button" onclick="copyText(this)">Salin Teks</button>
-      <pre>Halo, terima kasih sudah menghubungi Zigzag Production.
-Boleh dibantu info: jenis acaranya apa, tanggal berapa, lokasi di mana, dan perkiraan durasinya?
-Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
+      <pre>Halo Kak! Terima kasih sudah menghubungi Zig-Zag Production.
+Boleh dibantu info detail acaranya: jenis acaranya apa (pengajian/kondangan/seminar), tanggal berapa, lokasi di mana, dan perkiraan durasinya?
+Dari detail tersebut, kami bantu kirimkan pilihan paket yang paling sesuai beserta estimasinya.</pre>
     </div>
   </section>
 
@@ -1332,36 +1565,37 @@ Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
 <div class="module-page" id="page-4">
   <div class="page-header-banner">
     <span class="pg-indicator">HALAMAN 4 DARI 4 — KALENDER, ALUR &amp; EVALUASI</span>
-    <span class="pg-scope">Topik: Kalender Konten 4 Minggu, SOP Alur Pemesanan, Evaluasi Sederhana &amp; Kredit Penyusun</span>
+    <span class="pg-scope">Fokus Belajar: Jadwal Posting 1x/Minggu, SOP Chat WA, Tabel Google Sheets &amp; Prinsip Mayer</span>
   </div>
 
   <!-- BAB 8: KALENDER KONTEN -->
   <section class="card">
     <div class="sec-head">
-      <h2><span class="sec-num">8</span>Menyusun Kalender Konten 4 Minggu</h2>
+      <h2><span class="sec-num">8</span>Kalender Konten 4 Minggu (Cukup 1x/Minggu!)</h2>
+      <span class="mayer-tag">Prinsip Segmenting</span>
     </div>
-    <p>Konsistensi jauh lebih penting daripada mengunggah banyak konten sekaligus lalu berhenti. Terapkan pola <strong>1 konten utama per minggu</strong> pada jam aktif audiens (pukul <strong>19.00–21.00 WIB</strong>):</p>
+    <p>Sebagai mahasiswa yang punya banyak tugas kuliah, kamu <strong>nggak wajib posting setiap hari</strong>. Yang penting konsisten <strong>1 konten utama per minggu</strong> di jam santai audiens (pukul <strong>19.00–21.00 WIB</strong>). Kalau lagi pekan UAS/sibuk banget, cukup unggah 1 foto ke Status WA dan IG Story:</p>
 
     <div class="cal-grid">
       <div class="cal-week">
         <div class="wk-head"><span>Minggu 1</span><span>Kamis · 19.30</span></div>
         <h4>Konten Perkenalan</h4>
-        <p>Unggah Reel singkat (15 detik) yang memperkenalkan layanan live streaming dan cakupan area Malang Raya.</p>
+        <p>Unggah Reel singkat (15 detik) memakai Template CapCut #3 untuk mengenalkan layanan multicam di Malang Raya.</p>
       </div>
       <div class="cal-week">
         <div class="wk-head"><span>Minggu 2</span><span>Jumat · 20.00</span></div>
         <h4>Konten Portofolio</h4>
-        <p>Unggah cuplikan hasil siaran acara terbaru (pengajian atau kondangan) sebagai bukti kualitas gambar &amp; suara.</p>
+        <p>Unggah cuplikan hasil siaran acara terbaru (pengajian/kondangan) memakai Template CapCut #1.</p>
       </div>
       <div class="cal-week">
         <div class="wk-head"><span>Minggu 3</span><span>Rabu · 19.30</span></div>
         <h4>Konten Edukasi / Tips</h4>
-        <p>Unggah Carousel berisi panduan singkat bagi panitia sebelum menggelar acara live streaming.</p>
+        <p>Unggah Carousel Canva #3 berisi tips persiapan lokasi &amp; sinyal sebelum panitia menggelar acara live.</p>
       </div>
       <div class="cal-week">
         <div class="wk-head"><span>Minggu 4</span><span>Sabtu · 20.00</span></div>
         <h4>Testimoni &amp; Kuota</h4>
-        <p>Unggah ulasan singkat klien sebelumnya disertai pengingat ketersediaan slot bulan berikutnya.</p>
+        <p>Unggah screenshot ulasan klien atau video BTS (Template CapCut #2) disertai info sisa slot bulan depan.</p>
       </div>
     </div>
   </section>
@@ -1369,31 +1603,32 @@ Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
   <!-- BAB 9: ALUR PEMESANAN -->
   <section class="card">
     <div class="sec-head">
-      <h2><span class="sec-num">9</span>Alur Penanganan Chat hingga Pemesanan (5 Tahap)</h2>
+      <h2><span class="sec-num">9</span>Alur Penanganan Chat hingga Kunci Jadwal (5 Tahap)</h2>
     </div>
-    <p>Setiap pesan yang masuk dari Instagram maupun WhatsApp wajib diproses melalui 5 urutan berikut agar tidak ada prospek yang terlewat:</p>
+    <p>Setiap kali ada pesan masuk di DM Instagram atau WhatsApp Business, ikuti 5 langkah standar ini supaya komunikasi ke klien rapi dan keputusan harga tetap terkoordinasi dengan pemilik usaha:</p>
 
     <ol class="steps">
-      <li><b>Terima Inkuiri Masuk:</b> Balas pesan calon konsumen secepat mungkin menggunakan bahasa yang sopan dan jelas.</li>
-      <li><b>Catat 4 Informasi Dasar:</b> Tanyakan jenis acara, tanggal pelaksanaan, lokasi lengkap, dan perkiraan durasi acara.</li>
-      <li><b>Kirimkan Rekomendasi Paket:</b> Berikan pilihan paket yang paling relevan dengan kebutuhan acara beserta estimasi biayanya.</li>
-      <li><b>Konfirmasi &amp; Kunci Jadwal:</b> Setelah konsumen menyetujui penawaran, kunci tanggal pada kalender produksi dengan tanda jadi (DP).</li>
-      <li><b>Catat Status di Tabel Evaluasi:</b> Masukkan seluruh data chat masuk—baik yang berakhir <i>Deal</i> maupun baru <i>Prospek</i>—ke dalam tabel pencatatan sederhana.</li>
+      <li><b>Balas Cepat dengan Template Sambutan:</b> Gunakan template balasan chat dari Halaman 3 agar calon klien langsung merasa dilayani dengan ramah.</li>
+      <li><b>Kumpulkan 4 Data Wajib Acara:</b> Pastikan kamu mencatat jenis acara, tanggal pelaksanaan, alamat/lokasi lengkap, dan perkiraan jam mulai–selesai.</li>
+      <li><b>Konfirmasi Jadwal &amp; Harga ke Pemilik Usaha:</b> Teruskan 4 data tadi ke pemilik usaha untuk memastikan ketersediaan kru dan rincian paket final.</li>
+      <li><b>Kirimkan Penawaran &amp; Kunci Tanggal (DP):</b> Sampaikan rincian paket ke calon klien; setelah sepakat, kunci tanggal di kalender produksi.</li>
+      <li><b>Catat Semua Chat Masuk ke Tabel Evaluasi:</b> Baik yang akhirnya <i>Deal</i> maupun yang baru tanya-tanya (<i>Prospek</i>), semuanya wajib dicatat di Google Sheets.</li>
     </ol>
   </section>
 
   <!-- BAB 10: EVALUASI SEDERHANA -->
   <section class="card">
     <div class="sec-head">
-      <h2><span class="sec-num">10</span>Cara Melakukan Evaluasi Promosi Sederhana</h2>
+      <h2><span class="sec-num">10</span>Cara Evaluasi Promosi Sederhana di Google Sheets</h2>
+      <span class="mayer-tag">Prinsip Coherence &amp; Redundancy</span>
     </div>
-    <p>Pelaku UMKM tidak membutuhkan perangkat lunak analitik yang rumit. Cukup buat satu tabel berisi <strong>5 kolom</strong> di Google Sheets atau buku catatan harian seperti contoh berikut:</p>
+    <p>Sebelumnya belum ada catatan berapa banyak orang yang bertanya lewat WA/DM tiap bulannya. Mulai sekarang, cukup isi <strong>5 kolom sederhana</strong> di Google Sheets lewat HP setiap kali ada chat masuk:</p>
 
     <div class="ui-showcase">
       <div class="sheet-ui" role="img" aria-label="Simulasi tabel Google Sheets untuk mencatat chat masuk dan status pemesanan">
         <div class="sheet-toolbar mono">
           <span style="font-weight:700;color:#047857">SHEETS</span>
-          <div class="sheet-fx">fx =COUNTIF(E2:E13, "Deal") → 3 Acara Terjadwal Bulan Ini</div>
+          <div class="sheet-fx">fx =COUNTIF(E2:E13, "Deal") → Rekap Otomatis Bulan Berjalan</div>
         </div>
         <div style="overflow-x:auto">
           <table class="sheet-table">
@@ -1408,21 +1643,21 @@ Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
             </thead>
             <tbody>
               <tr>
-                <td class="mono">04/11/2026</td>
+                <td class="mono">05/12/2026</td>
                 <td>Bapak Ahmad (Takmir)</td>
                 <td>Instagram Reels</td>
                 <td>Pengajian Akbar</td>
                 <td><span class="status-pill deal">Deal</span></td>
               </tr>
               <tr>
-                <td class="mono">11/11/2026</td>
+                <td class="mono">12/12/2026</td>
                 <td>Saudari Dinda</td>
                 <td>Link Bio IG → WA</td>
                 <td>Akad &amp; Resepsi</td>
                 <td><span class="status-pill prospek">Prospek</span></td>
               </tr>
               <tr>
-                <td class="mono">18/11/2026</td>
+                <td class="mono">19/12/2026</td>
                 <td>Panitia Wisuda SMA</td>
                 <td>Google Maps</td>
                 <td>Wisuda Sekolah</td>
@@ -1432,38 +1667,67 @@ Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
           </table>
         </div>
       </div>
-      <p class="ui-caption"><strong>Contoh Tabel Pencatatan:</strong> Dari 5 kolom ini, pemilik usaha dapat langsung melihat kanal mana yang paling banyak mendatangkan klien.</p>
+      <p class="ui-caption"><strong>Manfaat Tabel 5 Kolom:</strong> Di akhir bulan, kamu dan pemilik usaha bisa langsung tahu konten mana yang paling efektif mendatangkan klien acara.</p>
+    </div>
+
+    <!-- VIDEO PANDUAN 4: ALEX HORMOZI -->
+    <div class="video-box">
+      <div class="video-head">
+        <span class="video-badge">Video Referensi #4 · Pola Pikir Evaluasi Konten Bisnis</span>
+        <a href="https://youtu.be/dMZ-n2KSlxE?si=iRW1O4Nr8bdNGOTR" target="_blank" rel="noopener noreferrer" class="video-link-btn">Buka di YouTube ↗</a>
+      </div>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/dMZ-n2KSlxE" title="Alex Hormozi - My Actual Social Media Strategy For 2026" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="video-takeaway">
+        <strong>Intisari Aksi Buat Evaluasi @nuriz_zigzag:</strong> Fokuslah pada <em>Interest Media</em> (menjangkau calon klien yang benar-benar butuh jasa live streaming di Malang Raya). Jangan berkecil hati kalau jumlah <em>views</em> ratusan—asal ada 2–4 panitia acara yang tanya paket dan <em>deal</em> tiap bulan, target kapasitas produksi Zig-Zag sudah terpenuhi!
+      </div>
     </div>
 
     <h3>Checklist Evaluasi Akhir Bulan (Klik untuk Menandai)</h3>
     <ul class="checklist" id="evalChecklist">
       <li><input type="checkbox"><span>Hitung total chat WhatsApp dan DM Instagram yang masuk selama 1 bulan.</span></li>
-      <li><input type="checkbox"><span>Hitung jumlah pemesanan yang berhasil dikunci (status <i>Deal</i>).</span></li>
-      <li><input type="checkbox"><span>Identifikasi jenis acara yang paling sering ditanyakan calon konsumen.</span></li>
-      <li><input type="checkbox"><span>Periksa 1 konten dengan tayangan tertinggi untuk dibuatkan topik serupa bulan depan.</span></li>
+      <li><input type="checkbox"><span>Hitung jumlah pemesanan yang berhasil dikunci (status <i>Deal</i>) bersama pemilik usaha.</span></li>
+      <li><input type="checkbox"><span>Cek jenis acara apa yang paling banyak ditanyakan bulan ini (pengajian, kondangan, atau seminar).</span></li>
+      <li><input type="checkbox"><span>Pilih 1 konten dengan respons terbaik untuk dibuatkan versi serupa pada bulan berikutnya.</span></li>
     </ul>
 
     <div class="callout key">
       <span class="callout-label">Keberlanjutan</span>
-      <div><strong>Ritme Pengelolaan Rutin:</strong> Lakukan pengecekan pesan masuk minimal 2 kali sehari (pagi dan malam). Jika jadwal produksi sedang padat, pertahankan eksistensi akun dengan mengunggah foto dokumentasi singkat ke Status WhatsApp dan Instagram Story.</div>
+      <div><strong>Ritme Pengelolaan Rutin:</strong> Cek pesan masuk minimal 2 kali sehari (pagi sebelum kuliah &amp; malam hari). Kalau jadwal kuliah sedang sangat padat, jaga keaktifan akun cukup dengan mengunggah foto dokumentasi singkat ke Status WhatsApp dan Instagram Story.</div>
     </div>
   </section>
 
-  <!-- KOLOFON & KREDIT PENYUSUN -->
+  <!-- KOLOFON & PENERAPAN 10 PRINSIP MAYER -->
   <section class="card" style="background:var(--surface-subtle)">
     <div class="sec-head">
-      <h2><span class="sec-num">ℹ</span>Informasi Modul &amp; Kredit Penyusun</h2>
+      <h2><span class="sec-num">ℹ</span>Landasan Desain Modul (10 Prinsip Multimedia Mayer) &amp; Kredit</h2>
     </div>
-    <div class="grid-2">
+    <p>Modul web ini disusun menggunakan <strong>10 Prinsip Pembelajaran Multimedia Richard E. Mayer</strong> agar mudah dipelajari secara mandiri oleh mahasiswa pengelola promosi UMKM tanpa beban kognitif berlebih:</p>
+
+    <div class="mayer-matrix">
+      <div class="mayer-item"><strong>1. Personalization Principle</strong>Menggunakan sapaan akrab ("kamu", "kita") serta tips manajemen waktu kuliah yang relevan dengan peran mahasiswa admin.</div>
+      <div class="mayer-item"><strong>2. Segmenting Principle</strong>Materi dibagi menjadi 4 halaman terukur (±5 menit/halaman) dengan navigasi bertahap sehingga pebelajar mengatur tempo sendiri.</div>
+      <div class="mayer-item"><strong>3. Pre-training Principle</strong>Diawali Glosarium 8 istilah kunci dan alur ringkas di Halaman 1 sebelum masuk ke teknis penataan akun &amp; produksi.</div>
+      <div class="mayer-item"><strong>4. Coherence Principle</strong>Seluruh contoh difokuskan pada kebutuhan riil Zig-Zag Production (acara pengajian, kondangan, seminar di Malang Raya).</div>
+      <div class="mayer-item"><strong>5. Signaling Principle</strong>Menggunakan pin nomor merah pada mockup HP/CapCut, badge kategori, dan penebalan kata kunci tindakan utama.</div>
+      <div class="mayer-item"><strong>6. Spatial Contiguity Principle</strong>Keterangan elemen ditempatkan menyatu langsung di dalam dan tepat di bawah simulasi antarmuka IG, WA, dan CapCut.</div>
+      <div class="mayer-item"><strong>7. Temporal Contiguity Principle</strong>Tombol salin teks dan tautan template CapCut/Canva 1-klik disediakan langsung berdampingan dengan instruksi kerja.</div>
+      <div class="mayer-item"><strong>8. Multimedia Principle</strong>Memadukan teks instruksional dengan diagram rumus USP, mockup antarmuka ponsel, timeline editor, dan tabel simulasi.</div>
+      <div class="mayer-item"><strong>9. Modality Principle</strong>Menyematkan video tutorial YouTube (narasi audio-visual) untuk memperjelas strategi pemasaran dan praktik edit CapCut.</div>
+      <div class="mayer-item"><strong>10. Redundancy Principle</strong>Di bawah video hanya disajikan intisari poin aksi singkat untuk Zig-Zag Production, bukan transkrip panjang yang mengulang audio.</div>
+    </div>
+
+    <div class="grid-2" style="margin-top:16px">
       <div class="guide-box" style="background:#ffffff">
         <span class="gb-tag">Tim Penyusun Materi</span>
-        <h4>Kelompok 7</h4>
-        <p>Modul panduan promosi digital UMKM dengan studi kasus pengembangan media promosi pada <strong>Zigzag Production (Malang)</strong>.</p>
+        <h4>Kelompok 7 — Manajemen Sumber Belajar</h4>
+        <p>Modul pemberdayaan UMKM jasa live streaming dengan studi kasus mitra <strong>Zig-Zag Production (@nuriz_zigzag, Malang)</strong>.</p>
       </div>
       <div class="guide-box" style="background:#ffffff">
         <span class="gb-tag">Desain Antarmuka &amp; Pengembangan Web</span>
         <h4>M. Ragil Al Yasini</h4>
-        <p>Perancangan struktur multi-halaman interaktif, visualisasi simulasi antarmuka, dan tata letak pembelajaran digital.</p>
+        <p>Perancangan struktur multi-halaman interaktif, integrasi multimedia, dan simulasi antarmuka kerja digital.</p>
       </div>
     </div>
   </section>
@@ -1479,7 +1743,7 @@ Dari detail tersebut, kami bantu rekomendasikan paket yang paling sesuai.</pre>
 
 <footer>
   <div class="footer-inner">
-    <div><strong>Modul Panduan Promosi Digital UMKM</strong> · Studi Kasus: Zigzag Production</div>
+    <div><strong>Modul Panduan Promosi Digital UMKM</strong> · Studi Kasus: Zig-Zag Production (@nuriz_zigzag)</div>
     <div>Disusun oleh <strong>Kelompok 7</strong> · Web oleh <strong>M. Ragil Al Yasini</strong> · November 2026</div>
   </div>
 </footer>
